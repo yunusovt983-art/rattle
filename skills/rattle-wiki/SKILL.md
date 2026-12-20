@@ -1,6 +1,6 @@
 ---
 name: rattle-wiki
-description: "Используй при поддержке и расширении вики Rattle в /Volumes/Kingston/Wiki_Arch/Language/rattle — 40 содержательных заметок, 32 Mermaid, 200 цитат, 59 147-записный манифест: добавление заметок, ingest нового снимка, query по вики, lint (frontmatter, wikilinks, source-цитаты, Фейнман-контракт, mmdc), перегенерация index.md / code-index.json / module-index.json / crate-index.json / test-index.json и проверка SHA-256."
+description: "Используй при поддержке и расширении вики Rattle в /Volumes/Kingston/Wiki_Arch/Language/rattle — 40 содержательных заметок, 32 Mermaid, 200 цитат, 59 147-записный манифест: добавление заметок, ingest нового снимка, query по вики, lint (frontmatter, wikilinks, source-цитаты, Фейнман-контракт, mmdc), перегенерация index.md / code-index.json / module-index.json / crate-index.json / test-index.json и проверка SHA-256. Публичный сайт RATTLE ARCH (rattle_arch): категории, статические заметки, SEO-слой."
 ---
 
 # rattle-wiki — обслуживание «второго мозга» Rattle
@@ -30,6 +30,25 @@ Mermaid и Фейнманом → MOC/лог → повторная провер
 
 Числа — из `note-stats.json` и `validation-report.json`; после изменений
 пересчитывать, не копировать из этого абзаца на память.
+
+## Публичный сайт RATTLE ARCH
+
+- Live: <https://yunusovt983-art.github.io/rattle_arch/> · repo:
+  `yunusovt983-art/rattle_arch` · локальная рабочая копия:
+  `Language/rattle_arch_site/` (отдельный git-репозиторий; перед правкой — `git fetch`).
+- 52 HTML-файла: 50 канонических (5 основных, 5 категорий, 40 заметок) в
+  `sitemap.xml`, плюс `note.html` и `404.html` с `noindex`. У 51 страницы
+  один JSON-LD `@graph`; у 40 заметок — статические `note-<slug>.html`.
+- Категории: `categories/architecture/`, `deep-dives/`, `concepts/`,
+  `indexes/`, `research/`; хаб — `atlas.html#categories`.
+- Сборка: `python3 Language/rattle_arch_site/build_site.py` (источник —
+  эта вики). `build_site.py` — источник правды для SEO: `page_head`,
+  `jsonld_graph`, `item_list_node`, `write_sitemap`, content-hash `vurl`.
+  Не правь сгенерированные HTML руками: шаблоны в `src/`, CSS/JS в
+  `assets/`, светлая тема — `assets/theme-light.css`.
+- После изменений вики пересобери сайт; проверь `sitemap.xml`, JSON-LD,
+  внутренние ссылки и что старые `note.html?id=` остаются `noindex`.
+  SEO-стандарт — скилл `harness3d-seo`.
 
 ## Слои и каталог
 

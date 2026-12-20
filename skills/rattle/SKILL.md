@@ -1,6 +1,6 @@
 ---
 name: rattle
-description: "Используй при чтении, объяснении или ревью кода Rattle в reference_Language/rattle-main (research preview: 59 147 записей, 684,9 МБ): Rust-подобный язык с контрактами на AnTT, формальной семантикой MIR, verified backend до x86-64 Linux, proof assistant AnTT с двумя ядрами и Lean/AnTT моделью x86/Linux. Навигация по вики Language/rattle (40 заметок, 32 Mermaid, 200 цитат): HLD, pipeline, proof architecture, bootstrap, TCB, AnTT-кеш и параллелизм; AST-слой .antt/.rs/.rt; LSP-навигация (antt lsp; проект rattle lsp)."
+description: "Используй при чтении, объяснении или ревью кода Rattle в reference_Language/rattle-main (research preview: 59 147 записей, 684,9 МБ): Rust-подобный язык с контрактами на AnTT, формальной семантикой MIR, verified backend до x86-64 Linux, proof assistant AnTT с двумя ядрами и Lean/AnTT моделью x86/Linux. Навигация по вики Language/rattle (40 заметок, 32 Mermaid, 200 цитат): HLD, pipeline, proof architecture, bootstrap, TCB, AnTT-кеш и параллелизм; AST-слой .antt/.rs/.rt; LSP-навигация (antt lsp; проект rattle lsp). Публичный сайт RATTLE ARCH (rattle_arch): категории, статические заметки, JSON-LD/OG, живой граф."
 ---
 
 # Rattle — язык с контрактами, MIR, AnTT и моделью x86/Linux
@@ -16,6 +16,10 @@ Rattle — research preview Anthropic (2026): Rust-подобный систем
   `Architecture/Verified Backend and Refinement.md` → `Architecture/Trusted Base and Threat Model.md`.
 - Граница знания: снимок без `.git`, сборка и тесты **не запускались**;
   датировка — по mtime (2026-12-17).
+- Публичный сайт: <https://yunusovt983-art.github.io/rattle_arch/> · repo:
+  `yunusovt983-art/rattle_arch` · локальная копия: `Language/rattle_arch_site/`.
+  Карта — `atlas.html`, пять категорий и 40 статических `note-<slug>.html`.
+  Сборка: `python3 Language/rattle_arch_site/build_site.py`; тема — `assets/theme-light.css`.
 
 ## Когда использовать
 
