@@ -1,0 +1,2408 @@
+{
+  "schema": 1,
+  "generated_at_utc": "2026-12-19T23:51:38+00:00",
+  "source": "/Volumes/Kingston/Wiki_Arch/reference_Language/rattle-main",
+  "snapshot": "reference_Language/rattle-main (no .git metadata; file mtime 2026-12-17)",
+  "policy": "all regular files except .DS_Store; symlinks recorded, never followed",
+  "counts": {
+    "files": 59147,
+    "regular_files": 57870,
+    "symlinks": 1277,
+    "directories": 12652,
+    "bytes": 684907791,
+    "text_lines": 13218788,
+    "code_lines": 12340213
+  },
+  "by_top": {
+    "AGENTS.md": {
+      "files": 1,
+      "regular_files": 1,
+      "symlinks": 0,
+      "bytes": 642,
+      "text_lines": 10,
+      "code_lines": 0,
+      "extensions": {
+        ".md": {
+          "files": 1,
+          "bytes": 642,
+          "text_lines": 10
+        }
+      }
+    },
+    "CLAUDE.md": {
+      "files": 1,
+      "regular_files": 1,
+      "symlinks": 0,
+      "bytes": 11,
+      "text_lines": 1,
+      "code_lines": 0,
+      "extensions": {
+        ".md": {
+          "files": 1,
+          "bytes": 11,
+          "text_lines": 1
+        }
+      }
+    },
+    "LICENSE": {
+      "files": 1,
+      "regular_files": 1,
+      "symlinks": 0,
+      "bytes": 10847,
+      "text_lines": 0,
+      "code_lines": 0,
+      "extensions": {
+        "(none)": {
+          "files": 1,
+          "bytes": 10847,
+          "text_lines": 0
+        }
+      }
+    },
+    "NOTICE": {
+      "files": 1,
+      "regular_files": 1,
+      "symlinks": 0,
+      "bytes": 438,
+      "text_lines": 0,
+      "code_lines": 0,
+      "extensions": {
+        "(none)": {
+          "files": 1,
+          "bytes": 438,
+          "text_lines": 0
+        }
+      }
+    },
+    "README.md": {
+      "files": 1,
+      "regular_files": 1,
+      "symlinks": 0,
+      "bytes": 11658,
+      "text_lines": 111,
+      "code_lines": 0,
+      "extensions": {
+        ".md": {
+          "files": 1,
+          "bytes": 11658,
+          "text_lines": 111
+        }
+      }
+    },
+    "antt": {
+      "files": 24028,
+      "regular_files": 23392,
+      "symlinks": 636,
+      "bytes": 463254553,
+      "text_lines": 8376837,
+      "code_lines": 7549877,
+      "extensions": {
+        "(none)": {
+          "files": 88,
+          "bytes": 444514,
+          "text_lines": 0
+        },
+        ".lock": {
+          "files": 3,
+          "bytes": 8107,
+          "text_lines": 428
+        },
+        ".toml": {
+          "files": 48,
+          "bytes": 102970,
+          "text_lines": 1159
+        },
+        ".md": {
+          "files": 244,
+          "bytes": 4793159,
+          "text_lines": 30981
+        },
+        ".antt": {
+          "files": 19978,
+          "bytes": 352486183,
+          "text_lines": 6262473
+        },
+        ".py": {
+          "files": 73,
+          "bytes": 1428293,
+          "text_lines": 35678
+        },
+        ".sh": {
+          "files": 29,
+          "bytes": 127082,
+          "text_lines": 2218
+        },
+        ".block": {
+          "files": 4,
+          "bytes": 9230,
+          "text_lines": 0
+        },
+        ".json": {
+          "files": 992,
+          "bytes": 1555879,
+          "text_lines": 59078
+        },
+        ".rs": {
+          "files": 1618,
+          "bytes": 53149208,
+          "text_lines": 1230418
+        },
+        ".txt": {
+          "files": 185,
+          "bytes": 4918357,
+          "text_lines": 146696
+        },
+        ".svg": {
+          "files": 2,
+          "bytes": 20132,
+          "text_lines": 0
+        },
+        ".js": {
+          "files": 1,
+          "bytes": 7405,
+          "text_lines": 291
+        },
+        ".scm": {
+          "files": 2,
+          "bytes": 1602,
+          "text_lines": 0
+        },
+        ".c": {
+          "files": 2,
+          "bytes": 20573,
+          "text_lines": 385
+        },
+        ".nf": {
+          "files": 315,
+          "bytes": 28987,
+          "text_lines": 315
+        },
+        ".tsv": {
+          "files": 60,
+          "bytes": 39725625,
+          "text_lines": 581093
+        },
+        ".jsonl": {
+          "files": 1,
+          "bytes": 437616,
+          "text_lines": 2972
+        },
+        ".lean": {
+          "files": 49,
+          "bytes": 615675,
+          "text_lines": 9881
+        },
+        ".bib": {
+          "files": 1,
+          "bytes": 227852,
+          "text_lines": 0
+        },
+        ".notice": {
+          "files": 2,
+          "bytes": 404,
+          "text_lines": 0
+        },
+        ".dump": {
+          "files": 150,
+          "bytes": 2835805,
+          "text_lines": 4194
+        },
+        ".agda": {
+          "files": 166,
+          "bytes": 309039,
+          "text_lines": 8533
+        },
+        ".agda-lib": {
+          "files": 15,
+          "bytes": 856,
+          "text_lines": 44
+        }
+      }
+    },
+    "rattle": {
+      "files": 33725,
+      "regular_files": 33182,
+      "symlinks": 543,
+      "bytes": 210433601,
+      "text_lines": 4607988,
+      "code_lines": 4560142,
+      "extensions": {
+        "(none)": {
+          "files": 557,
+          "bytes": 1769922,
+          "text_lines": 0
+        },
+        ".bazel": {
+          "files": 2050,
+          "bytes": 968236,
+          "text_lines": 37334
+        },
+        ".lock": {
+          "files": 3,
+          "bytes": 112727,
+          "text_lines": 1059
+        },
+        ".md": {
+          "files": 101,
+          "bytes": 943098,
+          "text_lines": 9050
+        },
+        ".bzl": {
+          "files": 29,
+          "bytes": 112190,
+          "text_lines": 2350
+        },
+        ".sh": {
+          "files": 139,
+          "bytes": 585261,
+          "text_lines": 13975
+        },
+        ".rt": {
+          "files": 8002,
+          "bytes": 42605841,
+          "text_lines": 1306571
+        },
+        ".antt": {
+          "files": 20744,
+          "bytes": 156540254,
+          "text_lines": 3163038
+        },
+        ".json": {
+          "files": 112,
+          "bytes": 67061,
+          "text_lines": 2071
+        },
+        ".toml": {
+          "files": 3,
+          "bytes": 1654,
+          "text_lines": 73
+        },
+        ".rs": {
+          "files": 439,
+          "bytes": 1076992,
+          "text_lines": 35235
+        },
+        ".awk": {
+          "files": 3,
+          "bytes": 9083,
+          "text_lines": 0
+        },
+        ".crates": {
+          "files": 2,
+          "bytes": 458,
+          "text_lines": 0
+        },
+        ".same": {
+          "files": 2,
+          "bytes": 179,
+          "text_lines": 0
+        },
+        ".status": {
+          "files": 97,
+          "bytes": 260,
+          "text_lines": 97
+        },
+        ".stdout": {
+          "files": 754,
+          "bytes": 303875,
+          "text_lines": 6225
+        },
+        ".stdin": {
+          "files": 13,
+          "bytes": 2850,
+          "text_lines": 137
+        },
+        ".stderr": {
+          "files": 445,
+          "bytes": 368974,
+          "text_lines": 12176
+        },
+        ".txt": {
+          "files": 165,
+          "bytes": 2187773,
+          "text_lines": 16958
+        },
+        ".jpg": {
+          "files": 11,
+          "bytes": 2517309,
+          "text_lines": 0
+        },
+        ".png": {
+          "files": 1,
+          "bytes": 95310,
+          "text_lines": 0
+        },
+        ".js": {
+          "files": 8,
+          "bytes": 35353,
+          "text_lines": 789
+        },
+        ".sha256": {
+          "files": 1,
+          "bytes": 6173,
+          "text_lines": 0
+        },
+        ".h": {
+          "files": 1,
+          "bytes": 702,
+          "text_lines": 21
+        },
+        ".c": {
+          "files": 27,
+          "bytes": 25090,
+          "text_lines": 799
+        },
+        ".lean": {
+          "files": 1,
+          "bytes": 1257,
+          "text_lines": 30
+        },
+        ".svg": {
+          "files": 2,
+          "bytes": 37658,
+          "text_lines": 0
+        },
+        ".in": {
+          "files": 2,
+          "bytes": 1407,
+          "text_lines": 0
+        },
+        ".output": {
+          "files": 6,
+          "bytes": 3025,
+          "text_lines": 0
+        },
+        ".0_with_llvm-exception": {
+          "files": 3,
+          "bytes": 36729,
+          "text_lines": 0
+        },
+        ".v8": {
+          "files": 1,
+          "bytes": 1527,
+          "text_lines": 0
+        },
+        ".patch": {
+          "files": 1,
+          "bytes": 15373,
+          "text_lines": 0
+        }
+      }
+    },
+    "skills": {
+      "files": 5,
+      "regular_files": 5,
+      "symlinks": 0,
+      "bytes": 59646,
+      "text_lines": 724,
+      "code_lines": 0,
+      "extensions": {
+        ".md": {
+          "files": 5,
+          "bytes": 59646,
+          "text_lines": 724
+        }
+      }
+    },
+    "x86-model": {
+      "files": 1384,
+      "regular_files": 1286,
+      "symlinks": 98,
+      "bytes": 11136395,
+      "text_lines": 233117,
+      "code_lines": 230194,
+      "extensions": {
+        "(none)": {
+          "files": 41,
+          "bytes": 47826,
+          "text_lines": 0
+        },
+        ".md": {
+          "files": 26,
+          "bytes": 343635,
+          "text_lines": 2726
+        },
+        ".sh": {
+          "files": 14,
+          "bytes": 17325,
+          "text_lines": 442
+        },
+        ".json": {
+          "files": 8,
+          "bytes": 2819,
+          "text_lines": 118
+        },
+        ".lean": {
+          "files": 639,
+          "bytes": 4106215,
+          "text_lines": 90194
+        },
+        ".antt": {
+          "files": 633,
+          "bytes": 6523526,
+          "text_lines": 137272
+        },
+        ".toml": {
+          "files": 3,
+          "bytes": 952,
+          "text_lines": 48
+        },
+        ".cfg": {
+          "files": 1,
+          "bytes": 65,
+          "text_lines": 3
+        },
+        ".html": {
+          "files": 1,
+          "bytes": 739,
+          "text_lines": 28
+        },
+        ".c": {
+          "files": 6,
+          "bytes": 79077,
+          "text_lines": 1980
+        },
+        ".java": {
+          "files": 1,
+          "bytes": 1702,
+          "text_lines": 48
+        },
+        ".config": {
+          "files": 1,
+          "bytes": 1173,
+          "text_lines": 0
+        },
+        ".conf": {
+          "files": 1,
+          "bytes": 807,
+          "text_lines": 0
+        },
+        ".shtml": {
+          "files": 1,
+          "bytes": 278,
+          "text_lines": 0
+        },
+        ".py": {
+          "files": 1,
+          "bytes": 2440,
+          "text_lines": 88
+        },
+        ".h": {
+          "files": 3,
+          "bytes": 4050,
+          "text_lines": 87
+        },
+        ".s": {
+          "files": 3,
+          "bytes": 2825,
+          "text_lines": 83
+        },
+        ".inc": {
+          "files": 1,
+          "bytes": 941,
+          "text_lines": 0
+        }
+      }
+    }
+  },
+  "by_component": {
+    "antt": {
+      "files": 7,
+      "bytes": 66900,
+      "text_lines": 1226,
+      "code_lines": 649,
+      "extensions": {
+        "(none)": {
+          "files": 2,
+          "bytes": 10926,
+          "text_lines": 0
+        },
+        ".lock": {
+          "files": 1,
+          "bytes": 7815,
+          "text_lines": 414
+        },
+        ".toml": {
+          "files": 3,
+          "bytes": 7124,
+          "text_lines": 163
+        },
+        ".sh": {
+          "files": 1,
+          "bytes": 41035,
+          "text_lines": 649
+        }
+      }
+    },
+    "antt/NOTICE.md": {
+      "files": 1,
+      "bytes": 17011,
+      "text_lines": 133,
+      "code_lines": 0,
+      "extensions": {
+        ".md": {
+          "files": 1,
+          "bytes": 17011,
+          "text_lines": 133
+        }
+      }
+    },
+    "antt/README.md": {
+      "files": 1,
+      "bytes": 7067,
+      "text_lines": 87,
+      "code_lines": 0,
+      "extensions": {
+        ".md": {
+          "files": 1,
+          "bytes": 7067,
+          "text_lines": 87
+        }
+      }
+    },
+    "antt/bench": {
+      "files": 60,
+      "bytes": 139247,
+      "text_lines": 3080,
+      "code_lines": 2610,
+      "extensions": {
+        ".md": {
+          "files": 4,
+          "bytes": 39867,
+          "text_lines": 468
+        },
+        ".antt": {
+          "files": 35,
+          "bytes": 48998,
+          "text_lines": 1492
+        },
+        ".py": {
+          "files": 10,
+          "bytes": 24738,
+          "text_lines": 660
+        },
+        ".sh": {
+          "files": 7,
+          "bytes": 25441,
+          "text_lines": 458
+        },
+        ".block": {
+          "files": 2,
+          "bytes": 121,
+          "text_lines": 0
+        },
+        ".json": {
+          "files": 2,
+          "bytes": 82,
+          "text_lines": 2
+        }
+      }
+    },
+    "antt/crates": {
+      "files": 1740,
+      "bytes": 51264305,
+      "text_lines": 1224804,
+      "code_lines": 1120621,
+      "extensions": {
+        ".toml": {
+          "files": 29,
+          "bytes": 87494,
+          "text_lines": 763
+        },
+        "(none)": {
+          "files": 1,
+          "bytes": 582,
+          "text_lines": 0
+        },
+        ".sh": {
+          "files": 1,
+          "bytes": 6897,
+          "text_lines": 112
+        },
+        ".rs": {
+          "files": 1381,
+          "bytes": 46992423,
+          "text_lines": 1097345
+        },
+        ".antt": {
+          "files": 294,
+          "bytes": 987187,
+          "text_lines": 23164
+        },
+        ".txt": {
+          "files": 31,
+          "bytes": 3189529,
+          "text_lines": 103410
+        },
+        ".json": {
+          "files": 3,
+          "bytes": 193,
+          "text_lines": 10
+        }
+      }
+    },
+    "antt/docs": {
+      "files": 229,
+      "bytes": 4278631,
+      "text_lines": 28854,
+      "code_lines": 4090,
+      "extensions": {
+        ".md": {
+          "files": 180,
+          "bytes": 4047081,
+          "text_lines": 24556
+        },
+        ".svg": {
+          "files": 2,
+          "bytes": 20132,
+          "text_lines": 0
+        },
+        ".json": {
+          "files": 2,
+          "bytes": 65,
+          "text_lines": 2
+        },
+        ".antt": {
+          "files": 43,
+          "bytes": 181510,
+          "text_lines": 3889
+        },
+        ".txt": {
+          "files": 1,
+          "bytes": 21465,
+          "text_lines": 206
+        },
+        ".sh": {
+          "files": 1,
+          "bytes": 8378,
+          "text_lines": 201
+        }
+      }
+    },
+    "antt/editors": {
+      "files": 10,
+      "bytes": 29076,
+      "text_lines": 945,
+      "code_lines": 490,
+      "extensions": {
+        ".json": {
+          "files": 3,
+          "bytes": 6618,
+          "text_lines": 164
+        },
+        "(none)": {
+          "files": 1,
+          "bytes": 163,
+          "text_lines": 0
+        },
+        ".md": {
+          "files": 1,
+          "bytes": 1290,
+          "text_lines": 28
+        },
+        ".js": {
+          "files": 1,
+          "bytes": 7405,
+          "text_lines": 291
+        },
+        ".scm": {
+          "files": 2,
+          "bytes": 1602,
+          "text_lines": 0
+        },
+        ".c": {
+          "files": 1,
+          "bytes": 8333,
+          "text_lines": 199
+        },
+        ".txt": {
+          "files": 1,
+          "bytes": 3665,
+          "text_lines": 263
+        }
+      }
+    },
+    "antt/fixtures": {
+      "files": 8124,
+      "bytes": 10011450,
+      "text_lines": 236399,
+      "code_lines": 164180,
+      "extensions": {
+        ".md": {
+          "files": 14,
+          "bytes": 58254,
+          "text_lines": 535
+        },
+        ".antt": {
+          "files": 6724,
+          "bytes": 7417063,
+          "text_lines": 164180
+        },
+        ".nf": {
+          "files": 314,
+          "bytes": 28781,
+          "text_lines": 314
+        },
+        ".tsv": {
+          "files": 2,
+          "bytes": 15279,
+          "text_lines": 173
+        },
+        ".txt": {
+          "files": 104,
+          "bytes": 510893,
+          "text_lines": 9462
+        },
+        ".json": {
+          "files": 965,
+          "bytes": 1543564,
+          "text_lines": 58763
+        },
+        ".jsonl": {
+          "files": 1,
+          "bytes": 437616,
+          "text_lines": 2972
+        }
+      }
+    },
+    "antt/kernels": {
+      "files": 126,
+      "bytes": 1773738,
+      "text_lines": 46820,
+      "code_lines": 45835,
+      "extensions": {
+        ".toml": {
+          "files": 5,
+          "bytes": 2526,
+          "text_lines": 111
+        },
+        "(none)": {
+          "files": 2,
+          "bytes": 1022,
+          "text_lines": 0
+        },
+        ".sh": {
+          "files": 2,
+          "bytes": 7029,
+          "text_lines": 149
+        },
+        ".rs": {
+          "files": 113,
+          "bytes": 1503463,
+          "text_lines": 43925
+        },
+        ".antt": {
+          "files": 3,
+          "bytes": 126210,
+          "text_lines": 1761
+        },
+        ".txt": {
+          "files": 1,
+          "bytes": 133488,
+          "text_lines": 874
+        }
+      }
+    },
+    "antt/lib": {
+      "files": 302,
+      "bytes": 1620892,
+      "text_lines": 35547,
+      "code_lines": 35260,
+      "extensions": {
+        ".md": {
+          "files": 1,
+          "bytes": 32140,
+          "text_lines": 253
+        },
+        ".json": {
+          "files": 7,
+          "bytes": 848,
+          "text_lines": 33
+        },
+        ".antt": {
+          "files": 293,
+          "bytes": 1587698,
+          "text_lines": 35260
+        },
+        ".nf": {
+          "files": 1,
+          "bytes": 206,
+          "text_lines": 1
+        }
+      }
+    },
+    "antt/mathlib": {
+      "files": 11489,
+      "bytes": 380265250,
+      "text_lines": 6577373,
+      "code_lines": 5966675,
+      "extensions": {
+        "(none)": {
+          "files": 34,
+          "bytes": 213745,
+          "text_lines": 0
+        },
+        ".md": {
+          "files": 9,
+          "bytes": 208826,
+          "text_lines": 1876
+        },
+        ".json": {
+          "files": 3,
+          "bytes": 908,
+          "text_lines": 52
+        },
+        ".antt": {
+          "files": 11230,
+          "bytes": 335515363,
+          "text_lines": 5909038
+        },
+        ".lean": {
+          "files": 49,
+          "bytes": 615675,
+          "text_lines": 9881
+        },
+        ".tsv": {
+          "files": 55,
+          "bytes": 39639883,
+          "text_lines": 579095
+        },
+        ".txt": {
+          "files": 16,
+          "bytes": 954449,
+          "text_lines": 29631
+        },
+        ".rs": {
+          "files": 78,
+          "bytes": 2729208,
+          "text_lines": 44424
+        },
+        ".bib": {
+          "files": 1,
+          "bytes": 227852,
+          "text_lines": 0
+        },
+        ".notice": {
+          "files": 1,
+          "bytes": 194,
+          "text_lines": 0
+        },
+        ".py": {
+          "files": 4,
+          "bytes": 131836,
+          "text_lines": 2928
+        },
+        ".lock": {
+          "files": 2,
+          "bytes": 292,
+          "text_lines": 14
+        },
+        ".toml": {
+          "files": 2,
+          "bytes": 412,
+          "text_lines": 30
+        },
+        ".sh": {
+          "files": 4,
+          "bytes": 14367,
+          "text_lines": 218
+        },
+        ".c": {
+          "files": 1,
+          "bytes": 12240,
+          "text_lines": 186
+        }
+      }
+    },
+    "antt/port": {
+      "files": 633,
+      "bytes": 1342218,
+      "text_lines": 26989,
+      "code_lines": 25539,
+      "extensions": {
+        ".md": {
+          "files": 3,
+          "bytes": 8680,
+          "text_lines": 81
+        },
+        ".json": {
+          "files": 3,
+          "bytes": 223,
+          "text_lines": 10
+        },
+        ".antt": {
+          "files": 624,
+          "bytes": 1283811,
+          "text_lines": 25477
+        },
+        "(none)": {
+          "files": 1,
+          "bytes": 1292,
+          "text_lines": 0
+        },
+        ".tsv": {
+          "files": 1,
+          "bytes": 44542,
+          "text_lines": 1359
+        },
+        ".sh": {
+          "files": 1,
+          "bytes": 3670,
+          "text_lines": 62
+        }
+      }
+    },
+    "antt/third_party": {
+      "files": 701,
+      "bytes": 6291623,
+      "text_lines": 106023,
+      "code_lines": 102703,
+      "extensions": {
+        "(none)": {
+          "files": 44,
+          "bytes": 214869,
+          "text_lines": 0
+        },
+        ".antt": {
+          "files": 591,
+          "bytes": 5219774,
+          "text_lines": 94567
+        },
+        ".rs": {
+          "files": 12,
+          "bytes": 328278,
+          "text_lines": 7469
+        },
+        ".dump": {
+          "files": 22,
+          "bytes": 408623,
+          "text_lines": 701
+        },
+        ".txt": {
+          "files": 25,
+          "bytes": 84736,
+          "text_lines": 2619
+        },
+        ".py": {
+          "files": 4,
+          "bytes": 26024,
+          "text_lines": 667
+        },
+        ".notice": {
+          "files": 1,
+          "bytes": 210,
+          "text_lines": 0
+        },
+        ".block": {
+          "files": 2,
+          "bytes": 9109,
+          "text_lines": 0
+        }
+      }
+    },
+    "antt/tools": {
+      "files": 605,
+      "bytes": 6147145,
+      "text_lines": 88557,
+      "code_lines": 81225,
+      "extensions": {
+        ".toml": {
+          "files": 9,
+          "bytes": 5414,
+          "text_lines": 92
+        },
+        ".md": {
+          "files": 30,
+          "bytes": 372943,
+          "text_lines": 2964
+        },
+        ".agda": {
+          "files": 166,
+          "bytes": 309039,
+          "text_lines": 8533
+        },
+        ".agda-lib": {
+          "files": 15,
+          "bytes": 856,
+          "text_lines": 44
+        },
+        ".dump": {
+          "files": 128,
+          "bytes": 2427182,
+          "text_lines": 3493
+        },
+        ".txt": {
+          "files": 6,
+          "bytes": 20132,
+          "text_lines": 231
+        },
+        ".antt": {
+          "files": 141,
+          "bytes": 118569,
+          "text_lines": 3645
+        },
+        ".sh": {
+          "files": 12,
+          "bytes": 20265,
+          "text_lines": 369
+        },
+        ".rs": {
+          "files": 34,
+          "bytes": 1595836,
+          "text_lines": 37255
+        },
+        ".py": {
+          "files": 55,
+          "bytes": 1245695,
+          "text_lines": 31423
+        },
+        ".json": {
+          "files": 4,
+          "bytes": 3378,
+          "text_lines": 42
+        },
+        ".tsv": {
+          "files": 2,
+          "bytes": 25921,
+          "text_lines": 466
+        },
+        "(none)": {
+          "files": 3,
+          "bytes": 1915,
+          "text_lines": 0
+        }
+      }
+    },
+    "rattle": {
+      "files": 10,
+      "bytes": 181136,
+      "text_lines": 625,
+      "code_lines": 162,
+      "extensions": {
+        "(none)": {
+          "files": 5,
+          "bytes": 123058,
+          "text_lines": 0
+        },
+        ".bazel": {
+          "files": 3,
+          "bytes": 4171,
+          "text_lines": 100
+        },
+        ".lock": {
+          "files": 1,
+          "bytes": 51666,
+          "text_lines": 463
+        },
+        ".sh": {
+          "files": 1,
+          "bytes": 2241,
+          "text_lines": 62
+        }
+      }
+    },
+    "rattle/README.md": {
+      "files": 1,
+      "bytes": 6690,
+      "text_lines": 90,
+      "code_lines": 0,
+      "extensions": {
+        ".md": {
+          "files": 1,
+          "bytes": 6690,
+          "text_lines": 90
+        }
+      }
+    },
+    "rattle/RELATED_WORK.md": {
+      "files": 1,
+      "bytes": 26916,
+      "text_lines": 318,
+      "code_lines": 0,
+      "extensions": {
+        ".md": {
+          "files": 1,
+          "bytes": 26916,
+          "text_lines": 318
+        }
+      }
+    },
+    "rattle/antt": {
+      "files": 1,
+      "bytes": 811,
+      "text_lines": 47,
+      "code_lines": 47,
+      "extensions": {
+        ".bazel": {
+          "files": 1,
+          "bytes": 811,
+          "text_lines": 47
+        }
+      }
+    },
+    "rattle/bazel": {
+      "files": 28,
+      "bytes": 101800,
+      "text_lines": 2303,
+      "code_lines": 2303,
+      "extensions": {
+        ".bazel": {
+          "files": 3,
+          "bytes": 9218,
+          "text_lines": 335
+        },
+        ".bzl": {
+          "files": 15,
+          "bytes": 81360,
+          "text_lines": 1619
+        },
+        ".sh": {
+          "files": 6,
+          "bytes": 8949,
+          "text_lines": 259
+        },
+        ".rt": {
+          "files": 3,
+          "bytes": 2075,
+          "text_lines": 84
+        },
+        ".antt": {
+          "files": 1,
+          "bytes": 198,
+          "text_lines": 6
+        }
+      }
+    },
+    "rattle/bootstrap": {
+      "files": 254,
+      "bytes": 2433699,
+      "text_lines": 47759,
+      "code_lines": 47463,
+      "extensions": {
+        ".md": {
+          "files": 5,
+          "bytes": 13711,
+          "text_lines": 170
+        },
+        ".antt": {
+          "files": 211,
+          "bytes": 2313647,
+          "text_lines": 45779
+        },
+        "(none)": {
+          "files": 7,
+          "bytes": 28472,
+          "text_lines": 0
+        },
+        ".sh": {
+          "files": 14,
+          "bytes": 45386,
+          "text_lines": 1055
+        },
+        ".json": {
+          "files": 2,
+          "bytes": 3101,
+          "text_lines": 74
+        },
+        ".bazel": {
+          "files": 1,
+          "bytes": 592,
+          "text_lines": 29
+        },
+        ".toml": {
+          "files": 2,
+          "bytes": 1241,
+          "text_lines": 52
+        },
+        ".rs": {
+          "files": 6,
+          "bytes": 19343,
+          "text_lines": 600
+        },
+        ".awk": {
+          "files": 2,
+          "bytes": 7569,
+          "text_lines": 0
+        },
+        ".crates": {
+          "files": 2,
+          "bytes": 458,
+          "text_lines": 0
+        },
+        ".same": {
+          "files": 2,
+          "bytes": 179,
+          "text_lines": 0
+        }
+      }
+    },
+    "rattle/compiler": {
+      "files": 21603,
+      "bytes": 144550922,
+      "text_lines": 3246506,
+      "code_lines": 3227514,
+      "extensions": {
+        ".bazel": {
+          "files": 940,
+          "bytes": 585683,
+          "text_lines": 20098
+        },
+        ".rs": {
+          "files": 63,
+          "bytes": 508600,
+          "text_lines": 14160
+        },
+        ".antt": {
+          "files": 14834,
+          "bytes": 107243278,
+          "text_lines": 2175015
+        },
+        ".rt": {
+          "files": 4858,
+          "bytes": 33573668,
+          "text_lines": 1017446
+        },
+        ".md": {
+          "files": 36,
+          "bytes": 309700,
+          "text_lines": 2805
+        },
+        "(none)": {
+          "files": 215,
+          "bytes": 149301,
+          "text_lines": 0
+        },
+        ".json": {
+          "files": 36,
+          "bytes": 25259,
+          "text_lines": 626
+        },
+        ".bzl": {
+          "files": 6,
+          "bytes": 8974,
+          "text_lines": 227
+        },
+        ".status": {
+          "files": 97,
+          "bytes": 260,
+          "text_lines": 97
+        },
+        ".stdout": {
+          "files": 414,
+          "bytes": 2866,
+          "text_lines": 437
+        },
+        ".stdin": {
+          "files": 13,
+          "bytes": 2850,
+          "text_lines": 137
+        },
+        ".sh": {
+          "files": 13,
+          "bytes": 21352,
+          "text_lines": 568
+        },
+        ".lock": {
+          "files": 1,
+          "bytes": 59045,
+          "text_lines": 576
+        },
+        ".stderr": {
+          "files": 69,
+          "bytes": 124742,
+          "text_lines": 3251
+        },
+        ".txt": {
+          "files": 7,
+          "bytes": 1933830,
+          "text_lines": 11063
+        },
+        ".awk": {
+          "files": 1,
+          "bytes": 1514,
+          "text_lines": 0
+        }
+      }
+    },
+    "rattle/docs": {
+      "files": 6,
+      "bytes": 185722,
+      "text_lines": 1809,
+      "code_lines": 0,
+      "extensions": {
+        ".md": {
+          "files": 6,
+          "bytes": 185722,
+          "text_lines": 1809
+        }
+      }
+    },
+    "rattle/examples": {
+      "files": 808,
+      "bytes": 6143589,
+      "text_lines": 79975,
+      "code_lines": 78952,
+      "extensions": {
+        ".bazel": {
+          "files": 47,
+          "bytes": 17973,
+          "text_lines": 774
+        },
+        ".md": {
+          "files": 6,
+          "bytes": 60395,
+          "text_lines": 861
+        },
+        ".antt": {
+          "files": 546,
+          "bytes": 2798323,
+          "text_lines": 60492
+        },
+        ".rt": {
+          "files": 132,
+          "bytes": 386292,
+          "text_lines": 12371
+        },
+        ".sh": {
+          "files": 5,
+          "bytes": 10161,
+          "text_lines": 237
+        },
+        ".json": {
+          "files": 1,
+          "bytes": 769,
+          "text_lines": 16
+        },
+        ".rs": {
+          "files": 37,
+          "bytes": 138699,
+          "text_lines": 4031
+        },
+        ".jpg": {
+          "files": 11,
+          "bytes": 2517309,
+          "text_lines": 0
+        },
+        ".png": {
+          "files": 1,
+          "bytes": 95310,
+          "text_lines": 0
+        },
+        ".bzl": {
+          "files": 2,
+          "bytes": 547,
+          "text_lines": 18
+        },
+        ".js": {
+          "files": 8,
+          "bytes": 35353,
+          "text_lines": 789
+        },
+        ".sha256": {
+          "files": 1,
+          "bytes": 6173,
+          "text_lines": 0
+        },
+        ".h": {
+          "files": 1,
+          "bytes": 702,
+          "text_lines": 21
+        },
+        ".c": {
+          "files": 4,
+          "bytes": 6353,
+          "text_lines": 189
+        },
+        ".lean": {
+          "files": 1,
+          "bytes": 1257,
+          "text_lines": 30
+        },
+        ".toml": {
+          "files": 1,
+          "bytes": 413,
+          "text_lines": 21
+        },
+        ".txt": {
+          "files": 1,
+          "bytes": 18561,
+          "text_lines": 125
+        },
+        "(none)": {
+          "files": 1,
+          "bytes": 11341,
+          "text_lines": 0
+        },
+        ".svg": {
+          "files": 2,
+          "bytes": 37658,
+          "text_lines": 0
+        }
+      }
+    },
+    "rattle/library": {
+      "files": 3726,
+      "bytes": 27975296,
+      "text_lines": 586297,
+      "code_lines": 584260,
+      "extensions": {
+        ".bazel": {
+          "files": 214,
+          "bytes": 43193,
+          "text_lines": 2009
+        },
+        ".antt": {
+          "files": 2158,
+          "bytes": 22431231,
+          "text_lines": 426375
+        },
+        ".rt": {
+          "files": 1262,
+          "bytes": 5078823,
+          "text_lines": 155080
+        },
+        ".md": {
+          "files": 7,
+          "bytes": 96295,
+          "text_lines": 612
+        },
+        "(none)": {
+          "files": 54,
+          "bytes": 228532,
+          "text_lines": 0
+        },
+        ".txt": {
+          "files": 23,
+          "bytes": 66021,
+          "text_lines": 1388
+        },
+        ".sh": {
+          "files": 2,
+          "bytes": 24624,
+          "text_lines": 570
+        },
+        ".rs": {
+          "files": 4,
+          "bytes": 5656,
+          "text_lines": 226
+        },
+        ".stdout": {
+          "files": 1,
+          "bytes": 87,
+          "text_lines": 6
+        },
+        ".stderr": {
+          "files": 1,
+          "bytes": 834,
+          "text_lines": 31
+        }
+      }
+    },
+    "rattle/logic": {
+      "files": 2148,
+      "bytes": 18721540,
+      "text_lines": 389244,
+      "code_lines": 387293,
+      "extensions": {
+        ".md": {
+          "files": 13,
+          "bytes": 96498,
+          "text_lines": 809
+        },
+        ".bazel": {
+          "files": 55,
+          "bytes": 28830,
+          "text_lines": 1121
+        },
+        ".json": {
+          "files": 55,
+          "bytes": 32976,
+          "text_lines": 1122
+        },
+        ".antt": {
+          "files": 2021,
+          "bytes": 18554780,
+          "text_lines": 386012
+        },
+        ".sh": {
+          "files": 1,
+          "bytes": 1810,
+          "text_lines": 43
+        },
+        ".bzl": {
+          "files": 2,
+          "bytes": 4630,
+          "text_lines": 117
+        },
+        ".lock": {
+          "files": 1,
+          "bytes": 2016,
+          "text_lines": 20
+        }
+      }
+    },
+    "rattle/reference": {
+      "files": 437,
+      "bytes": 635869,
+      "text_lines": 16111,
+      "code_lines": 15645,
+      "extensions": {
+        ".md": {
+          "files": 5,
+          "bytes": 19069,
+          "text_lines": 250
+        },
+        ".json": {
+          "files": 15,
+          "bytes": 4610,
+          "text_lines": 216
+        },
+        ".sh": {
+          "files": 5,
+          "bytes": 17091,
+          "text_lines": 403
+        },
+        ".antt": {
+          "files": 155,
+          "bytes": 497258,
+          "text_lines": 11063
+        },
+        "(none)": {
+          "files": 1,
+          "bytes": 912,
+          "text_lines": 0
+        },
+        ".in": {
+          "files": 1,
+          "bytes": 1298,
+          "text_lines": 0
+        },
+        ".rt": {
+          "files": 255,
+          "bytes": 95631,
+          "text_lines": 4179
+        }
+      }
+    },
+    "rattle/tests": {
+      "files": 3946,
+      "bytes": 4849201,
+      "text_lines": 150353,
+      "code_lines": 133357,
+      "extensions": {
+        ".bazel": {
+          "files": 764,
+          "bytes": 265355,
+          "text_lines": 12291
+        },
+        ".c": {
+          "files": 23,
+          "bytes": 18737,
+          "text_lines": 610
+        },
+        ".rt": {
+          "files": 1256,
+          "bytes": 1819823,
+          "text_lines": 67568
+        },
+        ".antt": {
+          "files": 627,
+          "bytes": 1247140,
+          "text_lines": 26935
+        },
+        ".bzl": {
+          "files": 3,
+          "bytes": 14143,
+          "text_lines": 319
+        },
+        ".stdout": {
+          "files": 339,
+          "bytes": 300922,
+          "text_lines": 5782
+        },
+        "(none)": {
+          "files": 26,
+          "bytes": 5562,
+          "text_lines": 0
+        },
+        ".rs": {
+          "files": 323,
+          "bytes": 378198,
+          "text_lines": 15174
+        },
+        ".sh": {
+          "files": 86,
+          "bytes": 441992,
+          "text_lines": 10460
+        },
+        ".md": {
+          "files": 7,
+          "bytes": 86235,
+          "text_lines": 642
+        },
+        ".txt": {
+          "files": 107,
+          "bytes": 24216,
+          "text_lines": 1661
+        },
+        ".stderr": {
+          "files": 375,
+          "bytes": 243398,
+          "text_lines": 8894
+        },
+        ".in": {
+          "files": 1,
+          "bytes": 109,
+          "text_lines": 0
+        },
+        ".output": {
+          "files": 6,
+          "bytes": 3025,
+          "text_lines": 0
+        },
+        ".json": {
+          "files": 3,
+          "bytes": 346,
+          "text_lines": 17
+        }
+      }
+    },
+    "rattle/third_party": {
+      "files": 622,
+      "bytes": 4240172,
+      "text_lines": 74912,
+      "code_lines": 71868,
+      "extensions": {
+        "(none)": {
+          "files": 247,
+          "bytes": 1222624,
+          "text_lines": 0
+        },
+        ".bazel": {
+          "files": 6,
+          "bytes": 2108,
+          "text_lines": 90
+        },
+        ".antt": {
+          "files": 165,
+          "bytes": 1434298,
+          "text_lines": 30883
+        },
+        ".rt": {
+          "files": 166,
+          "bytes": 1349138,
+          "text_lines": 39851
+        },
+        ".md": {
+          "files": 8,
+          "bytes": 27545,
+          "text_lines": 473
+        },
+        ".txt": {
+          "files": 20,
+          "bytes": 139707,
+          "text_lines": 2571
+        },
+        ".0_with_llvm-exception": {
+          "files": 3,
+          "bytes": 36729,
+          "text_lines": 0
+        },
+        ".rs": {
+          "files": 6,
+          "bytes": 26496,
+          "text_lines": 1044
+        },
+        ".v8": {
+          "files": 1,
+          "bytes": 1527,
+          "text_lines": 0
+        }
+      }
+    },
+    "rattle/tools": {
+      "files": 134,
+      "bytes": 380238,
+      "text_lines": 11639,
+      "code_lines": 11278,
+      "extensions": {
+        ".bazel": {
+          "files": 16,
+          "bytes": 10302,
+          "text_lines": 440
+        },
+        ".md": {
+          "files": 6,
+          "bytes": 14322,
+          "text_lines": 211
+        },
+        ".rt": {
+          "files": 70,
+          "bytes": 300391,
+          "text_lines": 9992
+        },
+        ".sh": {
+          "files": 6,
+          "bytes": 11655,
+          "text_lines": 318
+        },
+        ".antt": {
+          "files": 26,
+          "bytes": 20101,
+          "text_lines": 478
+        },
+        "(none)": {
+          "files": 1,
+          "bytes": 120,
+          "text_lines": 0
+        },
+        ".patch": {
+          "files": 1,
+          "bytes": 15373,
+          "text_lines": 0
+        },
+        ".bzl": {
+          "files": 1,
+          "bytes": 2536,
+          "text_lines": 50
+        },
+        ".txt": {
+          "files": 7,
+          "bytes": 5438,
+          "text_lines": 150
+        }
+      }
+    },
+    "root": {
+      "files": 5,
+      "bytes": 23596,
+      "text_lines": 122,
+      "code_lines": 0,
+      "extensions": {
+        ".md": {
+          "files": 3,
+          "bytes": 12311,
+          "text_lines": 122
+        },
+        "(none)": {
+          "files": 2,
+          "bytes": 11285,
+          "text_lines": 0
+        }
+      }
+    },
+    "skills": {
+      "files": 5,
+      "bytes": 59646,
+      "text_lines": 724,
+      "code_lines": 0,
+      "extensions": {
+        ".md": {
+          "files": 5,
+          "bytes": 59646,
+          "text_lines": 724
+        }
+      }
+    },
+    "x86-model": {
+      "files": 6,
+      "bytes": 3505,
+      "text_lines": 98,
+      "code_lines": 64,
+      "extensions": {
+        "(none)": {
+          "files": 2,
+          "bytes": 52,
+          "text_lines": 0
+        },
+        ".sh": {
+          "files": 2,
+          "bytes": 1757,
+          "text_lines": 42
+        },
+        ".json": {
+          "files": 1,
+          "bytes": 868,
+          "text_lines": 34
+        },
+        ".lean": {
+          "files": 1,
+          "bytes": 828,
+          "text_lines": 22
+        }
+      }
+    },
+    "x86-model/README.md": {
+      "files": 1,
+      "bytes": 3976,
+      "text_lines": 57,
+      "code_lines": 0,
+      "extensions": {
+        ".md": {
+          "files": 1,
+          "bytes": 3976,
+          "text_lines": 57
+        }
+      }
+    },
+    "x86-model/third_party": {
+      "files": 102,
+      "bytes": 999274,
+      "text_lines": 17243,
+      "code_lines": 17243,
+      "extensions": {
+        "(none)": {
+          "files": 4,
+          "bytes": 20544,
+          "text_lines": 0
+        },
+        ".antt": {
+          "files": 54,
+          "bytes": 542548,
+          "text_lines": 9761
+        },
+        ".lean": {
+          "files": 44,
+          "bytes": 436182,
+          "text_lines": 7482
+        }
+      }
+    },
+    "x86-model/x86": {
+      "files": 894,
+      "bytes": 7197520,
+      "text_lines": 152413,
+      "code_lines": 150712,
+      "extensions": {
+        "(none)": {
+          "files": 3,
+          "bytes": 1367,
+          "text_lines": 0
+        },
+        ".md": {
+          "files": 8,
+          "bytes": 199543,
+          "text_lines": 1666
+        },
+        ".antt": {
+          "files": 462,
+          "bytes": 4659463,
+          "text_lines": 97107
+        },
+        ".json": {
+          "files": 3,
+          "bytes": 403,
+          "text_lines": 21
+        },
+        ".lean": {
+          "files": 417,
+          "bytes": 2336458,
+          "text_lines": 53605
+        },
+        ".toml": {
+          "files": 1,
+          "bytes": 286,
+          "text_lines": 14
+        }
+      }
+    },
+    "x86-model/x86-demo": {
+      "files": 35,
+      "bytes": 205923,
+      "text_lines": 4481,
+      "code_lines": 4425,
+      "extensions": {
+        "(none)": {
+          "files": 2,
+          "bytes": 40,
+          "text_lines": 0
+        },
+        ".lean": {
+          "files": 30,
+          "bytes": 203390,
+          "text_lines": 4425
+        },
+        ".md": {
+          "files": 1,
+          "bytes": 1596,
+          "text_lines": 15
+        },
+        ".json": {
+          "files": 1,
+          "bytes": 509,
+          "text_lines": 20
+        },
+        ".toml": {
+          "files": 1,
+          "bytes": 388,
+          "text_lines": 21
+        }
+      }
+    },
+    "x86-model/x86-examples": {
+      "files": 50,
+      "bytes": 65418,
+      "text_lines": 889,
+      "code_lines": 679,
+      "extensions": {
+        "(none)": {
+          "files": 21,
+          "bytes": 24279,
+          "text_lines": 0
+        },
+        ".md": {
+          "files": 9,
+          "bytes": 12326,
+          "text_lines": 179
+        },
+        ".sh": {
+          "files": 10,
+          "bytes": 13319,
+          "text_lines": 345
+        },
+        ".cfg": {
+          "files": 1,
+          "bytes": 65,
+          "text_lines": 3
+        },
+        ".html": {
+          "files": 1,
+          "bytes": 739,
+          "text_lines": 28
+        },
+        ".c": {
+          "files": 2,
+          "bytes": 7415,
+          "text_lines": 176
+        },
+        ".java": {
+          "files": 1,
+          "bytes": 1702,
+          "text_lines": 48
+        },
+        ".lean": {
+          "files": 1,
+          "bytes": 875,
+          "text_lines": 22
+        },
+        ".config": {
+          "files": 1,
+          "bytes": 1173,
+          "text_lines": 0
+        },
+        ".conf": {
+          "files": 1,
+          "bytes": 807,
+          "text_lines": 0
+        },
+        ".shtml": {
+          "files": 1,
+          "bytes": 278,
+          "text_lines": 0
+        },
+        ".py": {
+          "files": 1,
+          "bytes": 2440,
+          "text_lines": 88
+        }
+      }
+    },
+    "x86-model/x86-run": {
+      "files": 52,
+      "bytes": 384559,
+      "text_lines": 8201,
+      "code_lines": 8042,
+      "extensions": {
+        "(none)": {
+          "files": 3,
+          "bytes": 270,
+          "text_lines": 0
+        },
+        ".md": {
+          "files": 3,
+          "bytes": 20796,
+          "text_lines": 139
+        },
+        ".lean": {
+          "files": 37,
+          "bytes": 285370,
+          "text_lines": 6110
+        },
+        ".sh": {
+          "files": 1,
+          "bytes": 1884,
+          "text_lines": 41
+        },
+        ".c": {
+          "files": 4,
+          "bytes": 71662,
+          "text_lines": 1804
+        },
+        ".h": {
+          "files": 3,
+          "bytes": 4050,
+          "text_lines": 87
+        },
+        ".json": {
+          "files": 1,
+          "bytes": 527,
+          "text_lines": 20
+        }
+      }
+    },
+    "x86-model/x86-user": {
+      "files": 244,
+      "bytes": 2276220,
+      "text_lines": 49735,
+      "code_lines": 49029,
+      "extensions": {
+        "(none)": {
+          "files": 6,
+          "bytes": 1274,
+          "text_lines": 0
+        },
+        ".md": {
+          "files": 4,
+          "bytes": 105398,
+          "text_lines": 670
+        },
+        ".antt": {
+          "files": 117,
+          "bytes": 1321515,
+          "text_lines": 30404
+        },
+        ".json": {
+          "files": 2,
+          "bytes": 512,
+          "text_lines": 23
+        },
+        ".lean": {
+          "files": 109,
+          "bytes": 843112,
+          "text_lines": 18528
+        },
+        ".sh": {
+          "files": 1,
+          "bytes": 365,
+          "text_lines": 14
+        },
+        ".s": {
+          "files": 3,
+          "bytes": 2825,
+          "text_lines": 83
+        },
+        ".inc": {
+          "files": 1,
+          "bytes": 941,
+          "text_lines": 0
+        },
+        ".toml": {
+          "files": 1,
+          "bytes": 278,
+          "text_lines": 13
+        }
+      }
+    }
+  },
+  "buckets": {
+    "AnTT fixtures": {
+      "files": 8124,
+      "bytes": 10011450,
+      "text_lines": 236399,
+      "code_lines": 164180
+    },
+    "AnTT ports (first-party adapted)": {
+      "files": 633,
+      "bytes": 1342218,
+      "text_lines": 26989,
+      "code_lines": 25539
+    },
+    "Rattle accepted AnTT fixtures": {
+      "files": 4,
+      "bytes": 1146,
+      "text_lines": 43,
+      "code_lines": 43
+    },
+    "Rattle generated logic": {
+      "files": 93,
+      "bytes": 406378,
+      "text_lines": 9705,
+      "code_lines": 9647
+    },
+    "anTT Mathlib translation": {
+      "files": 11489,
+      "bytes": 380265250,
+      "text_lines": 6577373,
+      "code_lines": 5966675
+    },
+    "first-party and tests": {
+      "files": 37029,
+      "bytes": 278874723,
+      "text_lines": 6106366,
+      "code_lines": 5919680
+    },
+    "third_party / ported": {
+      "files": 1775,
+      "bytes": 14006626,
+      "text_lines": 261913,
+      "code_lines": 254449
+    }
+  },
+  "extensions": {
+    ".antt": {
+      "files": 41355,
+      "bytes": 515549963,
+      "text_lines": 9562783
+    },
+    ".rs": {
+      "files": 2057,
+      "bytes": 54226200,
+      "text_lines": 1265653
+    },
+    ".rt": {
+      "files": 8002,
+      "bytes": 42605841,
+      "text_lines": 1306571
+    },
+    ".tsv": {
+      "files": 60,
+      "bytes": 39725625,
+      "text_lines": 581093
+    },
+    ".txt": {
+      "files": 350,
+      "bytes": 7106130,
+      "text_lines": 163654
+    },
+    ".md": {
+      "files": 379,
+      "bytes": 6151849,
+      "text_lines": 43603
+    },
+    ".lean": {
+      "files": 689,
+      "bytes": 4723147,
+      "text_lines": 100105
+    },
+    ".dump": {
+      "files": 150,
+      "bytes": 2835805,
+      "text_lines": 4194
+    },
+    ".jpg": {
+      "files": 11,
+      "bytes": 2517309,
+      "text_lines": 0
+    },
+    "(none)": {
+      "files": 688,
+      "bytes": 2273547,
+      "text_lines": 0
+    },
+    ".json": {
+      "files": 1112,
+      "bytes": 1625759,
+      "text_lines": 61267
+    },
+    ".py": {
+      "files": 74,
+      "bytes": 1430733,
+      "text_lines": 35766
+    },
+    ".bazel": {
+      "files": 2050,
+      "bytes": 968236,
+      "text_lines": 37334
+    },
+    ".sh": {
+      "files": 182,
+      "bytes": 729668,
+      "text_lines": 16635
+    },
+    ".jsonl": {
+      "files": 1,
+      "bytes": 437616,
+      "text_lines": 2972
+    },
+    ".stderr": {
+      "files": 445,
+      "bytes": 368974,
+      "text_lines": 12176
+    },
+    ".agda": {
+      "files": 166,
+      "bytes": 309039,
+      "text_lines": 8533
+    },
+    ".stdout": {
+      "files": 754,
+      "bytes": 303875,
+      "text_lines": 6225
+    },
+    ".bib": {
+      "files": 1,
+      "bytes": 227852,
+      "text_lines": 0
+    },
+    ".c": {
+      "files": 35,
+      "bytes": 124740,
+      "text_lines": 3164
+    },
+    ".lock": {
+      "files": 6,
+      "bytes": 120834,
+      "text_lines": 1487
+    },
+    ".bzl": {
+      "files": 29,
+      "bytes": 112190,
+      "text_lines": 2350
+    },
+    ".toml": {
+      "files": 54,
+      "bytes": 105576,
+      "text_lines": 1280
+    },
+    ".png": {
+      "files": 1,
+      "bytes": 95310,
+      "text_lines": 0
+    },
+    ".svg": {
+      "files": 4,
+      "bytes": 57790,
+      "text_lines": 0
+    },
+    ".js": {
+      "files": 9,
+      "bytes": 42758,
+      "text_lines": 1080
+    },
+    ".0_with_llvm-exception": {
+      "files": 3,
+      "bytes": 36729,
+      "text_lines": 0
+    },
+    ".nf": {
+      "files": 315,
+      "bytes": 28987,
+      "text_lines": 315
+    },
+    ".patch": {
+      "files": 1,
+      "bytes": 15373,
+      "text_lines": 0
+    },
+    ".block": {
+      "files": 4,
+      "bytes": 9230,
+      "text_lines": 0
+    },
+    ".awk": {
+      "files": 3,
+      "bytes": 9083,
+      "text_lines": 0
+    },
+    ".sha256": {
+      "files": 1,
+      "bytes": 6173,
+      "text_lines": 0
+    },
+    ".h": {
+      "files": 4,
+      "bytes": 4752,
+      "text_lines": 108
+    },
+    ".output": {
+      "files": 6,
+      "bytes": 3025,
+      "text_lines": 0
+    },
+    ".stdin": {
+      "files": 13,
+      "bytes": 2850,
+      "text_lines": 137
+    },
+    ".s": {
+      "files": 3,
+      "bytes": 2825,
+      "text_lines": 83
+    },
+    ".java": {
+      "files": 1,
+      "bytes": 1702,
+      "text_lines": 48
+    },
+    ".scm": {
+      "files": 2,
+      "bytes": 1602,
+      "text_lines": 0
+    },
+    ".v8": {
+      "files": 1,
+      "bytes": 1527,
+      "text_lines": 0
+    },
+    ".in": {
+      "files": 2,
+      "bytes": 1407,
+      "text_lines": 0
+    },
+    ".config": {
+      "files": 1,
+      "bytes": 1173,
+      "text_lines": 0
+    },
+    ".inc": {
+      "files": 1,
+      "bytes": 941,
+      "text_lines": 0
+    },
+    ".agda-lib": {
+      "files": 15,
+      "bytes": 856,
+      "text_lines": 44
+    },
+    ".conf": {
+      "files": 1,
+      "bytes": 807,
+      "text_lines": 0
+    },
+    ".html": {
+      "files": 1,
+      "bytes": 739,
+      "text_lines": 28
+    },
+    ".crates": {
+      "files": 2,
+      "bytes": 458,
+      "text_lines": 0
+    },
+    ".notice": {
+      "files": 2,
+      "bytes": 404,
+      "text_lines": 0
+    },
+    ".shtml": {
+      "files": 1,
+      "bytes": 278,
+      "text_lines": 0
+    },
+    ".status": {
+      "files": 97,
+      "bytes": 260,
+      "text_lines": 97
+    },
+    ".same": {
+      "files": 2,
+      "bytes": 179,
+      "text_lines": 0
+    },
+    ".cfg": {
+      "files": 1,
+      "bytes": 65,
+      "text_lines": 3
+    }
+  }
+}

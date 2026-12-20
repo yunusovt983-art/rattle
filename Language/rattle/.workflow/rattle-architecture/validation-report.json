@@ -1,0 +1,24 @@
+{
+  "generated_at_utc": "2026-12-20T00:55:17+00:00",
+  "totals": {
+    "notes": 44,
+    "diagrams": 32,
+    "citations": 200,
+    "wikilinks": 479
+  },
+  "errors": [],
+  "warnings": [],
+  "manifest": {
+    "checked": true,
+    "errors": 0,
+    "entries": 59147,
+    "missing": [],
+    "extra": []
+  },
+  "mermaid_render": {
+    "attempted": true,
+    "ok": 32,
+    "failed": 0,
+    "examples": []
+  }
+}

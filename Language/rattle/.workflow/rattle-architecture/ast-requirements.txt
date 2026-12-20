@@ -1,0 +1,6 @@
+# Python (pip install --target .tmp/rattle-ast/pylib -r ast-requirements.txt)
+tree-sitter==0.26.1
+tree-sitter-rust==0.24.2
+
+# Node (npm install --prefix .tmp/rattle-ast):
+# tree-sitter-cli@0.27.3

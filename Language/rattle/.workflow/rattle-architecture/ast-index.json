@@ -1,0 +1,4426 @@
+{
+  "schema": 1,
+  "generated_at_utc": "2026-12-20T00:27:04+00:00",
+  "source": "/Volumes/Kingston/Wiki_Arch/reference_Language/rattle-main",
+  "policy": "regular files only; symlinks skipped; .core.antt excluded",
+  "parsers": {
+    "antt": {
+      "tool": "tree-sitter-antt grammar from antt/editors/tree-sitter",
+      "tree_sitter": "0.26.1",
+      "grammar_abi": 15,
+      "files": 38217,
+      "errors": 51
+    },
+    "rust": {
+      "tool": "tree_sitter_rust 0.24.2 / tree-sitter 0.26.1",
+      "files": 1604,
+      "errors": 4
+    },
+    "rattle": {
+      "tool": "structural token scanner (no tree-sitter grammar in snapshot)",
+      "files": 7643,
+      "limitation": "not a parser; token/brace-aware item count only"
+    }
+  },
+  "antt": {
+    "files": 38217,
+    "bytes": 512379282,
+    "nodes": 112538519,
+    "core_antt_excluded": 2316,
+    "parse_errors": 51,
+    "error_paths": [
+      "antt/mathlib/third_party/mathlib/src/Base/Tuples.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Algebra.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Analysis.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Base.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Category.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Commutative.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Data.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Decidable/Data.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Decidable/Ring.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Limits.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/MeasurableData.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Measure.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Order.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Parts/Algebra.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Parts/Analysis.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Parts/Base.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Parts/Category.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Parts/Commutative.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Parts/CommutativeAlgebra.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Parts/Data.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Parts/FinsetPointwise.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Parts/Limits.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Parts/Measure.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Parts/Order.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Parts/Ring.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Parts/TopCat.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Parts/Topology.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Properties/Algebra.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Properties/Analysis.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Properties/Base.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Properties/Category.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Properties/Commutative.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Properties/Data.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Properties/Limits.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Properties/Measure.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Properties/Order.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Properties/Ring.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Properties/Topology.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/RealAnalysis.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Ring.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Roads.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/SpecialCases/Numbers.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Steps/Algebra.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Steps/Analysis.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Steps/Data.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Steps/Ring.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Steps/Topology.antt",
+      "antt/mathlib/third_party/mathlib/src/Instances/Topology.antt",
+      "antt/mathlib/third_party/mathlib/src/SolverAdapter/ByReal/Instances.antt",
+      "antt/mathlib/third_party/mathlib/src/SolverAdapter/Steps/Upward.antt",
+      "antt/tools/statement-faults/texts/D7-boundary-after-at.antt"
+    ],
+    "top_level": {
+      "use_declaration": 686216,
+      "comment": 298206,
+      "clause": 283091,
+      "mod_declaration": 196332,
+      "signature": 195784,
+      "unfolding_declaration": 18344,
+      "ruleset_declaration": 9431,
+      "record_declaration": 9250,
+      "data_declaration": 8510,
+      "fixity_declaration": 1525,
+      "mutual_declaration": 532,
+      "module_declaration": 222,
+      "ERROR": 192,
+      "open_declaration": 40
+    },
+    "by_group": {
+      "antt/mathlib": {
+        "files": 11230,
+        "bytes": 335515363,
+        "nodes": 71376170,
+        "parse_errors": 50,
+        "top": {
+          "use_declaration": 321443,
+          "comment": 172408,
+          "mod_declaration": 148853,
+          "clause": 20807,
+          "signature": 19056,
+          "ruleset_declaration": 9241,
+          "unfolding_declaration": 4926,
+          "record_declaration": 2424,
+          "fixity_declaration": 511,
+          "ERROR": 192,
+          "data_declaration": 96,
+          "mutual_declaration": 7
+        }
+      },
+      "rattle/compiler/backend": {
+        "files": 10415,
+        "bytes": 91398194,
+        "nodes": 21096372,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 186688,
+          "clause": 119637,
+          "signature": 72969,
+          "comment": 41526,
+          "mod_declaration": 20663,
+          "unfolding_declaration": 4703,
+          "record_declaration": 3629,
+          "data_declaration": 476,
+          "mutual_declaration": 50,
+          "fixity_declaration": 37,
+          "ruleset_declaration": 18
+        }
+      },
+      "rattle/library/core": {
+        "files": 1041,
+        "bytes": 9209354,
+        "nodes": 2226407,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 21628,
+          "clause": 12823,
+          "signature": 9684,
+          "comment": 4516,
+          "mod_declaration": 2168,
+          "unfolding_declaration": 784,
+          "record_declaration": 258,
+          "ruleset_declaration": 28,
+          "data_declaration": 18,
+          "fixity_declaration": 4,
+          "mutual_declaration": 3
+        }
+      },
+      "rattle/library/std": {
+        "files": 669,
+        "bytes": 8799949,
+        "nodes": 1947309,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 15542,
+          "clause": 5681,
+          "signature": 4630,
+          "comment": 2558,
+          "mod_declaration": 1631,
+          "unfolding_declaration": 142,
+          "record_declaration": 114,
+          "ruleset_declaration": 15,
+          "data_declaration": 11
+        }
+      },
+      "antt/third_party": {
+        "files": 579,
+        "bytes": 4879362,
+        "nodes": 1451274,
+        "parse_errors": 0,
+        "top": {
+          "comment": 8389,
+          "clause": 6581,
+          "signature": 4568,
+          "use_declaration": 2853,
+          "unfolding_declaration": 1220,
+          "mod_declaration": 748,
+          "fixity_declaration": 107,
+          "data_declaration": 91,
+          "record_declaration": 40,
+          "mutual_declaration": 3,
+          "ruleset_declaration": 2,
+          "open_declaration": 1
+        }
+      },
+      "antt/fixtures": {
+        "files": 4407,
+        "bytes": 5018379,
+        "nodes": 1387442,
+        "parse_errors": 0,
+        "top": {
+          "comment": 23225,
+          "clause": 21131,
+          "signature": 15670,
+          "data_declaration": 6313,
+          "mod_declaration": 4157,
+          "use_declaration": 2780,
+          "record_declaration": 579,
+          "fixity_declaration": 544,
+          "mutual_declaration": 382,
+          "unfolding_declaration": 184,
+          "ruleset_declaration": 23,
+          "open_declaration": 8
+        }
+      },
+      "rattle/logic/contracts": {
+        "files": 587,
+        "bytes": 5692125,
+        "nodes": 1284002,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 19420,
+          "clause": 5962,
+          "signature": 5177,
+          "comment": 4145,
+          "mod_declaration": 1594,
+          "data_declaration": 149,
+          "record_declaration": 122,
+          "unfolding_declaration": 24,
+          "fixity_declaration": 2,
+          "mutual_declaration": 2
+        }
+      },
+      "x86-model/x86": {
+        "files": 408,
+        "bytes": 4655925,
+        "nodes": 1141462,
+        "parse_errors": 0,
+        "top": {
+          "clause": 13857,
+          "signature": 8225,
+          "use_declaration": 8006,
+          "comment": 4471,
+          "unfolding_declaration": 1734,
+          "mod_declaration": 459,
+          "data_declaration": 343,
+          "record_declaration": 231,
+          "module_declaration": 149,
+          "fixity_declaration": 3,
+          "ruleset_declaration": 1
+        }
+      },
+      "rattle/logic/checker": {
+        "files": 222,
+        "bytes": 3204345,
+        "nodes": 736364,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 7910,
+          "clause": 2590,
+          "signature": 1618,
+          "comment": 1049,
+          "mod_declaration": 675,
+          "record_declaration": 66,
+          "data_declaration": 30,
+          "mutual_declaration": 5,
+          "unfolding_declaration": 4,
+          "ruleset_declaration": 1,
+          "fixity_declaration": 1
+        }
+      },
+      "rattle/examples": {
+        "files": 543,
+        "bytes": 2798103,
+        "nodes": 726454,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 6396,
+          "clause": 4373,
+          "signature": 3504,
+          "comment": 2251,
+          "mod_declaration": 1091,
+          "unfolding_declaration": 597,
+          "record_declaration": 156,
+          "fixity_declaration": 26,
+          "data_declaration": 16,
+          "ruleset_declaration": 16
+        }
+      },
+      "rattle/compiler/lower": {
+        "files": 369,
+        "bytes": 3361391,
+        "nodes": 705336,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 7441,
+          "clause": 3539,
+          "signature": 2554,
+          "comment": 1276,
+          "mod_declaration": 846,
+          "unfolding_declaration": 92,
+          "record_declaration": 87,
+          "data_declaration": 5,
+          "mutual_declaration": 1
+        }
+      },
+      "rattle/logic/sep": {
+        "files": 188,
+        "bytes": 2328971,
+        "nodes": 586276,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 4529,
+          "clause": 1756,
+          "signature": 1012,
+          "comment": 826,
+          "mod_declaration": 560,
+          "record_declaration": 36,
+          "unfolding_declaration": 23,
+          "data_declaration": 23,
+          "fixity_declaration": 1,
+          "mutual_declaration": 1
+        }
+      },
+      "rattle/bootstrap": {
+        "files": 211,
+        "bytes": 2313647,
+        "nodes": 526157,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 4594,
+          "clause": 2594,
+          "signature": 1216,
+          "comment": 820,
+          "mod_declaration": 463,
+          "unfolding_declaration": 128,
+          "record_declaration": 82,
+          "data_declaration": 42,
+          "mutual_declaration": 5,
+          "fixity_declaration": 3
+        }
+      },
+      "antt/lib": {
+        "files": 222,
+        "bytes": 1583898,
+        "nodes": 486855,
+        "parse_errors": 0,
+        "top": {
+          "clause": 3046,
+          "signature": 2344,
+          "use_declaration": 2274,
+          "comment": 1519,
+          "mod_declaration": 527,
+          "unfolding_declaration": 324,
+          "record_declaration": 90,
+          "fixity_declaration": 63,
+          "data_declaration": 49,
+          "ruleset_declaration": 40,
+          "open_declaration": 21
+        }
+      },
+      "rattle/library/heap": {
+        "files": 157,
+        "bytes": 1806880,
+        "nodes": 399700,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 4950,
+          "comment": 511,
+          "clause": 491,
+          "mod_declaration": 426,
+          "signature": 399,
+          "record_declaration": 10,
+          "unfolding_declaration": 8,
+          "data_declaration": 6
+        }
+      },
+      "rattle/logic/typing": {
+        "files": 101,
+        "bytes": 1496136,
+        "nodes": 363900,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 3679,
+          "clause": 1473,
+          "signature": 718,
+          "comment": 489,
+          "mod_declaration": 327,
+          "record_declaration": 43,
+          "data_declaration": 14,
+          "unfolding_declaration": 10
+        }
+      },
+      "antt/port": {
+        "files": 143,
+        "bytes": 1244707,
+        "nodes": 360800,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 1532,
+          "clause": 886,
+          "signature": 788,
+          "comment": 539,
+          "mod_declaration": 447,
+          "unfolding_declaration": 157,
+          "fixity_declaration": 77,
+          "record_declaration": 22,
+          "open_declaration": 7,
+          "data_declaration": 7
+        }
+      },
+      "rattle/third_party": {
+        "files": 165,
+        "bytes": 1434298,
+        "nodes": 352012,
+        "parse_errors": 0,
+        "top": {
+          "clause": 3003,
+          "use_declaration": 2592,
+          "signature": 2167,
+          "comment": 1086,
+          "mod_declaration": 262,
+          "unfolding_declaration": 220,
+          "record_declaration": 65,
+          "data_declaration": 13,
+          "fixity_declaration": 3,
+          "mutual_declaration": 2,
+          "ruleset_declaration": 1
+        }
+      },
+      "rattle/logic/statements": {
+        "files": 147,
+        "bytes": 1354507,
+        "nodes": 308385,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 4077,
+          "clause": 1867,
+          "signature": 1352,
+          "comment": 925,
+          "mod_declaration": 426,
+          "record_declaration": 49,
+          "unfolding_declaration": 25,
+          "mutual_declaration": 7,
+          "data_declaration": 5
+        }
+      },
+      "x86-model/x86-user": {
+        "files": 117,
+        "bytes": 1321515,
+        "nodes": 304852,
+        "parse_errors": 0,
+        "top": {
+          "clause": 3317,
+          "signature": 2640,
+          "use_declaration": 2133,
+          "comment": 1795,
+          "mod_declaration": 116,
+          "record_declaration": 107,
+          "unfolding_declaration": 98,
+          "module_declaration": 68,
+          "data_declaration": 54
+        }
+      },
+      "rattle/compiler/types": {
+        "files": 404,
+        "bytes": 1647292,
+        "nodes": 300346,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 3806,
+          "clause": 2996,
+          "signature": 2284,
+          "comment": 1032,
+          "mod_declaration": 668,
+          "unfolding_declaration": 277,
+          "record_declaration": 53,
+          "ruleset_declaration": 1,
+          "data_declaration": 1
+        }
+      },
+      "rattle/compiler/proving": {
+        "files": 1126,
+        "bytes": 1722058,
+        "nodes": 278273,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 5744,
+          "clause": 3112,
+          "signature": 2810,
+          "comment": 2371,
+          "mod_declaration": 1668,
+          "unfolding_declaration": 30,
+          "record_declaration": 14,
+          "ruleset_declaration": 5,
+          "data_declaration": 2,
+          "mutual_declaration": 2
+        }
+      },
+      "rattle/tests": {
+        "files": 627,
+        "bytes": 1247140,
+        "nodes": 272561,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 5052,
+          "clause": 1789,
+          "comment": 1583,
+          "signature": 1490,
+          "mod_declaration": 615,
+          "unfolding_declaration": 30,
+          "record_declaration": 26,
+          "data_declaration": 14,
+          "ruleset_declaration": 6,
+          "mutual_declaration": 2,
+          "fixity_declaration": 2
+        }
+      },
+      "rattle/compiler/body": {
+        "files": 184,
+        "bytes": 1185018,
+        "nodes": 249542,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 2313,
+          "clause": 1658,
+          "signature": 1253,
+          "comment": 741,
+          "mod_declaration": 369,
+          "record_declaration": 67,
+          "unfolding_declaration": 25,
+          "data_declaration": 19,
+          "fixity_declaration": 3,
+          "mutual_declaration": 2
+        }
+      },
+      "rattle/compiler/syntax": {
+        "files": 240,
+        "bytes": 1167520,
+        "nodes": 245015,
+        "parse_errors": 0,
+        "top": {
+          "clause": 4255,
+          "signature": 2901,
+          "use_declaration": 2374,
+          "unfolding_declaration": 852,
+          "comment": 807,
+          "mod_declaration": 369,
+          "record_declaration": 22,
+          "fixity_declaration": 18,
+          "data_declaration": 10
+        }
+      },
+      "rattle/library/alloc": {
+        "files": 108,
+        "bytes": 1118101,
+        "nodes": 237977,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 3470,
+          "clause": 425,
+          "comment": 379,
+          "signature": 373,
+          "mod_declaration": 317,
+          "record_declaration": 9,
+          "ruleset_declaration": 8,
+          "unfolding_declaration": 5
+        }
+      },
+      "rattle/compiler/resolve": {
+        "files": 304,
+        "bytes": 1242643,
+        "nodes": 189204,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 2321,
+          "clause": 1687,
+          "signature": 1632,
+          "comment": 650,
+          "mod_declaration": 569,
+          "unfolding_declaration": 23,
+          "record_declaration": 7,
+          "data_declaration": 2
+        }
+      },
+      "rattle/compiler/borrowck": {
+        "files": 221,
+        "bytes": 1001304,
+        "nodes": 188480,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 2496,
+          "clause": 1458,
+          "signature": 1346,
+          "comment": 607,
+          "mod_declaration": 437,
+          "record_declaration": 38,
+          "unfolding_declaration": 33,
+          "data_declaration": 2
+        }
+      },
+      "antt/crates/antt": {
+        "files": 93,
+        "bytes": 583293,
+        "nodes": 185880,
+        "parse_errors": 0,
+        "top": {
+          "clause": 3482,
+          "signature": 3148,
+          "comment": 2168,
+          "use_declaration": 154,
+          "record_declaration": 152,
+          "data_declaration": 148,
+          "mod_declaration": 71,
+          "unfolding_declaration": 44,
+          "mutual_declaration": 11,
+          "fixity_declaration": 9,
+          "ruleset_declaration": 2,
+          "open_declaration": 2
+        }
+      },
+      "rattle/logic/semantics": {
+        "files": 134,
+        "bytes": 803679,
+        "nodes": 181512,
+        "parse_errors": 0,
+        "top": {
+          "clause": 2117,
+          "use_declaration": 1518,
+          "signature": 1379,
+          "comment": 800,
+          "mod_declaration": 212,
+          "record_declaration": 57,
+          "data_declaration": 50,
+          "mutual_declaration": 7,
+          "fixity_declaration": 5,
+          "ruleset_declaration": 1
+        }
+      },
+      "rattle/compiler/elaborate": {
+        "files": 300,
+        "bytes": 1144813,
+        "nodes": 171715,
+        "parse_errors": 0,
+        "top": {
+          "clause": 2517,
+          "use_declaration": 2202,
+          "signature": 1867,
+          "comment": 662,
+          "mod_declaration": 543,
+          "unfolding_declaration": 78,
+          "record_declaration": 8,
+          "ruleset_declaration": 1,
+          "data_declaration": 1
+        }
+      },
+      "rattle/library/os": {
+        "files": 64,
+        "bytes": 718865,
+        "nodes": 167858,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 2281,
+          "clause": 332,
+          "comment": 274,
+          "signature": 223,
+          "mod_declaration": 189,
+          "record_declaration": 18,
+          "unfolding_declaration": 2,
+          "data_declaration": 2,
+          "ruleset_declaration": 1
+        }
+      },
+      "rattle/logic/types": {
+        "files": 59,
+        "bytes": 510137,
+        "nodes": 132933,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 1225,
+          "clause": 419,
+          "comment": 220,
+          "mod_declaration": 175,
+          "signature": 166,
+          "unfolding_declaration": 14,
+          "record_declaration": 4,
+          "ruleset_declaration": 2
+        }
+      },
+      "x86-model/third_party": {
+        "files": 54,
+        "bytes": 542548,
+        "nodes": 130969,
+        "parse_errors": 0,
+        "top": {
+          "comment": 1780,
+          "clause": 1751,
+          "use_declaration": 949,
+          "signature": 403,
+          "record_declaration": 8,
+          "fixity_declaration": 7,
+          "unfolding_declaration": 7,
+          "module_declaration": 5,
+          "data_declaration": 3,
+          "mod_declaration": 1
+        }
+      },
+      "rattle/reference": {
+        "files": 109,
+        "bytes": 494981,
+        "nodes": 106176,
+        "parse_errors": 0,
+        "top": {
+          "clause": 1237,
+          "signature": 836,
+          "use_declaration": 763,
+          "comment": 590,
+          "mod_declaration": 181,
+          "data_declaration": 52,
+          "record_declaration": 40,
+          "mutual_declaration": 4,
+          "fixity_declaration": 4
+        }
+      },
+      "rattle/library/third_party": {
+        "files": 36,
+        "bytes": 404411,
+        "nodes": 99049,
+        "parse_errors": 0,
+        "top": {
+          "clause": 918,
+          "signature": 848,
+          "comment": 785,
+          "use_declaration": 767,
+          "mod_declaration": 51,
+          "unfolding_declaration": 39,
+          "record_declaration": 35,
+          "fixity_declaration": 2
+        }
+      },
+      "rattle/logic/floats": {
+        "files": 52,
+        "bytes": 331645,
+        "nodes": 96226,
+        "parse_errors": 0,
+        "top": {
+          "clause": 905,
+          "use_declaration": 733,
+          "signature": 617,
+          "comment": 356,
+          "unfolding_declaration": 118,
+          "mod_declaration": 69,
+          "record_declaration": 11,
+          "data_declaration": 5,
+          "fixity_declaration": 4
+        }
+      },
+      "rattle/compiler/mir": {
+        "files": 127,
+        "bytes": 482463,
+        "nodes": 92001,
+        "parse_errors": 0,
+        "top": {
+          "clause": 1386,
+          "signature": 1109,
+          "use_declaration": 789,
+          "unfolding_declaration": 650,
+          "comment": 331,
+          "mod_declaration": 179,
+          "record_declaration": 11,
+          "ruleset_declaration": 3,
+          "mutual_declaration": 3,
+          "fixity_declaration": 1,
+          "data_declaration": 1
+        }
+      },
+      "rattle/logic/linux": {
+        "files": 47,
+        "bytes": 393110,
+        "nodes": 91506,
+        "parse_errors": 0,
+        "top": {
+          "clause": 863,
+          "use_declaration": 619,
+          "signature": 440,
+          "comment": 277,
+          "mod_declaration": 76,
+          "unfolding_declaration": 28,
+          "data_declaration": 9,
+          "record_declaration": 6
+        }
+      },
+      "rattle/logic/generated": {
+        "files": 89,
+        "bytes": 402008,
+        "nodes": 89370,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 1299,
+          "clause": 1108,
+          "signature": 822,
+          "comment": 566,
+          "mod_declaration": 212,
+          "record_declaration": 77,
+          "data_declaration": 18,
+          "mutual_declaration": 2,
+          "fixity_declaration": 1,
+          "unfolding_declaration": 1
+        }
+      },
+      "antt/docs": {
+        "files": 43,
+        "bytes": 181510,
+        "nodes": 78277,
+        "parse_errors": 0,
+        "top": {
+          "clause": 704,
+          "signature": 450,
+          "comment": 261,
+          "data_declaration": 62,
+          "mod_declaration": 53,
+          "unfolding_declaration": 42,
+          "use_declaration": 29,
+          "fixity_declaration": 11,
+          "record_declaration": 10,
+          "mutual_declaration": 5,
+          "open_declaration": 1
+        }
+      },
+      "rattle/compiler/traits": {
+        "files": 131,
+        "bytes": 488607,
+        "nodes": 74846,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 971,
+          "clause": 919,
+          "signature": 877,
+          "comment": 276,
+          "mod_declaration": 242,
+          "unfolding_declaration": 8,
+          "record_declaration": 6
+        }
+      },
+      "rattle/compiler/lemmas": {
+        "files": 72,
+        "bytes": 289639,
+        "nodes": 71846,
+        "parse_errors": 0,
+        "top": {
+          "clause": 605,
+          "use_declaration": 545,
+          "signature": 399,
+          "comment": 379,
+          "mod_declaration": 162,
+          "unfolding_declaration": 28,
+          "record_declaration": 19,
+          "ruleset_declaration": 11,
+          "data_declaration": 4,
+          "fixity_declaration": 2
+        }
+      },
+      "rattle/compiler/typeck": {
+        "files": 160,
+        "bytes": 459206,
+        "nodes": 69219,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 1139,
+          "clause": 807,
+          "signature": 774,
+          "comment": 341,
+          "mod_declaration": 303,
+          "unfolding_declaration": 158,
+          "record_declaration": 6,
+          "data_declaration": 1
+        }
+      },
+      "rattle/logic/swapping": {
+        "files": 20,
+        "bytes": 275782,
+        "nodes": 68608,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 640,
+          "clause": 453,
+          "signature": 227,
+          "comment": 79,
+          "mod_declaration": 59,
+          "record_declaration": 9,
+          "data_declaration": 3,
+          "unfolding_declaration": 3
+        }
+      },
+      "rattle/logic/descriptions": {
+        "files": 60,
+        "bytes": 296762,
+        "nodes": 64949,
+        "parse_errors": 0,
+        "top": {
+          "clause": 853,
+          "use_declaration": 846,
+          "signature": 589,
+          "comment": 459,
+          "mod_declaration": 136,
+          "record_declaration": 100,
+          "data_declaration": 19,
+          "fixity_declaration": 2,
+          "mutual_declaration": 1
+        }
+      },
+      "rattle/logic/assembly": {
+        "files": 35,
+        "bytes": 225350,
+        "nodes": 58855,
+        "parse_errors": 0,
+        "top": {
+          "clause": 1896,
+          "signature": 1106,
+          "use_declaration": 288,
+          "comment": 217,
+          "mod_declaration": 41,
+          "data_declaration": 35,
+          "unfolding_declaration": 23,
+          "record_declaration": 12
+        }
+      },
+      "rattle/logic/guarantees": {
+        "files": 47,
+        "bytes": 247059,
+        "nodes": 55159,
+        "parse_errors": 0,
+        "top": {
+          "clause": 714,
+          "use_declaration": 635,
+          "signature": 545,
+          "comment": 266,
+          "mod_declaration": 69,
+          "record_declaration": 17,
+          "unfolding_declaration": 9,
+          "data_declaration": 5,
+          "mutual_declaration": 1
+        }
+      },
+      "rattle/compiler/encoding": {
+        "files": 83,
+        "bytes": 265867,
+        "nodes": 54907,
+        "parse_errors": 0,
+        "top": {
+          "clause": 607,
+          "use_declaration": 606,
+          "signature": 534,
+          "comment": 222,
+          "unfolding_declaration": 148,
+          "mod_declaration": 118,
+          "record_declaration": 15,
+          "ruleset_declaration": 1,
+          "fixity_declaration": 1
+        }
+      },
+      "rattle/compiler/base": {
+        "files": 149,
+        "bytes": 248898,
+        "nodes": 53853,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 713,
+          "clause": 396,
+          "comment": 378,
+          "signature": 330,
+          "mod_declaration": 225,
+          "unfolding_declaration": 36,
+          "record_declaration": 10
+        }
+      },
+      "rattle/compiler/known": {
+        "files": 53,
+        "bytes": 244324,
+        "nodes": 48933,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 810,
+          "clause": 283,
+          "signature": 231,
+          "comment": 165,
+          "mod_declaration": 108,
+          "record_declaration": 18,
+          "unfolding_declaration": 14,
+          "data_declaration": 2
+        }
+      },
+      "rattle/library/arena": {
+        "files": 24,
+        "bytes": 226373,
+        "nodes": 48875,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 940,
+          "comment": 78,
+          "clause": 71,
+          "signature": 64,
+          "mod_declaration": 60,
+          "unfolding_declaration": 3,
+          "record_declaration": 1
+        }
+      },
+      "rattle/logic/specs": {
+        "files": 49,
+        "bytes": 196764,
+        "nodes": 46638,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 613,
+          "clause": 365,
+          "comment": 237,
+          "signature": 189,
+          "mod_declaration": 137,
+          "record_declaration": 34,
+          "data_declaration": 9,
+          "fixity_declaration": 1
+        }
+      },
+      "rattle/compiler/engine": {
+        "files": 69,
+        "bytes": 230596,
+        "nodes": 45909,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 498,
+          "clause": 261,
+          "signature": 197,
+          "comment": 194,
+          "mod_declaration": 128,
+          "unfolding_declaration": 25,
+          "record_declaration": 4,
+          "data_declaration": 2
+        }
+      },
+      "rattle/logic/reordering": {
+        "files": 15,
+        "bytes": 170886,
+        "nodes": 41469,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 274,
+          "clause": 263,
+          "signature": 141,
+          "comment": 62,
+          "mod_declaration": 36,
+          "record_declaration": 4,
+          "data_declaration": 1,
+          "mutual_declaration": 1
+        }
+      },
+      "rattle/logic/glue": {
+        "files": 29,
+        "bytes": 178596,
+        "nodes": 40931,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 521,
+          "clause": 241,
+          "signature": 142,
+          "comment": 130,
+          "mod_declaration": 78,
+          "record_declaration": 4
+        }
+      },
+      "rattle/compiler/driver": {
+        "files": 118,
+        "bytes": 223859,
+        "nodes": 40669,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 831,
+          "clause": 423,
+          "signature": 323,
+          "comment": 265,
+          "mod_declaration": 196,
+          "record_declaration": 3,
+          "unfolding_declaration": 2,
+          "data_declaration": 2
+        }
+      },
+      "rattle/compiler/interpreter": {
+        "files": 82,
+        "bytes": 191229,
+        "nodes": 34128,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 592,
+          "clause": 338,
+          "signature": 293,
+          "comment": 199,
+          "mod_declaration": 147,
+          "unfolding_declaration": 39,
+          "record_declaration": 8,
+          "data_declaration": 2,
+          "mutual_declaration": 1
+        }
+      },
+      "rattle/logic/coroutines": {
+        "files": 12,
+        "bytes": 135233,
+        "nodes": 32769,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 338,
+          "clause": 65,
+          "comment": 62,
+          "signature": 44,
+          "mod_declaration": 34,
+          "record_declaration": 8,
+          "data_declaration": 3,
+          "fixity_declaration": 2
+        }
+      },
+      "antt/tools": {
+        "files": 141,
+        "bytes": 118569,
+        "nodes": 30894,
+        "parse_errors": 1,
+        "top": {
+          "comment": 815,
+          "clause": 618,
+          "signature": 504,
+          "data_declaration": 48,
+          "use_declaration": 38,
+          "mod_declaration": 19,
+          "mutual_declaration": 11,
+          "record_declaration": 7,
+          "fixity_declaration": 6,
+          "unfolding_declaration": 4
+        }
+      },
+      "rattle/logic/ownership": {
+        "files": 40,
+        "bytes": 117452,
+        "nodes": 26719,
+        "parse_errors": 0,
+        "top": {
+          "clause": 405,
+          "use_declaration": 402,
+          "signature": 222,
+          "comment": 210,
+          "mod_declaration": 95,
+          "record_declaration": 27,
+          "data_declaration": 9,
+          "fixity_declaration": 2,
+          "mutual_declaration": 1
+        }
+      },
+      "antt/crates/antt-matches": {
+        "files": 145,
+        "bytes": 71193,
+        "nodes": 24690,
+        "parse_errors": 0,
+        "top": {
+          "clause": 469,
+          "comment": 325,
+          "signature": 225,
+          "use_declaration": 154,
+          "data_declaration": 136,
+          "mod_declaration": 2,
+          "mutual_declaration": 1
+        }
+      },
+      "rattle/compiler/cli": {
+        "files": 79,
+        "bytes": 113882,
+        "nodes": 22053,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 409,
+          "clause": 190,
+          "comment": 189,
+          "signature": 172,
+          "mod_declaration": 117,
+          "record_declaration": 7,
+          "unfolding_declaration": 3,
+          "data_declaration": 2
+        }
+      },
+      "antt/crates/antt-elab": {
+        "files": 28,
+        "bytes": 85415,
+        "nodes": 18554,
+        "parse_errors": 0,
+        "top": {
+          "clause": 330,
+          "comment": 285,
+          "signature": 228,
+          "use_declaration": 73,
+          "fixity_declaration": 49,
+          "data_declaration": 38,
+          "mod_declaration": 16,
+          "mutual_declaration": 6,
+          "record_declaration": 5,
+          "ruleset_declaration": 2
+        }
+      },
+      "rattle/logic/triples": {
+        "files": 24,
+        "bytes": 86904,
+        "nodes": 18315,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 284,
+          "clause": 153,
+          "comment": 134,
+          "signature": 96,
+          "mod_declaration": 61,
+          "record_declaration": 27,
+          "data_declaration": 12,
+          "fixity_declaration": 2
+        }
+      },
+      "rattle/library/access": {
+        "files": 8,
+        "bytes": 74610,
+        "nodes": 15465,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 367,
+          "clause": 43,
+          "comment": 34,
+          "signature": 25,
+          "mod_declaration": 24,
+          "record_declaration": 2
+        }
+      },
+      "rattle/compiler/pool": {
+        "files": 44,
+        "bytes": 73123,
+        "nodes": 14085,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 237,
+          "clause": 138,
+          "signature": 124,
+          "comment": 112,
+          "mod_declaration": 66,
+          "unfolding_declaration": 7,
+          "record_declaration": 1
+        }
+      },
+      "rattle/library/bump": {
+        "files": 11,
+        "bytes": 65287,
+        "nodes": 12849,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 304,
+          "comment": 32,
+          "mod_declaration": 23,
+          "signature": 20,
+          "clause": 20,
+          "unfolding_declaration": 1
+        }
+      },
+      "rattle/logic/futures": {
+        "files": 10,
+        "bytes": 55020,
+        "nodes": 12075,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 197,
+          "comment": 37,
+          "clause": 27,
+          "mod_declaration": 24,
+          "signature": 22,
+          "record_declaration": 2
+        }
+      },
+      "antt/bench": {
+        "files": 21,
+        "bytes": 31076,
+        "nodes": 8239,
+        "parse_errors": 0,
+        "top": {
+          "clause": 236,
+          "signature": 187,
+          "comment": 89,
+          "unfolding_declaration": 75,
+          "use_declaration": 63,
+          "mod_declaration": 19,
+          "data_declaration": 7,
+          "fixity_declaration": 5
+        }
+      },
+      "rattle/compiler/antt": {
+        "files": 37,
+        "bytes": 48570,
+        "nodes": 7831,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 148,
+          "clause": 103,
+          "comment": 95,
+          "signature": 92,
+          "mod_declaration": 49,
+          "mutual_declaration": 3,
+          "unfolding_declaration": 2,
+          "record_declaration": 1,
+          "data_declaration": 1,
+          "fixity_declaration": 1
+        }
+      },
+      "antt/crates/antt-native": {
+        "files": 20,
+        "bytes": 20250,
+        "nodes": 5028,
+        "parse_errors": 0,
+        "top": {
+          "clause": 100,
+          "comment": 99,
+          "signature": 67,
+          "unfolding_declaration": 42,
+          "use_declaration": 34,
+          "data_declaration": 2,
+          "fixity_declaration": 2,
+          "ruleset_declaration": 1
+        }
+      },
+      "rattle/logic/foreign": {
+        "files": 6,
+        "bytes": 23281,
+        "nodes": 4960,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 126,
+          "comment": 29,
+          "clause": 28,
+          "signature": 20,
+          "mod_declaration": 11,
+          "record_declaration": 2,
+          "unfolding_declaration": 1
+        }
+      },
+      "rattle/logic/routines": {
+        "files": 4,
+        "bytes": 16403,
+        "nodes": 3826,
+        "parse_errors": 0,
+        "top": {
+          "clause": 60,
+          "use_declaration": 47,
+          "signature": 26,
+          "comment": 19,
+          "mod_declaration": 7,
+          "record_declaration": 4,
+          "data_declaration": 2
+        }
+      },
+      "rattle/tools": {
+        "files": 26,
+        "bytes": 20101,
+        "nodes": 3709,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 88,
+          "comment": 59,
+          "clause": 55,
+          "signature": 39,
+          "mod_declaration": 28,
+          "unfolding_declaration": 11
+        }
+      },
+      "rattle/logic/assertions": {
+        "files": 7,
+        "bytes": 9941,
+        "nodes": 2534,
+        "parse_errors": 0,
+        "top": {
+          "comment": 28,
+          "use_declaration": 28,
+          "mod_declaration": 15,
+          "clause": 7,
+          "signature": 6,
+          "record_declaration": 4,
+          "data_declaration": 3,
+          "fixity_declaration": 1
+        }
+      },
+      "rattle/library/global": {
+        "files": 4,
+        "bytes": 4556,
+        "nodes": 960,
+        "parse_errors": 0,
+        "top": {
+          "use_declaration": 31,
+          "comment": 14,
+          "signature": 12,
+          "clause": 12,
+          "mod_declaration": 5,
+          "unfolding_declaration": 1
+        }
+      },
+      "rattle/compiler/limits": {
+        "files": 11,
+        "bytes": 6833,
+        "nodes": 754,
+        "parse_errors": 0,
+        "top": {
+          "comment": 25,
+          "use_declaration": 14,
+          "mod_declaration": 9,
+          "signature": 4,
+          "clause": 4
+        }
+      },
+      "rattle/bazel": {
+        "files": 1,
+        "bytes": 198,
+        "nodes": 17,
+        "parse_errors": 0,
+        "top": {
+          "comment": 3,
+          "use_declaration": 1
+        }
+      }
+    },
+    "top_files_by_nodes": [
+      {
+        "path": "rattle/library/std/proofs/System/Linux/Wrappers.antt",
+        "nodes": 662049,
+        "bytes": 2845579
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/AlgebraicGeometry/StructureSheaf.antt",
+        "nodes": 105599,
+        "bytes": 514260
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/CategoryTheory/Limits/Cones.antt",
+        "nodes": 104805,
+        "bytes": 441097
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/Core/Data/List/Lemmas.antt",
+        "nodes": 97962,
+        "bytes": 331901
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/Names.antt",
+        "nodes": 95653,
+        "bytes": 692788
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/CategoryTheory/Bicategory/Product.antt",
+        "nodes": 91685,
+        "bytes": 429232
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/Geometry/Manifold/Sheaf/Smooth.antt",
+        "nodes": 90064,
+        "bytes": 434431
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/RepresentationTheory/Homological/GroupHomology/LowDegree.antt",
+        "nodes": 87921,
+        "bytes": 420802
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/CategoryTheory/Sites/Hypercover/One.antt",
+        "nodes": 83667,
+        "bytes": 340485
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/CategoryTheory/Monoidal/Mon.antt",
+        "nodes": 78913,
+        "bytes": 351030
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/Algebra/Arithmetic/IntDivModLemmas.antt",
+        "nodes": 76400,
+        "bytes": 262396
+      },
+      {
+        "path": "antt/third_party/cubical/src/Cubical/Data/Int/Properties.antt",
+        "nodes": 76112,
+        "bytes": 210166
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/CategoryTheory/WithTerminal/Basic.antt",
+        "nodes": 73777,
+        "bytes": 342763
+      },
+      {
+        "path": "antt/third_party/cubical/src/Cubical/Homotopy/Connected.antt",
+        "nodes": 73452,
+        "bytes": 208767
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/Algebra/Colimit/DirectLimit.antt",
+        "nodes": 72500,
+        "bytes": 248842
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/RepresentationTheory/Homological/GroupHomology/Functoriality.antt",
+        "nodes": 72058,
+        "bytes": 339598
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/RepresentationTheory/Rep/Basic.antt",
+        "nodes": 70809,
+        "bytes": 308736
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/AlgebraicGeometry/Modules/Sheaf.antt",
+        "nodes": 70412,
+        "bytes": 345239
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/Algebra/Category/ModuleCat/ChangeOfRings.antt",
+        "nodes": 69526,
+        "bytes": 302959
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/Algebra/Order/Archimedean/Class.antt",
+        "nodes": 68675,
+        "bytes": 319761
+      }
+    ],
+    "top_files_by_signatures": [
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/Algebra/Arithmetic/IntDivModLemmas.antt",
+        "signatures": 564,
+        "clauses": 567,
+        "nodes": 76400
+      },
+      {
+        "path": "antt/crates/antt/tests/unifier_rules/Stated.antt",
+        "signatures": 510,
+        "clauses": 511,
+        "nodes": 28661
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/Algebra/Arithmetic/NatLemmas.antt",
+        "signatures": 477,
+        "clauses": 532,
+        "nodes": 37085
+      },
+      {
+        "path": "x86-model/x86-user/antt/X86User/Abi/Commands.antt",
+        "signatures": 429,
+        "clauses": 429,
+        "nodes": 4878
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/Algebra/Arithmetic/IntOrder.antt",
+        "signatures": 382,
+        "clauses": 384,
+        "nodes": 24201
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/Algebra/Arithmetic/Nat.antt",
+        "signatures": 353,
+        "clauses": 413,
+        "nodes": 18297
+      },
+      {
+        "path": "antt/third_party/lean4/lib/src/Nat.antt",
+        "signatures": 277,
+        "clauses": 457,
+        "nodes": 21092
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/Algebra/Arithmetic/RatLemmas.antt",
+        "signatures": 271,
+        "clauses": 274,
+        "nodes": 26183
+      },
+      {
+        "path": "antt/third_party/lean4/lib/native/src/Nat.antt",
+        "signatures": 248,
+        "clauses": 248,
+        "nodes": 10324
+      },
+      {
+        "path": "x86-model/x86/antt/X86/Config/Feature.antt",
+        "signatures": 247,
+        "clauses": 250,
+        "nodes": 7375
+      },
+      {
+        "path": "antt/crates/antt/tests/unifier_rules/Fit.antt",
+        "signatures": 229,
+        "clauses": 229,
+        "nodes": 8658
+      },
+      {
+        "path": "antt/port/seplogic/src/Ra/Smoke.antt",
+        "signatures": 212,
+        "clauses": 221,
+        "nodes": 15030
+      },
+      {
+        "path": "antt/mathlib/third_party/mathlib/src/Algebra/Arithmetic/FinLemmas.antt",
+        "signatures": 199,
+        "clauses": 209,
+        "nodes": 22561
+      },
+      {
+        "path": "antt/third_party/cubical/src/Cubical/Data/Int/Properties.antt",
+        "signatures": 182,
+        "clauses": 627,
+        "nodes": 76112
+      },
+      {
+        "path": "rattle/logic/assembly/src/Mnemonics/Registers.antt",
+        "signatures": 171,
+        "clauses": 171,
+        "nodes": 2302
+      },
+      {
+        "path": "x86-model/x86/antt/X86/State/Vmcs.antt",
+        "signatures": 166,
+        "clauses": 166,
+        "nodes": 2348
+      },
+      {
+        "path": "x86-model/x86-user/antt/X86User/Abi/Flags.antt",
+        "signatures": 162,
+        "clauses": 162,
+        "nodes": 2130
+      },
+      {
+        "path": "antt/crates/antt/tests/unifier_rules/SitesMatch.antt",
+        "signatures": 156,
+        "clauses": 245,
+        "nodes": 5582
+      },
+      {
+        "path": "antt/third_party/cubical/src/Cubical/Foundations/HLevels.antt",
+        "signatures": 152,
+        "clauses": 195,
+        "nodes": 30878
+      },
+      {
+        "path": "rattle/compiler/syntax/lemmas/Grammar/Types.antt",
+        "signatures": 151,
+        "clauses": 151,
+        "nodes": 6578
+      }
+    ],
+    "top_import_namespaces": [
+      [
+        "Prim.Native.Nat",
+        16024
+      ],
+      [
+        "std.Path",
+        14174
+      ],
+      [
+        "std.List",
+        11835
+      ],
+      [
+        "std.Bool",
+        8820
+      ],
+      [
+        "std.Logic",
+        8785
+      ],
+      [
+        "mathlib.Prelude.Base",
+        8551
+      ],
+      [
+        "std.Option",
+        7607
+      ],
+      [
+        "RattleGenerated.Prelude",
+        7257
+      ],
+      [
+        "native.List",
+        6534
+      ],
+      [
+        "mathlib.Prelude.Basic",
+        5835
+      ],
+      [
+        "mathlib.Basic.FunLike.Basic.DFunLike",
+        4510
+      ],
+      [
+        "native.Bool",
+        4188
+      ],
+      [
+        "RattleLanguage.Syntax",
+        4096
+      ],
+      [
+        "mathlib.Prelude.Algebra",
+        3616
+      ],
+      [
+        "RattleLanguage.Value",
+        3278
+      ],
+      [
+        "Rattle.goal_lemmas.specs.Bridge",
+        3211
+      ],
+      [
+        "Rattle.goal_lemmas.specs.Loops",
+        3110
+      ],
+      [
+        "std.Logic.Iff",
+        2980
+      ],
+      [
+        "RattleLanguage.Options",
+        2642
+      ],
+      [
+        "RattleLanguage.Types",
+        2355
+      ],
+      [
+        "Rattle.mid.types",
+        2095
+      ],
+      [
+        "mathlib.Algebra.Group.Monoid",
+        2022
+      ],
+      [
+        "mathlib.Prelude.Topology",
+        1922
+      ],
+      [
+        "mathlib.Prelude.Category",
+        1910
+      ],
+      [
+        "mathlib.Base.Steps",
+        1851
+      ],
+      [
+        "mathlib.Core.Data.Function.Injective",
+        1736
+      ],
+      [
+        "mathlib.Logic.Equiv.Defs.Equiv",
+        1655
+      ],
+      [
+        "RattleLemmas.Proofs.Rules",
+        1651
+      ],
+      [
+        "RattleIntegers.Integer",
+        1587
+      ],
+      [
+        "mathlib.Algebra.Ring.Defs",
+        1575
+      ],
+      [
+        "mathlib.Basic.SetLike.Basic.SetLike",
+        1569
+      ],
+      [
+        "RattleAssertions.Assertion",
+        1547
+      ],
+      [
+        "mathlib.Base.Notation",
+        1546
+      ],
+      [
+        "mathlib.Solve.Omega",
+        1519
+      ],
+      [
+        "mathlib.Core.Prelude",
+        1467
+      ],
+      [
+        "mathlib.Algebra.Group.Semigroup",
+        1432
+      ],
+      [
+        "RattleOwnership.Setting",
+        1426
+      ],
+      [
+        "RattleLanguage.Bytes",
+        1331
+      ],
+      [
+        "mathlib.Algebra.Group.Defs",
+        1312
+      ],
+      [
+        "mathlib.Algebra.Group.DivInvMonoid",
+        1312
+      ]
+    ],
+    "seconds": 64.7
+  },
+  "rust": {
+    "files": 1604,
+    "bytes": 53148371,
+    "nodes": 15306976,
+    "parse_errors": 4,
+    "error_paths": [
+      "antt/crates/antt-elab/src/elab/mod.rs",
+      "antt/crates/antt-elab/src/session/entry.rs",
+      "antt/crates/antt-elab/src/tests/standing/in_part.rs",
+      "antt/crates/antt-matches/src/tree/column.rs"
+    ],
+    "top_level": {
+      "line_comment": 48166,
+      "function_item": 18699,
+      "attribute_item": 13153,
+      "use_declaration": 8507,
+      "impl_item": 3581,
+      "const_item": 3470,
+      "struct_item": 3416,
+      "mod_item": 1593,
+      "enum_item": 1163,
+      "type_item": 821,
+      "macro_invocation": 451,
+      "expression_statement": 298,
+      "static_item": 144,
+      "inner_attribute_item": 84,
+      "trait_item": 83,
+      "macro_definition": 67,
+      "extern_crate_declaration": 8,
+      "foreign_mod_item": 3
+    },
+    "types": {
+      "identifier": 2007876,
+      ")": 970577,
+      "(": 970577,
+      ",": 764771,
+      ".": 658993,
+      "field_identifier": 625257,
+      "field_expression": 595484,
+      "call_expression": 563671,
+      "arguments": 563671,
+      "\"": 445512,
+      ";": 311504,
+      "string_content": 283651,
+      "::": 232045,
+      "string_literal": 222756,
+      "=": 204539,
+      "&": 203526,
+      "type_identifier": 199691,
+      "}": 190832,
+      "{": 190832,
+      "token_tree": 187085,
+      "let": 179820,
+      "scoped_identifier": 177747,
+      "let_declaration": 169725,
+      "expression_statement": 168024,
+      "|": 165390,
+      ":": 156344,
+      "self": 141224,
+      "block": 135659,
+      "line_comment": 119643,
+      "//": 119643,
+      "integer_literal": 118198,
+      "]": 117426,
+      "[": 117426,
+      "escape_sequence": 106670,
+      "!": 101872,
+      "reference_expression": 101775,
+      "doc_comment": 89495,
+      "/": 82445,
+      "parameter": 81590,
+      "outer_doc_comment_marker": 81366,
+      "binary_expression": 78718,
+      "closure_expression": 74280,
+      "closure_parameters": 74280,
+      "macro_invocation": 70582,
+      "primitive_type": 68617,
+      "tuple_expression": 65638,
+      "<": 65159,
+      ">": 64270,
+      "mutable_specifier": 59952,
+      "type_arguments": 55420
+    },
+    "groups": {
+      "antt": {
+        "files": 220,
+        "bytes": 4285278,
+        "nodes": 1042478,
+        "functions": 2778,
+        "methods": 438,
+        "impls": 147,
+        "structs": 155,
+        "enums": 42,
+        "traits": 1,
+        "calls": 33561,
+        "matches": 543,
+        "ifs": 851,
+        "loops": 14,
+        "unsafe_blocks": 0,
+        "attributes": 1687
+      },
+      "antt-appendvec": {
+        "files": 5,
+        "bytes": 60088,
+        "nodes": 14155,
+        "functions": 65,
+        "methods": 40,
+        "impls": 15,
+        "structs": 8,
+        "enums": 2,
+        "traits": 0,
+        "calls": 482,
+        "matches": 2,
+        "ifs": 37,
+        "loops": 2,
+        "unsafe_blocks": 13,
+        "attributes": 42
+      },
+      "antt-bytes": {
+        "files": 10,
+        "bytes": 100970,
+        "nodes": 30903,
+        "functions": 129,
+        "methods": 74,
+        "impls": 21,
+        "structs": 24,
+        "enums": 11,
+        "traits": 3,
+        "calls": 1044,
+        "matches": 44,
+        "ifs": 49,
+        "loops": 3,
+        "unsafe_blocks": 0,
+        "attributes": 67
+      },
+      "antt-cli": {
+        "files": 3,
+        "bytes": 362102,
+        "nodes": 81221,
+        "functions": 189,
+        "methods": 17,
+        "impls": 9,
+        "structs": 14,
+        "enums": 6,
+        "traits": 0,
+        "calls": 3060,
+        "matches": 196,
+        "ifs": 275,
+        "loops": 0,
+        "unsafe_blocks": 0,
+        "attributes": 24
+      },
+      "antt-core": {
+        "files": 17,
+        "bytes": 176578,
+        "nodes": 64529,
+        "functions": 159,
+        "methods": 49,
+        "impls": 18,
+        "structs": 14,
+        "enums": 4,
+        "traits": 1,
+        "calls": 2804,
+        "matches": 55,
+        "ifs": 90,
+        "loops": 2,
+        "unsafe_blocks": 0,
+        "attributes": 67
+      },
+      "antt-elab": {
+        "files": 572,
+        "bytes": 28468275,
+        "nodes": 7134563,
+        "functions": 20160,
+        "methods": 9787,
+        "impls": 1684,
+        "structs": 1399,
+        "enums": 402,
+        "traits": 22,
+        "calls": 246030,
+        "matches": 6732,
+        "ifs": 8547,
+        "loops": 175,
+        "unsafe_blocks": 0,
+        "attributes": 9195
+      },
+      "antt-export": {
+        "files": 18,
+        "bytes": 166331,
+        "nodes": 51108,
+        "functions": 150,
+        "methods": 44,
+        "impls": 9,
+        "structs": 12,
+        "enums": 3,
+        "traits": 1,
+        "calls": 1918,
+        "matches": 55,
+        "ifs": 60,
+        "loops": 0,
+        "unsafe_blocks": 0,
+        "attributes": 43
+      },
+      "antt-formats": {
+        "files": 8,
+        "bytes": 160563,
+        "nodes": 52172,
+        "functions": 198,
+        "methods": 135,
+        "impls": 29,
+        "structs": 32,
+        "enums": 9,
+        "traits": 3,
+        "calls": 2221,
+        "matches": 54,
+        "ifs": 90,
+        "loops": 1,
+        "unsafe_blocks": 0,
+        "attributes": 60
+      },
+      "antt-ide": {
+        "files": 1,
+        "bytes": 19963,
+        "nodes": 2918,
+        "functions": 21,
+        "methods": 21,
+        "impls": 5,
+        "structs": 8,
+        "enums": 5,
+        "traits": 2,
+        "calls": 29,
+        "matches": 1,
+        "ifs": 1,
+        "loops": 0,
+        "unsafe_blocks": 0,
+        "attributes": 13
+      },
+      "antt-lsp": {
+        "files": 5,
+        "bytes": 151975,
+        "nodes": 47483,
+        "functions": 149,
+        "methods": 74,
+        "impls": 17,
+        "structs": 15,
+        "enums": 2,
+        "traits": 0,
+        "calls": 1303,
+        "matches": 56,
+        "ifs": 56,
+        "loops": 0,
+        "unsafe_blocks": 0,
+        "attributes": 33
+      },
+      "antt-matches": {
+        "files": 60,
+        "bytes": 2047879,
+        "nodes": 614873,
+        "functions": 1717,
+        "methods": 694,
+        "impls": 153,
+        "structs": 198,
+        "enums": 112,
+        "traits": 5,
+        "calls": 20534,
+        "matches": 696,
+        "ifs": 649,
+        "loops": 10,
+        "unsafe_blocks": 0,
+        "attributes": 483
+      },
+      "antt-meter": {
+        "files": 1,
+        "bytes": 22595,
+        "nodes": 6465,
+        "functions": 30,
+        "methods": 4,
+        "impls": 3,
+        "structs": 3,
+        "enums": 0,
+        "traits": 0,
+        "calls": 255,
+        "matches": 2,
+        "ifs": 4,
+        "loops": 0,
+        "unsafe_blocks": 0,
+        "attributes": 19
+      },
+      "antt-native": {
+        "files": 8,
+        "bytes": 112343,
+        "nodes": 33789,
+        "functions": 167,
+        "methods": 84,
+        "impls": 10,
+        "structs": 9,
+        "enums": 0,
+        "traits": 0,
+        "calls": 1244,
+        "matches": 29,
+        "ifs": 36,
+        "loops": 1,
+        "unsafe_blocks": 0,
+        "attributes": 54
+      },
+      "antt-process-sys": {
+        "files": 1,
+        "bytes": 5751,
+        "nodes": 917,
+        "functions": 7,
+        "methods": 0,
+        "impls": 0,
+        "structs": 0,
+        "enums": 0,
+        "traits": 0,
+        "calls": 27,
+        "matches": 0,
+        "ifs": 3,
+        "loops": 0,
+        "unsafe_blocks": 7,
+        "attributes": 1
+      },
+      "antt-refiner": {
+        "files": 88,
+        "bytes": 2429061,
+        "nodes": 895431,
+        "functions": 2571,
+        "methods": 2332,
+        "impls": 197,
+        "structs": 195,
+        "enums": 77,
+        "traits": 0,
+        "calls": 37239,
+        "matches": 1424,
+        "ifs": 2134,
+        "loops": 44,
+        "unsafe_blocks": 0,
+        "attributes": 266
+      },
+      "antt-tactics": {
+        "files": 188,
+        "bytes": 3318222,
+        "nodes": 1213156,
+        "functions": 3793,
+        "methods": 3324,
+        "impls": 389,
+        "structs": 445,
+        "enums": 145,
+        "traits": 16,
+        "calls": 49263,
+        "matches": 1448,
+        "ifs": 3372,
+        "loops": 78,
+        "unsafe_blocks": 0,
+        "attributes": 457
+      },
+      "antt-terms": {
+        "files": 42,
+        "bytes": 850171,
+        "nodes": 219162,
+        "functions": 969,
+        "methods": 668,
+        "impls": 143,
+        "structs": 134,
+        "enums": 39,
+        "traits": 7,
+        "calls": 7567,
+        "matches": 217,
+        "ifs": 294,
+        "loops": 2,
+        "unsafe_blocks": 0,
+        "attributes": 422
+      },
+      "antt-text": {
+        "files": 65,
+        "bytes": 2710676,
+        "nodes": 782489,
+        "functions": 2473,
+        "methods": 1404,
+        "impls": 228,
+        "structs": 194,
+        "enums": 83,
+        "traits": 10,
+        "calls": 31105,
+        "matches": 841,
+        "ifs": 1130,
+        "loops": 46,
+        "unsafe_blocks": 0,
+        "attributes": 921
+      },
+      "antt-tree": {
+        "files": 14,
+        "bytes": 262417,
+        "nodes": 55702,
+        "functions": 199,
+        "methods": 182,
+        "impls": 57,
+        "structs": 92,
+        "enums": 59,
+        "traits": 6,
+        "calls": 692,
+        "matches": 23,
+        "ifs": 10,
+        "loops": 1,
+        "unsafe_blocks": 0,
+        "attributes": 164
+      },
+      "antt-values": {
+        "files": 44,
+        "bytes": 1280502,
+        "nodes": 472204,
+        "functions": 1933,
+        "methods": 1781,
+        "impls": 159,
+        "structs": 125,
+        "enums": 40,
+        "traits": 4,
+        "calls": 19809,
+        "matches": 698,
+        "ifs": 1271,
+        "loops": 23,
+        "unsafe_blocks": 23,
+        "attributes": 592
+      },
+      "kernel/judge": {
+        "files": 38,
+        "bytes": 876428,
+        "nodes": 325970,
+        "functions": 1215,
+        "methods": 990,
+        "impls": 113,
+        "structs": 102,
+        "enums": 33,
+        "traits": 2,
+        "calls": 13755,
+        "matches": 434,
+        "ifs": 787,
+        "loops": 14,
+        "unsafe_blocks": 33,
+        "attributes": 501
+      },
+      "kernel/proved": {
+        "files": 75,
+        "bytes": 627035,
+        "nodes": 256698,
+        "functions": 1478,
+        "methods": 119,
+        "impls": 43,
+        "structs": 82,
+        "enums": 9,
+        "traits": 0,
+        "calls": 10681,
+        "matches": 133,
+        "ifs": 1120,
+        "loops": 18,
+        "unsafe_blocks": 24,
+        "attributes": 616
+      },
+      "mathlib/tools": {
+        "files": 76,
+        "bytes": 2729107,
+        "nodes": 1378015,
+        "functions": 2843,
+        "methods": 1873,
+        "impls": 147,
+        "structs": 191,
+        "enums": 71,
+        "traits": 0,
+        "calls": 57761,
+        "matches": 1241,
+        "ifs": 7565,
+        "loops": 110,
+        "unsafe_blocks": 8,
+        "attributes": 306
+      },
+      "third_party": {
+        "files": 12,
+        "bytes": 328278,
+        "nodes": 84244,
+        "functions": 241,
+        "methods": 153,
+        "impls": 42,
+        "structs": 15,
+        "enums": 9,
+        "traits": 0,
+        "calls": 2720,
+        "matches": 109,
+        "ifs": 242,
+        "loops": 10,
+        "unsafe_blocks": 1,
+        "attributes": 94
+      },
+      "tools/agda2antt": {
+        "files": 33,
+        "bytes": 1595783,
+        "nodes": 446331,
+        "functions": 986,
+        "methods": 299,
+        "impls": 64,
+        "structs": 80,
+        "enums": 34,
+        "traits": 0,
+        "calls": 18567,
+        "matches": 607,
+        "ifs": 1203,
+        "loops": 18,
+        "unsafe_blocks": 0,
+        "attributes": 262
+      }
+    },
+    "prod": {
+      "functions": 30438,
+      "methods": 22587,
+      "impls": 3221,
+      "structs": 3063,
+      "enums": 1084,
+      "traits": 79,
+      "calls": 403220,
+      "matches": 13772,
+      "ifs": 27472,
+      "loops": 542,
+      "unsafe_blocks": 101,
+      "files": 1018,
+      "nodes": 10060614
+    },
+    "tests": {
+      "files": 586,
+      "nodes": 5246362,
+      "functions": 14182,
+      "methods": 1999
+    },
+    "top_functions": [
+      {
+        "lines": 2131,
+        "line": 2819,
+        "name": "word",
+        "path": "antt/crates/antt-elab/src/matter/scope.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 1323,
+        "line": 7003,
+        "name": "tell_at_the_horizon",
+        "path": "antt/crates/antt-elab/src/elab/shows/mod.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 1276,
+        "line": 697,
+        "name": "normal_forms",
+        "path": "antt/crates/antt-elab/src/session/words/shown.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 1266,
+        "line": 10703,
+        "name": "render",
+        "path": "antt/crates/antt-elab/src/elab/shows/mod.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 1244,
+        "line": 802,
+        "name": "word",
+        "path": "antt/crates/antt-elab/src/matter/type_mismatch.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 1144,
+        "line": 4130,
+        "name": "lay_out_once",
+        "path": "antt/crates/antt-text/src/show.rs",
+        "group": "antt-text",
+        "test": false,
+        "method": false
+      },
+      {
+        "lines": 987,
+        "line": 7904,
+        "name": "go",
+        "path": "antt/crates/antt-text/src/copy.rs",
+        "group": "antt-text",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 933,
+        "line": 927,
+        "name": "analyze_in",
+        "path": "antt/crates/antt-elab/src/ide.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": false
+      },
+      {
+        "lines": 814,
+        "line": 581,
+        "name": "derive_within",
+        "path": "antt/crates/antt-terms/src/data.rs",
+        "group": "antt-terms",
+        "test": false,
+        "method": false
+      },
+      {
+        "lines": 784,
+        "line": 5892,
+        "name": "command",
+        "path": "antt/crates/antt-cli/src/lib.rs",
+        "group": "antt-cli",
+        "test": false,
+        "method": false
+      },
+      {
+        "lines": 771,
+        "line": 1288,
+        "name": "close",
+        "path": "antt/crates/antt-elab/src/session/standing.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 759,
+        "line": 2369,
+        "name": "say_what_the_sides_compute_to_unwatched",
+        "path": "antt/crates/antt-elab/src/session/words/shown.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 708,
+        "line": 195,
+        "name": "word",
+        "path": "antt/crates/antt-elab/src/matter/not_structural.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 690,
+        "line": 716,
+        "name": "word",
+        "path": "antt/crates/antt-elab/src/matter/parse.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 648,
+        "line": 381,
+        "name": "dump",
+        "path": "antt/tools/agda2antt/src/main.rs",
+        "group": "tools/agda2antt",
+        "test": false,
+        "method": false
+      },
+      {
+        "lines": 593,
+        "line": 112,
+        "name": "block_decls",
+        "path": "antt/third_party/agda/crates/antt-elab/src/scope/blocks.rs",
+        "group": "third_party",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 586,
+        "line": 1336,
+        "name": "go",
+        "path": "antt/crates/antt-text/src/print.rs",
+        "group": "antt-text",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 582,
+        "line": 7587,
+        "name": "where_two_printed_terms_differ",
+        "path": "antt/crates/antt-elab/src/report.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": false
+      },
+      {
+        "lines": 546,
+        "line": 2907,
+        "name": "mismatch",
+        "path": "antt/crates/antt-elab/src/elab/shows/told/said.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": false
+      },
+      {
+        "lines": 546,
+        "line": 1994,
+        "name": "emit_module",
+        "path": "antt/tools/agda2antt/src/emit/mod.rs",
+        "group": "tools/agda2antt",
+        "test": false,
+        "method": false
+      },
+      {
+        "lines": 538,
+        "line": 72,
+        "name": "main",
+        "path": "antt/mathlib/tools/port/src/run.rs",
+        "group": "mathlib/tools",
+        "test": false,
+        "method": false
+      },
+      {
+        "lines": 528,
+        "line": 429,
+        "name": "word_at",
+        "path": "antt/crates/antt-elab/src/matter/reason.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 520,
+        "line": 18,
+        "name": "tree",
+        "path": "antt/crates/antt-elab/src/elab/shows/matches_sem/owned/tree.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": false
+      },
+      {
+        "lines": 516,
+        "line": 194,
+        "name": "word",
+        "path": "antt/crates/antt-elab/src/matter/index_equation_not_solved.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 506,
+        "line": 668,
+        "name": "admit_group_here",
+        "path": "antt/crates/antt-elab/src/session/groups.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 494,
+        "line": 5716,
+        "name": "enter_tables",
+        "path": "antt/crates/antt-elab/src/artifact.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": false
+      },
+      {
+        "lines": 494,
+        "line": 420,
+        "name": "word",
+        "path": "antt/crates/antt-elab/src/matter/cannot_infer.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 487,
+        "line": 2005,
+        "name": "function_clauses",
+        "path": "antt/tools/agda2antt/src/emit/decl.rs",
+        "group": "tools/agda2antt",
+        "test": false,
+        "method": false
+      },
+      {
+        "lines": 476,
+        "line": 84,
+        "name": "recursion",
+        "path": "antt/crates/antt-elab/src/elab/shows/matches_sem/owned/recursion.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": false
+      },
+      {
+        "lines": 470,
+        "line": 273,
+        "name": "admit_recorded",
+        "path": "antt/crates/antt-elab/src/session/recorded.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 469,
+        "line": 1491,
+        "name": "import_item",
+        "path": "antt/crates/antt-elab/src/scope/imports.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 437,
+        "line": 1761,
+        "name": "word",
+        "path": "antt/crates/antt-elab/src/matter/scope.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 437,
+        "line": 202,
+        "name": "prelude",
+        "path": "antt/crates/antt-elab/src/session/prelude.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": false
+      },
+      {
+        "lines": 432,
+        "line": 1519,
+        "name": "pat_lam_inner",
+        "path": "antt/tools/agda2antt/src/emit/term.rs",
+        "group": "tools/agda2antt",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 414,
+        "line": 609,
+        "name": "told_by_the_core",
+        "path": "antt/crates/antt-elab/src/session/words/telling.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 405,
+        "line": 872,
+        "name": "prepare_all",
+        "path": "antt/crates/antt-text/src/session.rs",
+        "group": "antt-text",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 404,
+        "line": 1131,
+        "name": "write_parts",
+        "path": "antt/crates/antt-elab/src/session/checks.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": false
+      },
+      {
+        "lines": 401,
+        "line": 1927,
+        "name": "its_file_holds",
+        "path": "antt/crates/antt-elab/src/session/checking.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      },
+      {
+        "lines": 388,
+        "line": 1239,
+        "name": "parts",
+        "path": "antt/crates/antt-elab/src/carried.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": false
+      },
+      {
+        "lines": 380,
+        "line": 1127,
+        "name": "seq_item",
+        "path": "antt/crates/antt-elab/src/scope/expr.rs",
+        "group": "antt-elab",
+        "test": false,
+        "method": true
+      }
+    ],
+    "top_test_functions": [
+      {
+        "lines": 1284,
+        "line": 2066,
+        "name": "candidates",
+        "path": "antt/crates/antt/tests/incremental_oracle.rs",
+        "group": "antt",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 1104,
+        "line": 23,
+        "name": "samples",
+        "path": "antt/crates/antt-elab/src/tests/matches_words/tree.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 1073,
+        "line": 4196,
+        "name": "what_the_matcher_noted_is_held_to_its_type_before_anything_computes_with_it",
+        "path": "antt/crates/antt-elab/src/tests/rw.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 1010,
+        "line": 4281,
+        "name": "a_reference_written_in_one_place_alone_is_kept_or_is_known_to_be_dropped",
+        "path": "antt/crates/antt-elab/src/tests/the_builder_against_a_text.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 1007,
+        "line": 4282,
+        "name": "test",
+        "path": "antt/crates/antt-elab/src/tests/the_builder_against_a_text.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 910,
+        "line": 5276,
+        "name": "what_the_matcher_noted_is_held_on_six_roads_more",
+        "path": "antt/crates/antt-elab/src/tests/rw.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 708,
+        "line": 6190,
+        "name": "what_is_not_confirmed_displaces_nothing",
+        "path": "antt/crates/antt-elab/src/tests/rw.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 659,
+        "line": 17,
+        "name": "samples",
+        "path": "antt/crates/antt-elab/src/tests/matches_words/recursion.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 635,
+        "line": 2736,
+        "name": "a_block_that_no_recursion_serves_is_told_the_reason_that_holds_where_it_holds",
+        "path": "antt/crates/antt-elab/src/tests/matches_words_of_texts.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 578,
+        "line": 2223,
+        "name": "no_use_line_is_spelled_out_that_the_file_cannot_write",
+        "path": "antt/crates/antt-elab/src/tests/unfolding_help.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 559,
+        "line": 1691,
+        "name": "refusals_as_data",
+        "path": "antt/crates/antt-elab/src/tests/rw_list.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 558,
+        "line": 298,
+        "name": "each_slip_gets_the_error_the_primer_names",
+        "path": "antt/crates/antt/tests/primer.rs",
+        "group": "antt",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 548,
+        "line": 32,
+        "name": "samples",
+        "path": "antt/crates/antt-elab/src/tests/matches_words/equations.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 472,
+        "line": 11654,
+        "name": "a_refusal_in_a_clause_shows_a_recursive_call_as_it_is_written",
+        "path": "antt/crates/antt-elab/src/tests/modules.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 459,
+        "line": 1186,
+        "name": "a_share_of_the_edits",
+        "path": "antt/crates/antt-elab/src/tests/filled.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 451,
+        "line": 5694,
+        "name": "fill",
+        "path": "antt/crates/antt-elab/src/tests/plugin.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": true
+      },
+      {
+        "lines": 422,
+        "line": 4260,
+        "name": "scenario",
+        "path": "antt/crates/antt/tests/incremental_oracle.rs",
+        "group": "antt",
+        "test": true,
+        "method": true
+      },
+      {
+        "lines": 419,
+        "line": 22621,
+        "name": "a_variable_hides_a_path_of_its_spelling",
+        "path": "antt/crates/antt-elab/src/tests/modules.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 396,
+        "line": 6717,
+        "name": "what_a_scope_lends_or_opens_amiss_is_refused",
+        "path": "antt/crates/antt-elab/src/tests/plugin.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 364,
+        "line": 17614,
+        "name": "an_import_loaded_from_its_checked_artifact_elaborates_its_importer_identically",
+        "path": "antt/crates/antt-elab/src/tests/modules.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 361,
+        "line": 427,
+        "name": "term",
+        "path": "antt/crates/antt-elab/src/tests/cubical_through_the_builder.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": true
+      },
+      {
+        "lines": 360,
+        "line": 14,
+        "name": "samples",
+        "path": "antt/crates/antt-elab/src/tests/matches_words/cubes.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 351,
+        "line": 601,
+        "name": "a_types_head_is_computed_as_the_kernel_computes_it",
+        "path": "antt/crates/antt-elab/src/tests/abstract_nf.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 350,
+        "line": 1638,
+        "name": "a_leaf_that_comes_with_a_term_is_read_as_a_files_and_begins_at_a_library",
+        "path": "antt/crates/antt-elab/src/tests/attack_priv.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      },
+      {
+        "lines": 348,
+        "line": 2281,
+        "name": "refusals_as_data",
+        "path": "antt/crates/antt-elab/src/tests/cc.rs",
+        "group": "antt-elab",
+        "test": true,
+        "method": false
+      }
+    ],
+    "top_files": [
+      {
+        "path": "antt/crates/antt-elab/src/elab/shows/mod.rs",
+        "nodes": 174773,
+        "functions": 461,
+        "calls": 7463
+      },
+      {
+        "path": "antt/crates/antt-text/src/copy.rs",
+        "nodes": 121555,
+        "functions": 351,
+        "calls": 4745
+      },
+      {
+        "path": "antt/crates/antt-elab/src/report.rs",
+        "nodes": 112680,
+        "functions": 345,
+        "calls": 3468
+      },
+      {
+        "path": "antt/mathlib/tools/port/src/dec_rw.rs",
+        "nodes": 109489,
+        "functions": 143,
+        "calls": 4433
+      },
+      {
+        "path": "antt/crates/antt-elab/src/artifact.rs",
+        "nodes": 99814,
+        "functions": 297,
+        "calls": 3625
+      },
+      {
+        "path": "antt/mathlib/tools/port/src/dec_arith.rs",
+        "nodes": 95872,
+        "functions": 132,
+        "calls": 3952
+      },
+      {
+        "path": "antt/crates/antt-elab/src/session/entry.rs",
+        "nodes": 95569,
+        "functions": 209,
+        "calls": 4046
+      },
+      {
+        "path": "antt/mathlib/tools/port/src/dec_elim.rs",
+        "nodes": 89024,
+        "functions": 122,
+        "calls": 3665
+      },
+      {
+        "path": "antt/crates/antt-cli/src/lib.rs",
+        "nodes": 78645,
+        "functions": 179,
+        "calls": 2959
+      },
+      {
+        "path": "antt/crates/antt-elab/src/session/checking.rs",
+        "nodes": 77473,
+        "functions": 83,
+        "calls": 3743
+      },
+      {
+        "path": "antt/crates/antt-elab/src/print.rs",
+        "nodes": 75679,
+        "functions": 226,
+        "calls": 2996
+      },
+      {
+        "path": "antt/crates/antt-elab/src/elab/mod.rs",
+        "nodes": 73275,
+        "functions": 318,
+        "calls": 2272
+      },
+      {
+        "path": "antt/crates/antt-text/src/show.rs",
+        "nodes": 72749,
+        "functions": 253,
+        "calls": 3102
+      },
+      {
+        "path": "antt/crates/antt-elab/src/elab/seen.rs",
+        "nodes": 71934,
+        "functions": 235,
+        "calls": 3113
+      },
+      {
+        "path": "antt/crates/antt-elab/src/elab/shown_calls.rs",
+        "nodes": 66786,
+        "functions": 136,
+        "calls": 2542
+      },
+      {
+        "path": "antt/crates/antt-elab/src/session/graph.rs",
+        "nodes": 63639,
+        "functions": 193,
+        "calls": 2928
+      },
+      {
+        "path": "antt/crates/antt-elab/src/elab/shows/told/said.rs",
+        "nodes": 55911,
+        "functions": 108,
+        "calls": 1971
+      },
+      {
+        "path": "antt/crates/antt-values/src/read.rs",
+        "nodes": 55180,
+        "functions": 178,
+        "calls": 2485
+      },
+      {
+        "path": "antt/crates/antt-matches/src/model/mod.rs",
+        "nodes": 54488,
+        "functions": 197,
+        "calls": 2195
+      },
+      {
+        "path": "antt/crates/antt-terms/src/syntax.rs",
+        "nodes": 52191,
+        "functions": 215,
+        "calls": 1886
+      },
+      {
+        "path": "antt/tools/agda2antt/src/emit/decl.rs",
+        "nodes": 51788,
+        "functions": 74,
+        "calls": 2293
+      },
+      {
+        "path": "antt/crates/antt-values/src/conv.rs",
+        "nodes": 51570,
+        "functions": 176,
+        "calls": 2206
+      },
+      {
+        "path": "antt/mathlib/tools/port/src/ind.rs",
+        "nodes": 51295,
+        "functions": 80,
+        "calls": 2278
+      },
+      {
+        "path": "antt/crates/antt-elab/src/elab/shows/told.rs",
+        "nodes": 49684,
+        "functions": 98,
+        "calls": 2056
+      },
+      {
+        "path": "antt/crates/antt-text/src/binary.rs",
+        "nodes": 49164,
+        "functions": 133,
+        "calls": 2039
+      }
+    ],
+    "top_traits_implemented": [
+      [
+        "Drop",
+        133
+      ],
+      [
+        "Worded",
+        115
+      ],
+      [
+        "From",
+        80
+      ],
+      [
+        "Tactic",
+        57
+      ],
+      [
+        "Plugin",
+        56
+      ],
+      [
+        "Default",
+        48
+      ],
+      [
+        "std::ops::Deref",
+        38
+      ],
+      [
+        "std::fmt::Debug",
+        37
+      ],
+      [
+        "Clone",
+        36
+      ],
+      [
+        "PartialEq",
+        35
+      ],
+      [
+        "Datum",
+        30
+      ],
+      [
+        "std::fmt::Display",
+        29
+      ],
+      [
+        "Eq",
+        29
+      ],
+      [
+        "Bytes",
+        22
+      ],
+      [
+        "NativeExtension",
+        21
+      ],
+      [
+        "Wire",
+        15
+      ],
+      [
+        "fmt::Debug",
+        14
+      ],
+      [
+        "Modules",
+        14
+      ],
+      [
+        "Admit",
+        13
+      ],
+      [
+        "Send",
+        12
+      ],
+      [
+        "std::error::Error",
+        12
+      ],
+      [
+        "FromIterator",
+        12
+      ],
+      [
+        "std::ops::DerefMut",
+        11
+      ],
+      [
+        "Handles",
+        10
+      ],
+      [
+        "Undo",
+        10
+      ],
+      [
+        "fmt::Display",
+        9
+      ],
+      [
+        "Hasher",
+        9
+      ],
+      [
+        "Source",
+        8
+      ],
+      [
+        "Iterator",
+        8
+      ],
+      [
+        "antt_terms::native::NativeExtension",
+        8
+      ]
+    ],
+    "top_traits_defined": [
+      [
+        "Source",
+        3
+      ],
+      [
+        "Bytes",
+        2
+      ],
+      [
+        "Word",
+        2
+      ],
+      [
+        "Atomic",
+        2
+      ],
+      [
+        "NoDefault",
+        1
+      ],
+      [
+        "Meets",
+        1
+      ],
+      [
+        "Door",
+        1
+      ],
+      [
+        "Kernel",
+        1
+      ],
+      [
+        "Held",
+        1
+      ],
+      [
+        "DataInfo",
+        1
+      ],
+      [
+        "Slot",
+        1
+      ],
+      [
+        "Steps",
+        1
+      ],
+      [
+        "Handles",
+        1
+      ],
+      [
+        "Operators",
+        1
+      ],
+      [
+        "Datum",
+        1
+      ],
+      [
+        "OfATactic",
+        1
+      ],
+      [
+        "Found",
+        1
+      ],
+      [
+        "Shaped",
+        1
+      ],
+      [
+        "Worded",
+        1
+      ],
+      [
+        "Makes",
+        1
+      ],
+      [
+        "Plugin",
+        1
+      ],
+      [
+        "Admit",
+        1
+      ],
+      [
+        "Archive",
+        1
+      ],
+      [
+        "Session",
+        1
+      ],
+      [
+        "Places",
+        1
+      ],
+      [
+        "Modules",
+        1
+      ],
+      [
+        "Doing",
+        1
+      ],
+      [
+        "Drafted",
+        1
+      ],
+      [
+        "Tactic",
+        1
+      ],
+      [
+        "OwnLines",
+        1
+      ]
+    ],
+    "top_trait_impl_methods": [
+      [
+        "Plugin",
+        397
+      ],
+      [
+        "Tactic",
+        286
+      ],
+      [
+        "Sem",
+        184
+      ],
+      [
+        "Drop",
+        141
+      ],
+      [
+        "Worded",
+        115
+      ],
+      [
+        "Looks",
+        84
+      ],
+      [
+        "From",
+        81
+      ],
+      [
+        "Modules",
+        74
+      ],
+      [
+        "NativeExtension",
+        67
+      ],
+      [
+        "Admit",
+        63
+      ],
+      [
+        "Bytes",
+        61
+      ],
+      [
+        "ScalarLiterals",
+        57
+      ],
+      [
+        "Datum",
+        54
+      ],
+      [
+        "Default",
+        49
+      ],
+      [
+        "Seeker",
+        48
+      ],
+      [
+        "Source",
+        47
+      ],
+      [
+        "Analysis",
+        41
+      ],
+      [
+        "std::ops::Deref",
+        38
+      ],
+      [
+        "Hasher",
+        38
+      ],
+      [
+        "std::fmt::Debug",
+        37
+      ],
+      [
+        "antt_elab::plugin::Plugin",
+        36
+      ],
+      [
+        "Clone",
+        36
+      ],
+      [
+        "PartialEq",
+        35
+      ],
+      [
+        "Around",
+        33
+      ],
+      [
+        "RefNames",
+        30
+      ]
+    ],
+    "top_type_methods": [
+      [
+        "El",
+        1664
+      ],
+      [
+        "Machine",
+        1604
+      ],
+      [
+        "Search",
+        1076
+      ],
+      [
+        "Scoper",
+        792
+      ],
+      [
+        "Tr",
+        746
+      ],
+      [
+        "Cx",
+        577
+      ],
+      [
+        "Walk",
+        490
+      ],
+      [
+        "Reader",
+        485
+      ],
+      [
+        "Elab",
+        446
+      ],
+      [
+        "Call",
+        418
+      ],
+      [
+        "Tc",
+        285
+      ],
+      [
+        "Table",
+        271
+      ],
+      [
+        "Parser",
+        238
+      ],
+      [
+        "Terms",
+        214
+      ],
+      [
+        "Seen",
+        213
+      ],
+      [
+        "Writer",
+        204
+      ],
+      [
+        "Judge",
+        203
+      ],
+      [
+        "Globals",
+        183
+      ],
+      [
+        "Group",
+        176
+      ],
+      [
+        "Cc",
+        173
+      ],
+      [
+        "Model",
+        166
+      ],
+      [
+        "Pen",
+        154
+      ],
+      [
+        "State",
+        150
+      ],
+      [
+        "DepGraph",
+        147
+      ],
+      [
+        "Elaborating",
+        138
+      ]
+    ],
+    "seconds": 16.4
+  },
+  "rattle": {
+    "files": 7643,
+    "bytes": 42582133,
+    "tokens": 9863087,
+    "groups": {
+      "bazel": {
+        "files": 3,
+        "bytes": 2075,
+        "tokens": 298,
+        "functions": 6,
+        "pub_functions": 2,
+        "structs": 0,
+        "enums": 0,
+        "traits": 1,
+        "impls": 2,
+        "mods": 2,
+        "uses": 0,
+        "requires": 0,
+        "ensures": 0,
+        "unsafe": 0,
+        "ghost": 0,
+        "attributes": 0
+      },
+      "compiler/antt": {
+        "files": 19,
+        "bytes": 131165,
+        "tokens": 25755,
+        "functions": 361,
+        "pub_functions": 283,
+        "structs": 24,
+        "enums": 8,
+        "traits": 0,
+        "impls": 47,
+        "mods": 16,
+        "uses": 89,
+        "requires": 2,
+        "ensures": 65,
+        "unsafe": 17,
+        "ghost": 30,
+        "attributes": 0
+      },
+      "compiler/backend": {
+        "files": 2284,
+        "bytes": 15188035,
+        "tokens": 3662247,
+        "functions": 23875,
+        "pub_functions": 8163,
+        "structs": 1705,
+        "enums": 545,
+        "traits": 56,
+        "impls": 1289,
+        "mods": 1840,
+        "uses": 24276,
+        "requires": 11600,
+        "ensures": 19738,
+        "unsafe": 60,
+        "ghost": 10169,
+        "attributes": 0
+      },
+      "compiler/base": {
+        "files": 45,
+        "bytes": 125023,
+        "tokens": 27158,
+        "functions": 268,
+        "pub_functions": 170,
+        "structs": 39,
+        "enums": 6,
+        "traits": 2,
+        "impls": 100,
+        "mods": 36,
+        "uses": 215,
+        "requires": 58,
+        "ensures": 349,
+        "unsafe": 4,
+        "ghost": 217,
+        "attributes": 0
+      },
+      "compiler/body": {
+        "files": 29,
+        "bytes": 256551,
+        "tokens": 56475,
+        "functions": 429,
+        "pub_functions": 237,
+        "structs": 36,
+        "enums": 12,
+        "traits": 0,
+        "impls": 34,
+        "mods": 26,
+        "uses": 329,
+        "requires": 233,
+        "ensures": 800,
+        "unsafe": 0,
+        "ghost": 231,
+        "attributes": 0
+      },
+      "compiler/borrowck": {
+        "files": 121,
+        "bytes": 1092721,
+        "tokens": 241549,
+        "functions": 2083,
+        "pub_functions": 741,
+        "structs": 180,
+        "enums": 43,
+        "traits": 183,
+        "impls": 331,
+        "mods": 84,
+        "uses": 1370,
+        "requires": 1853,
+        "ensures": 1601,
+        "unsafe": 5,
+        "ghost": 555,
+        "attributes": 0
+      },
+      "compiler/cli": {
+        "files": 53,
+        "bytes": 368917,
+        "tokens": 75351,
+        "functions": 572,
+        "pub_functions": 241,
+        "structs": 35,
+        "enums": 15,
+        "traits": 1,
+        "impls": 34,
+        "mods": 47,
+        "uses": 442,
+        "requires": 8,
+        "ensures": 16,
+        "unsafe": 0,
+        "ghost": 16,
+        "attributes": 0
+      },
+      "compiler/driver": {
+        "files": 130,
+        "bytes": 824090,
+        "tokens": 182296,
+        "functions": 1592,
+        "pub_functions": 648,
+        "structs": 175,
+        "enums": 37,
+        "traits": 14,
+        "impls": 198,
+        "mods": 115,
+        "uses": 1156,
+        "requires": 73,
+        "ensures": 206,
+        "unsafe": 52,
+        "ghost": 142,
+        "attributes": 0
+      },
+      "compiler/elaborate": {
+        "files": 136,
+        "bytes": 1308793,
+        "tokens": 291412,
+        "functions": 2097,
+        "pub_functions": 963,
+        "structs": 161,
+        "enums": 64,
+        "traits": 8,
+        "impls": 179,
+        "mods": 119,
+        "uses": 1380,
+        "requires": 1889,
+        "ensures": 1771,
+        "unsafe": 9,
+        "ghost": 462,
+        "attributes": 0
+      },
+      "compiler/encoding": {
+        "files": 18,
+        "bytes": 113032,
+        "tokens": 25934,
+        "functions": 260,
+        "pub_functions": 128,
+        "structs": 23,
+        "enums": 4,
+        "traits": 1,
+        "impls": 43,
+        "mods": 17,
+        "uses": 137,
+        "requires": 34,
+        "ensures": 244,
+        "unsafe": 0,
+        "ghost": 127,
+        "attributes": 0
+      },
+      "compiler/engine": {
+        "files": 24,
+        "bytes": 73450,
+        "tokens": 16508,
+        "functions": 112,
+        "pub_functions": 60,
+        "structs": 15,
+        "enums": 8,
+        "traits": 3,
+        "impls": 35,
+        "mods": 22,
+        "uses": 185,
+        "requires": 73,
+        "ensures": 162,
+        "unsafe": 0,
+        "ghost": 140,
+        "attributes": 0
+      },
+      "compiler/interpreter": {
+        "files": 53,
+        "bytes": 434637,
+        "tokens": 104518,
+        "functions": 845,
+        "pub_functions": 330,
+        "structs": 60,
+        "enums": 19,
+        "traits": 0,
+        "impls": 67,
+        "mods": 54,
+        "uses": 401,
+        "requires": 174,
+        "ensures": 305,
+        "unsafe": 0,
+        "ghost": 103,
+        "attributes": 0
+      },
+      "compiler/known": {
+        "files": 8,
+        "bytes": 81303,
+        "tokens": 17983,
+        "functions": 118,
+        "pub_functions": 93,
+        "structs": 13,
+        "enums": 2,
+        "traits": 0,
+        "impls": 12,
+        "mods": 7,
+        "uses": 169,
+        "requires": 79,
+        "ensures": 264,
+        "unsafe": 0,
+        "ghost": 155,
+        "attributes": 0
+      },
+      "compiler/lemmas": {
+        "files": 2,
+        "bytes": 283,
+        "tokens": 0,
+        "functions": 0,
+        "pub_functions": 0,
+        "structs": 0,
+        "enums": 0,
+        "traits": 0,
+        "impls": 0,
+        "mods": 0,
+        "uses": 0,
+        "requires": 0,
+        "ensures": 0,
+        "unsafe": 0,
+        "ghost": 0,
+        "attributes": 0
+      },
+      "compiler/limits": {
+        "files": 6,
+        "bytes": 51483,
+        "tokens": 3739,
+        "functions": 12,
+        "pub_functions": 10,
+        "structs": 2,
+        "enums": 1,
+        "traits": 0,
+        "impls": 6,
+        "mods": 4,
+        "uses": 10,
+        "requires": 0,
+        "ensures": 3,
+        "unsafe": 0,
+        "ghost": 4,
+        "attributes": 0
+      },
+      "compiler/lower": {
+        "files": 57,
+        "bytes": 517832,
+        "tokens": 120064,
+        "functions": 661,
+        "pub_functions": 269,
+        "structs": 36,
+        "enums": 18,
+        "traits": 7,
+        "impls": 42,
+        "mods": 48,
+        "uses": 874,
+        "requires": 408,
+        "ensures": 755,
+        "unsafe": 2,
+        "ghost": 589,
+        "attributes": 0
+      },
+      "compiler/mir": {
+        "files": 23,
+        "bytes": 130573,
+        "tokens": 30757,
+        "functions": 283,
+        "pub_functions": 144,
+        "structs": 40,
+        "enums": 26,
+        "traits": 3,
+        "impls": 146,
+        "mods": 21,
+        "uses": 245,
+        "requires": 14,
+        "ensures": 209,
+        "unsafe": 0,
+        "ghost": 311,
+        "attributes": 0
+      },
+      "compiler/pool": {
+        "files": 14,
+        "bytes": 72690,
+        "tokens": 16204,
+        "functions": 168,
+        "pub_functions": 83,
+        "structs": 26,
+        "enums": 0,
+        "traits": 6,
+        "impls": 41,
+        "mods": 11,
+        "uses": 82,
+        "requires": 95,
+        "ensures": 49,
+        "unsafe": 4,
+        "ghost": 47,
+        "attributes": 0
+      },
+      "compiler/proving": {
+        "files": 1126,
+        "bytes": 7322612,
+        "tokens": 1641641,
+        "functions": 13953,
+        "pub_functions": 7140,
+        "structs": 1435,
+        "enums": 301,
+        "traits": 764,
+        "impls": 1810,
+        "mods": 1038,
+        "uses": 6402,
+        "requires": 1052,
+        "ensures": 1280,
+        "unsafe": 96,
+        "ghost": 1068,
+        "attributes": 0
+      },
+      "compiler/resolve": {
+        "files": 190,
+        "bytes": 2004907,
+        "tokens": 435246,
+        "functions": 3167,
+        "pub_functions": 1402,
+        "structs": 181,
+        "enums": 50,
+        "traits": 0,
+        "impls": 244,
+        "mods": 186,
+        "uses": 2313,
+        "requires": 2037,
+        "ensures": 1900,
+        "unsafe": 0,
+        "ghost": 705,
+        "attributes": 0
+      },
+      "compiler/syntax": {
+        "files": 100,
+        "bytes": 761528,
+        "tokens": 167135,
+        "functions": 1493,
+        "pub_functions": 640,
+        "structs": 125,
+        "enums": 52,
+        "traits": 3,
+        "impls": 233,
+        "mods": 102,
+        "uses": 886,
+        "requires": 195,
+        "ensures": 788,
+        "unsafe": 0,
+        "ghost": 474,
+        "attributes": 0
+      },
+      "compiler/test-harness": {
+        "files": 1,
+        "bytes": 1042,
+        "tokens": 202,
+        "functions": 3,
+        "pub_functions": 3,
+        "structs": 1,
+        "enums": 0,
+        "traits": 0,
+        "impls": 1,
+        "mods": 0,
+        "uses": 0,
+        "requires": 0,
+        "ensures": 0,
+        "unsafe": 0,
+        "ghost": 0,
+        "attributes": 0
+      },
+      "compiler/traits": {
+        "files": 81,
+        "bytes": 704440,
+        "tokens": 146951,
+        "functions": 981,
+        "pub_functions": 398,
+        "structs": 58,
+        "enums": 26,
+        "traits": 31,
+        "impls": 104,
+        "mods": 69,
+        "uses": 853,
+        "requires": 1025,
+        "ensures": 666,
+        "unsafe": 1,
+        "ghost": 315,
+        "attributes": 0
+      },
+      "compiler/typeck": {
+        "files": 95,
+        "bytes": 944318,
+        "tokens": 208808,
+        "functions": 1646,
+        "pub_functions": 800,
+        "structs": 88,
+        "enums": 31,
+        "traits": 31,
+        "impls": 157,
+        "mods": 110,
+        "uses": 864,
+        "requires": 1006,
+        "ensures": 1024,
+        "unsafe": 2,
+        "ghost": 261,
+        "attributes": 0
+      },
+      "compiler/types": {
+        "files": 136,
+        "bytes": 1054758,
+        "tokens": 227275,
+        "functions": 2142,
+        "pub_functions": 1154,
+        "structs": 125,
+        "enums": 49,
+        "traits": 22,
+        "impls": 285,
+        "mods": 134,
+        "uses": 1208,
+        "requires": 470,
+        "ensures": 1546,
+        "unsafe": 0,
+        "ghost": 790,
+        "attributes": 0
+      },
+      "examples": {
+        "files": 118,
+        "bytes": 385347,
+        "tokens": 89100,
+        "functions": 620,
+        "pub_functions": 319,
+        "structs": 74,
+        "enums": 16,
+        "traits": 0,
+        "impls": 102,
+        "mods": 96,
+        "uses": 470,
+        "requires": 323,
+        "ensures": 570,
+        "unsafe": 0,
+        "ghost": 276,
+        "attributes": 0
+      },
+      "library/access": {
+        "files": 1,
+        "bytes": 4357,
+        "tokens": 665,
+        "functions": 4,
+        "pub_functions": 1,
+        "structs": 2,
+        "enums": 0,
+        "traits": 0,
+        "impls": 2,
+        "mods": 0,
+        "uses": 6,
+        "requires": 0,
+        "ensures": 0,
+        "unsafe": 4,
+        "ghost": 0,
+        "attributes": 0
+      },
+      "library/alloc": {
+        "files": 29,
+        "bytes": 96923,
+        "tokens": 24353,
+        "functions": 266,
+        "pub_functions": 103,
+        "structs": 11,
+        "enums": 0,
+        "traits": 5,
+        "impls": 171,
+        "mods": 15,
+        "uses": 136,
+        "requires": 45,
+        "ensures": 158,
+        "unsafe": 113,
+        "ghost": 136,
+        "attributes": 0
+      },
+      "library/arena": {
+        "files": 9,
+        "bytes": 12716,
+        "tokens": 3153,
+        "functions": 26,
+        "pub_functions": 3,
+        "structs": 5,
+        "enums": 0,
+        "traits": 0,
+        "impls": 13,
+        "mods": 0,
+        "uses": 30,
+        "requires": 1,
+        "ensures": 7,
+        "unsafe": 24,
+        "ghost": 16,
+        "attributes": 0
+      },
+      "library/bump": {
+        "files": 2,
+        "bytes": 5082,
+        "tokens": 1027,
+        "functions": 8,
+        "pub_functions": 0,
+        "structs": 3,
+        "enums": 0,
+        "traits": 0,
+        "impls": 5,
+        "mods": 0,
+        "uses": 6,
+        "requires": 4,
+        "ensures": 4,
+        "unsafe": 11,
+        "ghost": 8,
+        "attributes": 0
+      },
+      "library/core": {
+        "files": 385,
+        "bytes": 1524495,
+        "tokens": 346514,
+        "functions": 3282,
+        "pub_functions": 1596,
+        "structs": 162,
+        "enums": 17,
+        "traits": 133,
+        "impls": 1148,
+        "mods": 380,
+        "uses": 993,
+        "requires": 612,
+        "ensures": 2317,
+        "unsafe": 577,
+        "ghost": 1115,
+        "attributes": 0
+      },
+      "library/global": {
+        "files": 1,
+        "bytes": 1997,
+        "tokens": 385,
+        "functions": 4,
+        "pub_functions": 4,
+        "structs": 1,
+        "enums": 0,
+        "traits": 0,
+        "impls": 2,
+        "mods": 0,
+        "uses": 2,
+        "requires": 7,
+        "ensures": 4,
+        "unsafe": 5,
+        "ghost": 4,
+        "attributes": 0
+      },
+      "library/heap": {
+        "files": 26,
+        "bytes": 109943,
+        "tokens": 22474,
+        "functions": 203,
+        "pub_functions": 116,
+        "structs": 15,
+        "enums": 0,
+        "traits": 0,
+        "impls": 20,
+        "mods": 21,
+        "uses": 99,
+        "requires": 222,
+        "ensures": 153,
+        "unsafe": 280,
+        "ghost": 90,
+        "attributes": 0
+      },
+      "library/os": {
+        "files": 8,
+        "bytes": 22640,
+        "tokens": 4067,
+        "functions": 51,
+        "pub_functions": 40,
+        "structs": 6,
+        "enums": 0,
+        "traits": 0,
+        "impls": 4,
+        "mods": 7,
+        "uses": 8,
+        "requires": 0,
+        "ensures": 1,
+        "unsafe": 84,
+        "ghost": 9,
+        "attributes": 0
+      },
+      "library/std": {
+        "files": 367,
+        "bytes": 1669946,
+        "tokens": 410558,
+        "functions": 3978,
+        "pub_functions": 2117,
+        "structs": 268,
+        "enums": 20,
+        "traits": 53,
+        "impls": 1357,
+        "mods": 260,
+        "uses": 1620,
+        "requires": 1068,
+        "ensures": 2602,
+        "unsafe": 1176,
+        "ghost": 1081,
+        "attributes": 0
+      },
+      "library/third_party": {
+        "files": 217,
+        "bytes": 1618834,
+        "tokens": 383780,
+        "functions": 3928,
+        "pub_functions": 1682,
+        "structs": 250,
+        "enums": 36,
+        "traits": 73,
+        "impls": 1553,
+        "mods": 178,
+        "uses": 1272,
+        "requires": 525,
+        "ensures": 2229,
+        "unsafe": 484,
+        "ghost": 1440,
+        "attributes": 0
+      },
+      "reference": {
+        "files": 249,
+        "bytes": 95187,
+        "tokens": 27612,
+        "functions": 615,
+        "pub_functions": 10,
+        "structs": 83,
+        "enums": 20,
+        "traits": 147,
+        "impls": 153,
+        "mods": 58,
+        "uses": 73,
+        "requires": 2,
+        "ensures": 1,
+        "unsafe": 38,
+        "ghost": 0,
+        "attributes": 0
+      },
+      "tests": {
+        "files": 1245,
+        "bytes": 1819124,
+        "tokens": 433175,
+        "functions": 5922,
+        "pub_functions": 710,
+        "structs": 1227,
+        "enums": 178,
+        "traits": 672,
+        "impls": 1812,
+        "mods": 194,
+        "uses": 1367,
+        "requires": 263,
+        "ensures": 628,
+        "unsafe": 368,
+        "ghost": 392,
+        "attributes": 0
+      },
+      "third_party": {
+        "files": 166,
+        "bytes": 1349138,
+        "tokens": 321516,
+        "functions": 2257,
+        "pub_functions": 772,
+        "structs": 183,
+        "enums": 43,
+        "traits": 35,
+        "impls": 222,
+        "mods": 84,
+        "uses": 1462,
+        "requires": 1306,
+        "ensures": 1869,
+        "unsafe": 35,
+        "ghost": 635,
+        "attributes": 0
+      },
+      "tools": {
+        "files": 66,
+        "bytes": 300146,
+        "tokens": 69202,
+        "functions": 612,
+        "pub_functions": 261,
+        "structs": 77,
+        "enums": 20,
+        "traits": 2,
+        "impls": 70,
+        "mods": 51,
+        "uses": 208,
+        "requires": 1,
+        "ensures": 6,
+        "unsafe": 2,
+        "ghost": 5,
+        "attributes": 0
+      }
+    },
+    "top_files": [
+      {
+        "path": "rattle/library/std/src/os/linux.rt",
+        "functions": 586,
+        "tokens": 87860
+      },
+      {
+        "path": "rattle/compiler/antt/src/facade.rt",
+        "functions": 141,
+        "tokens": 4115
+      },
+      {
+        "path": "rattle/compiler/proving/statements/tests/cases/refused_guarantees.rt",
+        "functions": 93,
+        "tokens": 3228
+      },
+      {
+        "path": "rattle/compiler/types/src/definition.rt",
+        "functions": 90,
+        "tokens": 6134
+      },
+      {
+        "path": "rattle/compiler/proving/statements/tests/cases/refused_names.rt",
+        "functions": 81,
+        "tokens": 4055
+      },
+      {
+        "path": "rattle/compiler/proving/proof-terms/tests/unsupported/bounds/src/lib.rt",
+        "functions": 79,
+        "tokens": 2217
+      },
+      {
+        "path": "rattle/compiler/elaborate/src/context/known.rt",
+        "functions": 77,
+        "tokens": 5016
+      },
+      {
+        "path": "rattle/library/core/src/intrinsics.rt",
+        "functions": 76,
+        "tokens": 3450
+      },
+      {
+        "path": "rattle/library/third_party/rust/std/src/fmt.rt",
+        "functions": 75,
+        "tokens": 6179
+      },
+      {
+        "path": "rattle/tests/random/sample/base.rt",
+        "functions": 75,
+        "tokens": 2858
+      },
+      {
+        "path": "rattle/third_party/futures-lite/reference/tests/helpers/base.rt",
+        "functions": 75,
+        "tokens": 2861
+      },
+      {
+        "path": "rattle/compiler/typeck/tests/cases/accepted.rt",
+        "functions": 71,
+        "tokens": 2415
+      },
+      {
+        "path": "rattle/compiler/types/src/item.rt",
+        "functions": 71,
+        "tokens": 6919
+      },
+      {
+        "path": "rattle/library/third_party/rand_xoshiro/std/tests/float_error/src/main.rt",
+        "functions": 70,
+        "tokens": 7195
+      },
+      {
+        "path": "rattle/compiler/proving/goals/src/plan.rt",
+        "functions": 69,
+        "tokens": 4610
+      },
+      {
+        "path": "rattle/library/third_party/rust/std/src/os/unix/net.rt",
+        "functions": 69,
+        "tokens": 3742
+      },
+      {
+        "path": "rattle/library/std/src/string.rt",
+        "functions": 68,
+        "tokens": 4300
+      },
+      {
+        "path": "rattle/compiler/proving/statements/src/summaries.rt",
+        "functions": 66,
+        "tokens": 4232
+      },
+      {
+        "path": "rattle/compiler/resolve/src/definitions.rt",
+        "functions": 66,
+        "tokens": 5136
+      },
+      {
+        "path": "rattle/compiler/resolve/src/names.rt",
+        "functions": 66,
+        "tokens": 4748
+      },
+      {
+        "path": "rattle/compiler/syntax/src/view/items.rt",
+        "functions": 66,
+        "tokens": 4262
+      },
+      {
+        "path": "rattle/compiler/typeck/src/context/nodes.rt",
+        "functions": 65,
+        "tokens": 4371
+      },
+      {
+        "path": "rattle/compiler/borrowck/src/tables.rt",
+        "functions": 64,
+        "tokens": 5993
+      },
+      {
+        "path": "rattle/compiler/typeck/src/context/terms.rt",
+        "functions": 64,
+        "tokens": 4656
+      },
+      {
+        "path": "rattle/compiler/types/src/items.rt",
+        "functions": 64,
+        "tokens": 6387
+      },
+      {
+        "path": "rattle/compiler/types/src/level.rt",
+        "functions": 63,
+        "tokens": 4031
+      },
+      {
+        "path": "rattle/library/third_party/rust/core/src/iter/iterator.rt",
+        "functions": 63,
+        "tokens": 11998
+      },
+      {
+        "path": "rattle/compiler/elaborate/tests/cases/lib.rt",
+        "functions": 62,
+        "tokens": 2493
+      },
+      {
+        "path": "rattle/compiler/backend/codegen/quick/tests/branches/src/tests.rt",
+        "functions": 61,
+        "tokens": 7943
+      },
+      {
+        "path": "rattle/library/std/src/lang/rust/collections/btree_map.rt",
+        "functions": 61,
+        "tokens": 4121
+      }
+    ],
+    "selected_attributes": {
+      "partial": 2143,
+      "never_panics": 3693,
+      "unconfined": 1445,
+      "test": 934,
+      "total": 1379
+    },
+    "seconds": 6.0
+  },
+  "seconds": {
+    "antt": 64.7,
+    "rust": 16.4,
+    "rattle": 6.0
+  }
+}

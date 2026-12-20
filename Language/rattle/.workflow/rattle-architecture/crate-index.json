@@ -1,0 +1,540 @@
+{
+  "workspace": "antt/Cargo.toml",
+  "packages": 26,
+  "crates": [
+    {
+      "name": "agda2antt",
+      "path": "antt/tools/agda2antt",
+      "description": "",
+      "rust_files": 34,
+      "rust_lines": 38614,
+      "dependencies": [],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt",
+      "path": "antt/crates/antt",
+      "description": "",
+      "rust_files": 221,
+      "rust_lines": 102174,
+      "dependencies": [
+        "antt-cli"
+      ],
+      "dev_dependencies": [
+        "antt-elab",
+        "antt-formats",
+        "antt-ide",
+        "antt-lsp",
+        "antt-meter",
+        "antt-native",
+        "antt-process-sys",
+        "antt-terms",
+        "antt-text"
+      ]
+    },
+    {
+      "name": "antt-appendvec",
+      "path": "antt/crates/antt-appendvec",
+      "description": "Append-only vectors of FIXED capacity that exactly one thread appends to while any number",
+      "rust_files": 6,
+      "rust_lines": 1674,
+      "dependencies": [],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-bytes",
+      "path": "antt/crates/antt-bytes",
+      "description": "The bytes of terms, in a file and on the wire, and what goes with them: names, places, reads and sums. It links no kernel, no elaborator and",
+      "rust_files": 11,
+      "rust_lines": 3026,
+      "dependencies": [
+        "antt-appendvec"
+      ],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-cli",
+      "path": "antt/crates/antt-cli",
+      "description": "`antt` — check a file of definitions, in the surface language (`.antt`, `antt-elab`) or the",
+      "rust_files": 3,
+      "rust_lines": 7486,
+      "dependencies": [
+        "antt-elab",
+        "antt-ide",
+        "antt-lsp",
+        "antt-meter",
+        "antt-native",
+        "antt-process-sys",
+        "antt-terms",
+        "antt-text"
+      ],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-core",
+      "path": "antt/crates/antt-core",
+      "description": "A checker with no elaborator (docs/core-checker.md). The proved kernel, the new one or each in turn checks, from nothing, the items of core texts (`.core.antt`) and of the whole checked files in folders",
+      "rust_files": 17,
+      "rust_lines": 4143,
+      "dependencies": [
+        "antt-judge",
+        "antt-meter",
+        "antt-native",
+        "antt-proved",
+        "antt-terms",
+        "antt-text"
+      ],
+      "dev_dependencies": [
+        "antt-elab"
+      ]
+    },
+    {
+      "name": "antt-elab",
+      "path": "antt/crates/antt-elab",
+      "description": "antt's surface language. The specification is `docs/elaborator/` (its `README.md` indexes",
+      "rust_files": 575,
+      "rust_lines": 649872,
+      "dependencies": [
+        "antt-bytes",
+        "antt-formats",
+        "antt-ide",
+        "antt-judge",
+        "antt-matches",
+        "antt-refiner",
+        "antt-tactics",
+        "antt-terms",
+        "antt-text",
+        "antt-tree",
+        "antt-values"
+      ],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-export",
+      "path": "antt/crates/antt-export",
+      "description": "What a session's kernel holds, written out for checkers outside antt",
+      "rust_files": 18,
+      "rust_lines": 4161,
+      "dependencies": [
+        "antt-elab",
+        "antt-native",
+        "antt-terms",
+        "antt-text"
+      ],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-formats",
+      "path": "antt/crates/antt-formats",
+      "description": "The files in which builds of antt meet: checked files, parts, and what a module shows to its importers. It holds layouts, their readers and",
+      "rust_files": 8,
+      "rust_lines": 3759,
+      "dependencies": [
+        "antt-bytes"
+      ],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-ide",
+      "path": "antt/crates/antt-ide",
+      "description": "What a front end tells the language server about one analyzed file — `docs/tooling.md`, \"One",
+      "rust_files": 1,
+      "rust_lines": 432,
+      "dependencies": [
+        "antt-bytes"
+      ],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-judge",
+      "path": "antt/kernels/judge",
+      "description": "A kernel for finished terms, which answers yes or no.",
+      "rust_files": 38,
+      "rust_lines": 23174,
+      "dependencies": [],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-lsp",
+      "path": "antt/crates/antt-lsp",
+      "description": "`antt lsp`: the Language Server Protocol over stdio (`docs/tooling.md`). This crate is the",
+      "rust_files": 6,
+      "rust_lines": 3637,
+      "dependencies": [
+        "antt-ide"
+      ],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-matches",
+      "path": "antt/crates/antt-matches",
+      "description": "antt-matches: pattern matches compiled to eliminators, by code that cannot read a core term.",
+      "rust_files": 60,
+      "rust_lines": 51939,
+      "dependencies": [],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-meter",
+      "path": "antt/crates/antt-meter",
+      "description": "One limit on what the PROCESS holds. antt's own limits count what a task",
+      "rust_files": 1,
+      "rust_lines": 509,
+      "dependencies": [],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-native",
+      "path": "antt/crates/antt-native",
+      "description": "antt's native extensions — the implementations of the kernel's",
+      "rust_files": 8,
+      "rust_lines": 2767,
+      "dependencies": [
+        "antt-terms",
+        "antt-text"
+      ],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-process-sys",
+      "path": "antt/crates/antt-process-sys",
+      "description": "The process-level system calls that std does not offer safely: an exit status in place of an abort where memory runs out",
+      "rust_files": 1,
+      "rust_lines": 104,
+      "dependencies": [],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-proved",
+      "path": "antt/kernels/proved",
+      "description": "antt-judge's calls (wire.md), over the proved kernel.",
+      "rust_files": 75,
+      "rust_lines": 20751,
+      "dependencies": [
+        "antt-proved-kernel",
+        "antt-proved-store",
+        "antt-proved-wide"
+      ],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-proved-kernel",
+      "path": "antt/kernels/proved/kernel",
+      "description": "The rules of the proved kernel, in the Rust that Charon and Aeneas translate (docs/kernel/proved.md).",
+      "rust_files": 56,
+      "rust_lines": 15781,
+      "dependencies": [
+        "antt-proved-store",
+        "antt-proved-wide"
+      ],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-proved-store",
+      "path": "antt/kernels/proved/store",
+      "description": "Immutable trees with one word for equal parts, and memo tables. To the kernel a `T` is a tree: tag, aux, kids.",
+      "rust_files": 8,
+      "rust_lines": 2125,
+      "dependencies": [],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-proved-wide",
+      "path": "antt/kernels/proved/wide",
+      "description": "Trusted: arithmetic past one word, by num-bigint. Its model is `wide.arith` in the proof.",
+      "rust_files": 1,
+      "rust_lines": 57,
+      "dependencies": [],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-refiner",
+      "path": "antt/crates/antt-refiner",
+      "description": "The core of the elaborator (docs/elaborator/crates.md): from the tree of a group to the parts that the kernel is given, or to a",
+      "rust_files": 88,
+      "rust_lines": 60068,
+      "dependencies": [
+        "antt-matches",
+        "antt-tree",
+        "antt-values"
+      ],
+      "dev_dependencies": [
+        "antt-judge"
+      ]
+    },
+    {
+      "name": "antt-tactics",
+      "path": "antt/crates/antt-tactics",
+      "description": "The prelude's tactics (docs/elaborator/crates.md): each is a function from a call's task to its answer (s4 §4.13). A tactic reads no text and",
+      "rust_files": 189,
+      "rust_lines": 83340,
+      "dependencies": [
+        "antt-refiner",
+        "antt-tree",
+        "antt-values"
+      ],
+      "dev_dependencies": [
+        "antt-judge"
+      ]
+    },
+    {
+      "name": "antt-terms",
+      "path": "antt/crates/antt-terms",
+      "description": "What the elaborator and the programs share: terms, levels, the tables of a session, what is derived from a declaration, and the doors",
+      "rust_files": 44,
+      "rust_lines": 20834,
+      "dependencies": [
+        "antt-appendvec"
+      ],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-text",
+      "path": "antt/crates/antt-text",
+      "description": "antt's textual core format — the file syntax fixtures and people use to talk to the kernel",
+      "rust_files": 66,
+      "rust_lines": 63914,
+      "dependencies": [
+        "antt-bytes",
+        "antt-ide",
+        "antt-terms"
+      ],
+      "dev_dependencies": [
+        "antt-judge"
+      ]
+    },
+    {
+      "name": "antt-tree",
+      "path": "antt/crates/antt-tree",
+      "description": "The data that the parts of the elaborator hand each other (docs/elaborator/crates.md): the tree of a declaration group ([`syntax`]),",
+      "rust_files": 14,
+      "rust_lines": 6214,
+      "dependencies": [
+        "antt-matches"
+      ],
+      "dev_dependencies": []
+    },
+    {
+      "name": "antt-values",
+      "path": "antt/crates/antt-values",
+      "description": "The values of the elaborator (docs/elaborator/crates.md): the evaluator, conversion and typing rules of `antt-judge`,",
+      "rust_files": 44,
+      "rust_lines": 33402,
+      "dependencies": [],
+      "dev_dependencies": [
+        "antt-judge"
+      ]
+    }
+  ],
+  "dependency_edges": [
+    {
+      "from": "antt",
+      "to": "antt-cli"
+    },
+    {
+      "from": "antt-bytes",
+      "to": "antt-appendvec"
+    },
+    {
+      "from": "antt-cli",
+      "to": "antt-elab"
+    },
+    {
+      "from": "antt-cli",
+      "to": "antt-ide"
+    },
+    {
+      "from": "antt-cli",
+      "to": "antt-lsp"
+    },
+    {
+      "from": "antt-cli",
+      "to": "antt-meter"
+    },
+    {
+      "from": "antt-cli",
+      "to": "antt-native"
+    },
+    {
+      "from": "antt-cli",
+      "to": "antt-process-sys"
+    },
+    {
+      "from": "antt-cli",
+      "to": "antt-terms"
+    },
+    {
+      "from": "antt-cli",
+      "to": "antt-text"
+    },
+    {
+      "from": "antt-core",
+      "to": "antt-judge"
+    },
+    {
+      "from": "antt-core",
+      "to": "antt-meter"
+    },
+    {
+      "from": "antt-core",
+      "to": "antt-native"
+    },
+    {
+      "from": "antt-core",
+      "to": "antt-proved"
+    },
+    {
+      "from": "antt-core",
+      "to": "antt-terms"
+    },
+    {
+      "from": "antt-core",
+      "to": "antt-text"
+    },
+    {
+      "from": "antt-elab",
+      "to": "antt-bytes"
+    },
+    {
+      "from": "antt-elab",
+      "to": "antt-formats"
+    },
+    {
+      "from": "antt-elab",
+      "to": "antt-ide"
+    },
+    {
+      "from": "antt-elab",
+      "to": "antt-judge"
+    },
+    {
+      "from": "antt-elab",
+      "to": "antt-matches"
+    },
+    {
+      "from": "antt-elab",
+      "to": "antt-refiner"
+    },
+    {
+      "from": "antt-elab",
+      "to": "antt-tactics"
+    },
+    {
+      "from": "antt-elab",
+      "to": "antt-terms"
+    },
+    {
+      "from": "antt-elab",
+      "to": "antt-text"
+    },
+    {
+      "from": "antt-elab",
+      "to": "antt-tree"
+    },
+    {
+      "from": "antt-elab",
+      "to": "antt-values"
+    },
+    {
+      "from": "antt-export",
+      "to": "antt-elab"
+    },
+    {
+      "from": "antt-export",
+      "to": "antt-native"
+    },
+    {
+      "from": "antt-export",
+      "to": "antt-terms"
+    },
+    {
+      "from": "antt-export",
+      "to": "antt-text"
+    },
+    {
+      "from": "antt-formats",
+      "to": "antt-bytes"
+    },
+    {
+      "from": "antt-ide",
+      "to": "antt-bytes"
+    },
+    {
+      "from": "antt-lsp",
+      "to": "antt-ide"
+    },
+    {
+      "from": "antt-native",
+      "to": "antt-terms"
+    },
+    {
+      "from": "antt-native",
+      "to": "antt-text"
+    },
+    {
+      "from": "antt-proved",
+      "to": "antt-proved-kernel"
+    },
+    {
+      "from": "antt-proved",
+      "to": "antt-proved-store"
+    },
+    {
+      "from": "antt-proved",
+      "to": "antt-proved-wide"
+    },
+    {
+      "from": "antt-proved-kernel",
+      "to": "antt-proved-store"
+    },
+    {
+      "from": "antt-proved-kernel",
+      "to": "antt-proved-wide"
+    },
+    {
+      "from": "antt-refiner",
+      "to": "antt-matches"
+    },
+    {
+      "from": "antt-refiner",
+      "to": "antt-tree"
+    },
+    {
+      "from": "antt-refiner",
+      "to": "antt-values"
+    },
+    {
+      "from": "antt-tactics",
+      "to": "antt-refiner"
+    },
+    {
+      "from": "antt-tactics",
+      "to": "antt-tree"
+    },
+    {
+      "from": "antt-tactics",
+      "to": "antt-values"
+    },
+    {
+      "from": "antt-terms",
+      "to": "antt-appendvec"
+    },
+    {
+      "from": "antt-text",
+      "to": "antt-bytes"
+    },
+    {
+      "from": "antt-text",
+      "to": "antt-ide"
+    },
+    {
+      "from": "antt-text",
+      "to": "antt-terms"
+    },
+    {
+      "from": "antt-tree",
+      "to": "antt-matches"
+    }
+  ],
+  "dependency_edge_count": 52
+}

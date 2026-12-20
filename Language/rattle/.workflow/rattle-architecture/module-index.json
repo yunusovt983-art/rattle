@@ -1,0 +1,964 @@
+{
+  "rattle_compiler": [
+    {
+      "name": "antt",
+      "path": "rattle/compiler/antt",
+      "files": 59,
+      "code_lines": 5247,
+      "rt": 19,
+      "antt": 37,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "antt-facade",
+      "path": "rattle/compiler/antt-facade",
+      "files": 54,
+      "code_lines": 13855,
+      "rt": 0,
+      "antt": 0,
+      "rs": 53,
+      "lean": 0
+    },
+    {
+      "name": "backend",
+      "path": "rattle/compiler/backend",
+      "files": 14080,
+      "code_lines": 2335170,
+      "rt": 2345,
+      "antt": 10465,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "base",
+      "path": "rattle/compiler/base",
+      "files": 209,
+      "code_lines": 10198,
+      "rt": 45,
+      "antt": 149,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "body",
+      "path": "rattle/compiler/body",
+      "files": 217,
+      "code_lines": 33101,
+      "rt": 29,
+      "antt": 184,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "borrowck",
+      "path": "rattle/compiler/borrowck",
+      "files": 394,
+      "code_lines": 51239,
+      "rt": 127,
+      "antt": 222,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "cli",
+      "path": "rattle/compiler/cli",
+      "files": 152,
+      "code_lines": 13728,
+      "rt": 55,
+      "antt": 79,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "driver",
+      "path": "rattle/compiler/driver",
+      "files": 261,
+      "code_lines": 30988,
+      "rt": 132,
+      "antt": 118,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "elaborate",
+      "path": "rattle/compiler/elaborate",
+      "files": 471,
+      "code_lines": 59096,
+      "rt": 144,
+      "antt": 300,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "encoding",
+      "path": "rattle/compiler/encoding",
+      "files": 103,
+      "code_lines": 9391,
+      "rt": 18,
+      "antt": 83,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "engine",
+      "path": "rattle/compiler/engine",
+      "files": 95,
+      "code_lines": 7143,
+      "rt": 24,
+      "antt": 69,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "interpreter",
+      "path": "rattle/compiler/interpreter",
+      "files": 141,
+      "code_lines": 17574,
+      "rt": 56,
+      "antt": 82,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "known",
+      "path": "rattle/compiler/known",
+      "files": 63,
+      "code_lines": 7571,
+      "rt": 8,
+      "antt": 53,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "lemmas",
+      "path": "rattle/compiler/lemmas",
+      "files": 79,
+      "code_lines": 6608,
+      "rt": 2,
+      "antt": 72,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "limits",
+      "path": "rattle/compiler/limits",
+      "files": 19,
+      "code_lines": 1414,
+      "rt": 6,
+      "antt": 11,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "lower",
+      "path": "rattle/compiler/lower",
+      "files": 440,
+      "code_lines": 81866,
+      "rt": 57,
+      "antt": 369,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "mir",
+      "path": "rattle/compiler/mir",
+      "files": 152,
+      "code_lines": 14895,
+      "rt": 23,
+      "antt": 127,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "pool",
+      "path": "rattle/compiler/pool",
+      "files": 61,
+      "code_lines": 4136,
+      "rt": 14,
+      "antt": 44,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "proving",
+      "path": "rattle/compiler/proving",
+      "files": 2640,
+      "code_lines": 261282,
+      "rt": 1128,
+      "antt": 1126,
+      "rs": 10,
+      "lean": 0
+    },
+    {
+      "name": "resolve",
+      "path": "rattle/compiler/resolve",
+      "files": 506,
+      "code_lines": 81140,
+      "rt": 199,
+      "antt": 304,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "syntax",
+      "path": "rattle/compiler/syntax",
+      "files": 356,
+      "code_lines": 50228,
+      "rt": 106,
+      "antt": 245,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "test-harness",
+      "path": "rattle/compiler/test-harness",
+      "files": 5,
+      "code_lines": 153,
+      "rt": 1,
+      "antt": 0,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "traits",
+      "path": "rattle/compiler/traits",
+      "files": 228,
+      "code_lines": 29555,
+      "rt": 82,
+      "antt": 131,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "typeck",
+      "path": "rattle/compiler/typeck",
+      "files": 266,
+      "code_lines": 36218,
+      "rt": 101,
+      "antt": 160,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "types",
+      "path": "rattle/compiler/types",
+      "files": 550,
+      "code_lines": 64793,
+      "rt": 137,
+      "antt": 404,
+      "rs": 0,
+      "lean": 0
+    }
+  ],
+  "rattle_logic": [
+    {
+      "name": "assembly",
+      "path": "rattle/logic/assembly",
+      "files": 40,
+      "code_lines": 6138,
+      "rt": 0,
+      "antt": 35,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "assertions",
+      "path": "rattle/logic/assertions",
+      "files": 10,
+      "code_lines": 248,
+      "rt": 0,
+      "antt": 8,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "checker",
+      "path": "rattle/logic/checker",
+      "files": 228,
+      "code_lines": 63098,
+      "rt": 0,
+      "antt": 223,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "contracts",
+      "path": "rattle/logic/contracts",
+      "files": 599,
+      "code_lines": 118759,
+      "rt": 0,
+      "antt": 593,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "coroutines",
+      "path": "rattle/logic/coroutines",
+      "files": 15,
+      "code_lines": 2815,
+      "rt": 0,
+      "antt": 12,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "descriptions",
+      "path": "rattle/logic/descriptions",
+      "files": 62,
+      "code_lines": 6803,
+      "rt": 0,
+      "antt": 60,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "floats",
+      "path": "rattle/logic/floats",
+      "files": 54,
+      "code_lines": 7280,
+      "rt": 0,
+      "antt": 52,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "foreign",
+      "path": "rattle/logic/foreign",
+      "files": 11,
+      "code_lines": 535,
+      "rt": 0,
+      "antt": 6,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "futures",
+      "path": "rattle/logic/futures",
+      "files": 13,
+      "code_lines": 1148,
+      "rt": 0,
+      "antt": 10,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "generated",
+      "path": "rattle/logic/generated",
+      "files": 93,
+      "code_lines": 9647,
+      "rt": 0,
+      "antt": 89,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "glue",
+      "path": "rattle/logic/glue",
+      "files": 31,
+      "code_lines": 3735,
+      "rt": 0,
+      "antt": 29,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "guarantees",
+      "path": "rattle/logic/guarantees",
+      "files": 57,
+      "code_lines": 5799,
+      "rt": 0,
+      "antt": 47,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "linux",
+      "path": "rattle/logic/linux",
+      "files": 65,
+      "code_lines": 8209,
+      "rt": 0,
+      "antt": 47,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "ownership",
+      "path": "rattle/logic/ownership",
+      "files": 46,
+      "code_lines": 2840,
+      "rt": 0,
+      "antt": 44,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "reordering",
+      "path": "rattle/logic/reordering",
+      "files": 20,
+      "code_lines": 3417,
+      "rt": 0,
+      "antt": 15,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "routines",
+      "path": "rattle/logic/routines",
+      "files": 7,
+      "code_lines": 396,
+      "rt": 0,
+      "antt": 4,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "semantics",
+      "path": "rattle/logic/semantics",
+      "files": 172,
+      "code_lines": 17761,
+      "rt": 0,
+      "antt": 145,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "sep",
+      "path": "rattle/logic/sep",
+      "files": 192,
+      "code_lines": 47332,
+      "rt": 0,
+      "antt": 190,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "specs",
+      "path": "rattle/logic/specs",
+      "files": 56,
+      "code_lines": 4326,
+      "rt": 0,
+      "antt": 54,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "statements",
+      "path": "rattle/logic/statements",
+      "files": 152,
+      "code_lines": 28819,
+      "rt": 0,
+      "antt": 147,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "swapping",
+      "path": "rattle/logic/swapping",
+      "files": 24,
+      "code_lines": 5580,
+      "rt": 0,
+      "antt": 20,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "triples",
+      "path": "rattle/logic/triples",
+      "files": 26,
+      "code_lines": 2042,
+      "rt": 0,
+      "antt": 24,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "types",
+      "path": "rattle/logic/types",
+      "files": 68,
+      "code_lines": 10376,
+      "rt": 0,
+      "antt": 66,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "typing",
+      "path": "rattle/logic/typing",
+      "files": 106,
+      "code_lines": 30190,
+      "rt": 0,
+      "antt": 101,
+      "rs": 0,
+      "lean": 0
+    }
+  ],
+  "rattle_library": [
+    {
+      "name": "access",
+      "path": "rattle/library/access",
+      "files": 10,
+      "code_lines": 1660,
+      "rt": 1,
+      "antt": 8,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "alloc",
+      "path": "rattle/library/alloc",
+      "files": 150,
+      "code_lines": 24727,
+      "rt": 40,
+      "antt": 108,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "arena",
+      "path": "rattle/library/arena",
+      "files": 43,
+      "code_lines": 4867,
+      "rt": 10,
+      "antt": 24,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "bump",
+      "path": "rattle/library/bump",
+      "files": 16,
+      "code_lines": 1490,
+      "rt": 2,
+      "antt": 11,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "core",
+      "path": "rattle/library/core",
+      "files": 1630,
+      "code_lines": 231838,
+      "rt": 477,
+      "antt": 1071,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "global",
+      "path": "rattle/library/global",
+      "files": 6,
+      "code_lines": 157,
+      "rt": 1,
+      "antt": 4,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "heap",
+      "path": "rattle/library/heap",
+      "files": 199,
+      "code_lines": 40333,
+      "rt": 32,
+      "antt": 158,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "os",
+      "path": "rattle/library/os",
+      "files": 75,
+      "code_lines": 14830,
+      "rt": 8,
+      "antt": 65,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "std",
+      "path": "rattle/library/std",
+      "files": 1299,
+      "code_lines": 204095,
+      "rt": 474,
+      "antt": 673,
+      "rs": 4,
+      "lean": 0
+    },
+    {
+      "name": "third_party",
+      "path": "rattle/library/third_party",
+      "files": 298,
+      "code_lines": 60263,
+      "rt": 217,
+      "antt": 36,
+      "rs": 0,
+      "lean": 0
+    }
+  ],
+  "rattle_backend": [
+    {
+      "name": "abi",
+      "path": "rattle/compiler/backend/abi",
+      "files": 612,
+      "code_lines": 89598,
+      "rt": 103,
+      "antt": 473,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "bodies",
+      "path": "rattle/compiler/backend/bodies",
+      "files": 88,
+      "code_lines": 7951,
+      "rt": 22,
+      "antt": 65,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "build",
+      "path": "rattle/compiler/backend/build",
+      "files": 466,
+      "code_lines": 26421,
+      "rt": 113,
+      "antt": 184,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "codegen",
+      "path": "rattle/compiler/backend/codegen",
+      "files": 8969,
+      "code_lines": 1551591,
+      "rt": 1601,
+      "antt": 6667,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "fallback",
+      "path": "rattle/compiler/backend/fallback",
+      "files": 5,
+      "code_lines": 176,
+      "rt": 1,
+      "antt": 3,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "hooks",
+      "path": "rattle/compiler/backend/hooks",
+      "files": 5,
+      "code_lines": 105,
+      "rt": 1,
+      "antt": 3,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "link",
+      "path": "rattle/compiler/backend/link",
+      "files": 164,
+      "code_lines": 16069,
+      "rt": 47,
+      "antt": 112,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "object",
+      "path": "rattle/compiler/backend/object",
+      "files": 94,
+      "code_lines": 7935,
+      "rt": 15,
+      "antt": 78,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "passes",
+      "path": "rattle/compiler/backend/passes",
+      "files": 2641,
+      "code_lines": 431862,
+      "rt": 377,
+      "antt": 1979,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "profile",
+      "path": "rattle/compiler/backend/profile",
+      "files": 9,
+      "code_lines": 246,
+      "rt": 3,
+      "antt": 4,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "refinement",
+      "path": "rattle/compiler/backend/refinement",
+      "files": 649,
+      "code_lines": 149408,
+      "rt": 5,
+      "antt": 603,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "runtime",
+      "path": "rattle/compiler/backend/runtime",
+      "files": 114,
+      "code_lines": 22384,
+      "rt": 18,
+      "antt": 92,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "tests",
+      "path": "rattle/compiler/backend/tests",
+      "files": 37,
+      "code_lines": 1822,
+      "rt": 16,
+      "antt": 9,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "x86",
+      "path": "rattle/compiler/backend/x86",
+      "files": 226,
+      "code_lines": 29602,
+      "rt": 23,
+      "antt": 193,
+      "rs": 0,
+      "lean": 0
+    }
+  ],
+  "rattle_examples": [
+    {
+      "name": "chunks",
+      "path": "rattle/examples/chunks",
+      "files": 8,
+      "code_lines": 393,
+      "rt": 2,
+      "antt": 3,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "exprc",
+      "path": "rattle/examples/exprc",
+      "files": 74,
+      "code_lines": 8431,
+      "rt": 8,
+      "antt": 60,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "ray_tracer",
+      "path": "rattle/examples/ray_tracer",
+      "files": 381,
+      "code_lines": 37814,
+      "rt": 66,
+      "antt": 243,
+      "rs": 36,
+      "lean": 0
+    },
+    {
+      "name": "rounding",
+      "path": "rattle/examples/rounding",
+      "files": 32,
+      "code_lines": 5084,
+      "rt": 2,
+      "antt": 27,
+      "rs": 0,
+      "lean": 0
+    },
+    {
+      "name": "zlib",
+      "path": "rattle/examples/zlib",
+      "files": 313,
+      "code_lines": 27230,
+      "rt": 54,
+      "antt": 213,
+      "rs": 1,
+      "lean": 1
+    }
+  ],
+  "x86_lean": [
+    {
+      "name": "Arith",
+      "path": "x86-model/x86/lean/X86/Arith",
+      "files": 19,
+      "code_lines": 2029,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 19
+    },
+    {
+      "name": "Base",
+      "path": "x86-model/x86/lean/X86/Base",
+      "files": 7,
+      "code_lines": 518,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 7
+    },
+    {
+      "name": "Chip",
+      "path": "x86-model/x86/lean/X86/Chip",
+      "files": 10,
+      "code_lines": 1740,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 10
+    },
+    {
+      "name": "Config",
+      "path": "x86-model/x86/lean/X86/Config",
+      "files": 7,
+      "code_lines": 1976,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 7
+    },
+    {
+      "name": "Decode",
+      "path": "x86-model/x86/lean/X86/Decode",
+      "files": 21,
+      "code_lines": 1704,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 21
+    },
+    {
+      "name": "Delivery",
+      "path": "x86-model/x86/lean/X86/Delivery",
+      "files": 13,
+      "code_lines": 1514,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 13
+    },
+    {
+      "name": "Encode",
+      "path": "x86-model/x86/lean/X86/Encode",
+      "files": 44,
+      "code_lines": 1377,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 44
+    },
+    {
+      "name": "Exec",
+      "path": "x86-model/x86/lean/X86/Exec",
+      "files": 5,
+      "code_lines": 869,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 5
+    },
+    {
+      "name": "Insn",
+      "path": "x86-model/x86/lean/X86/Insn",
+      "files": 64,
+      "code_lines": 8580,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 64
+    },
+    {
+      "name": "Machine",
+      "path": "x86-model/x86/lean/X86/Machine",
+      "files": 32,
+      "code_lines": 3691,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 32
+    },
+    {
+      "name": "Msr",
+      "path": "x86-model/x86/lean/X86/Msr",
+      "files": 22,
+      "code_lines": 2148,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 22
+    },
+    {
+      "name": "Proofs",
+      "path": "x86-model/x86/lean/X86/Proofs",
+      "files": 63,
+      "code_lines": 13112,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 63
+    },
+    {
+      "name": "Sem",
+      "path": "x86-model/x86/lean/X86/Sem",
+      "files": 16,
+      "code_lines": 2141,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 16
+    },
+    {
+      "name": "State",
+      "path": "x86-model/x86/lean/X86/State",
+      "files": 25,
+      "code_lines": 3098,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 25
+    },
+    {
+      "name": "Syntax",
+      "path": "x86-model/x86/lean/X86/Syntax",
+      "files": 8,
+      "code_lines": 1775,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 8
+    },
+    {
+      "name": "Theory",
+      "path": "x86-model/x86/lean/X86/Theory",
+      "files": 5,
+      "code_lines": 443,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 5
+    },
+    {
+      "name": "Virt",
+      "path": "x86-model/x86/lean/X86/Virt",
+      "files": 48,
+      "code_lines": 6478,
+      "rt": 0,
+      "antt": 0,
+      "rs": 0,
+      "lean": 48
+    }
+  ]
+}

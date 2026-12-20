@@ -1,0 +1,30 @@
+{
+  "rattle_test_attributes": 935,
+  "rattle_test_files": 158,
+  "rattle_build_files_with_test_macro": 325,
+  "antt_expect_files": 4333,
+  "antt_expect": {
+    "accept": 2406,
+    "reject": 1927
+  },
+  "antt_expect_total": 4333,
+  "antt_accept_dirs": 13,
+  "antt_reject_dirs": 13,
+  "rattle_examples": [
+    "chunks",
+    "exprc",
+    "ray_tracer",
+    "rounding",
+    "zlib"
+  ],
+  "rattle_tests_top": 23,
+  "rattle_build_files": 2046,
+  "rattle_build_macro_occurrences": {
+    "rattle_library": 971,
+    "rattle_binary": 87,
+    "rattle_test": 76,
+    "theorem_test": 302,
+    "rattle_logic": 11,
+    "sh_test": 15
+  }
+}

@@ -1,0 +1,195 @@
+---
+name: rattle-wiki
+description: "Используй при поддержке и расширении вики Rattle в /Volumes/Kingston/Wiki_Arch/Language/rattle — 40 содержательных заметок, 32 Mermaid, 200 цитат, 59 147-записный манифест: добавление заметок, ingest нового снимка, query по вики, lint (frontmatter, wikilinks, source-цитаты, Фейнман-контракт, mmdc), перегенерация index.md / code-index.json / module-index.json / crate-index.json / test-index.json и проверка SHA-256."
+---
+
+# rattle-wiki — обслуживание «второго мозга» Rattle
+
+Вики `/Volumes/Kingston/Wiki_Arch/Language/rattle` построена по **LLM Wiki**
+(А. Карпати): неизменяемый снимок → машинный индекс → связанные заметки с
+Mermaid и Фейнманом → MOC/лог → повторная проверка.
+
+> **Не путать.** `rattle` — архитектурный навигатор по коду; этот скилл —
+> поддержка вики; `wiki-arch` — общая методология. Исходники в
+> `reference_Language/rattle-main` **read-only**.
+
+## Сейчас в базе
+
+- **44 Markdown-файла** вики: 40 содержательных заметок + `Home`, `AGENTS`,
+  `Log`, `index`. Ещё `note-plan.md` лежит в `.workflow/` и не считается
+  заметкой.
+- **32 Mermaid**, **200 source-цитат**, **479 wikilink-вхождений** по всем 44
+  файлам. На 40 содержательных заметок приходятся **346** wikilinks и
+  **23 994** слова (`note-stats.json`).
+- **0 ошибок / 0 предупреждений**; **32/32** диаграмм рендерятся `mmdc`;
+  **59 147/59 147** SHA-256 совпали с `source-manifest.sha256`.
+- Состав: Architecture — 12, Deep Dives — 10, Concepts — 4, Indexes — 8,
+  Research — 6.
+- Снимок: 59 147 записей (57 870 файлов + 1 277 symlink), 684,9 МБ,
+  13 218 788 текстовых строк; `.git` нет.
+
+Числа — из `note-stats.json` и `validation-report.json`; после изменений
+пересчитывать, не копировать из этого абзаца на память.
+
+## Слои и каталог
+
+| Слой | Где | Правило |
+|---|---|---|
+| Raw | `/Volumes/Kingston/Wiki_Arch/reference_Language/rattle-main/` | read-only, не редактировать |
+| Wiki | `/Volumes/Kingston/Wiki_Arch/Language/rattle/` | Markdown, который пишет LLM |
+| Schema | `AGENTS.md`, `.workflow/rattle-architecture/` | контракт, скрипты, индексы |
+| Central pointers | `Wiki/README.md`, корневой `README.md`, таблица скиллов | ссылка и регистрация |
+
+```
+Language/rattle/
+├── Home.md                 # MOC; 40 содержательных заметок, маршруты чтения
+├── AGENTS.md               # контракт для следующего агента
+├── index.md                # генерируется build_index.py
+├── Log.md                  # append-only хронология
+├── Architecture/           # 12
+├── Deep Dives/             # 10
+├── Concepts/               # 4
+├── Indexes/                # 8 (Code Index, Subsystem Map, …)
+├── Research/               # 6 (Method, Karpathy, Limits, Press/Parser, Source Audit, Second Pass)
+└── .workflow/rattle-architecture/
+    ├── index_code.py             # снимок → code/module/crate/test JSON + manifest
+    ├── index_ast.py              # .antt/.rs tree-sitter + .rt token scan → ast-index/deep.json
+    ├── build_ast_env.sh          # временные AST-парсеры в .tmp/rattle-ast (pip+npm)
+    ├── build_index.py            # заметки → index.md + note-stats.json
+    ├── validate_kb.py            # frontmatter, links, citations, Feynman, mmdc, manifest
+    ├── note-plan.md              # канон стемов
+    ├── code-index.json           # 59 147 записей, корзины, расширения, компоненты
+    ├── module-index.json         # компилятор, logic, library, backend, x86 Lean
+    ├── crate-index.json          # 26 Cargo-пакетов, 52 внутренних ребра
+    ├── test-index.json           # поверхностные числа тестов (не результаты)
+    ├── snapshot.json             # компактная сводка
+    ├── ast-index.json            # AST-сводка: .antt 112,5 млн узлов, .rs 15,3 млн, .rt токены
+    ├── ast-deep.json             # per-file AST-строки (11 МБ)
+    ├── source-manifest.sha256    # 59 147 строк (~7,7 МБ)
+    ├── note-stats.json           # слова/диаграммы/цитаты/ссылки по 40 заметкам
+    └── validation-report.json    # результат последнего validate_kb.py
+```
+
+## Когда использовать
+
+- Добавить, переписать, связать или проверить заметку о Rattle.
+- Обновить числа после правки `index_code.py` или нового снимка.
+- Исправить broken wikilink, неверную citation, Feynman-блок, Mermaid.
+- Ответить на вопрос по вики, а не пересказывать сырой README.
+- Проверить LSP-навигацию по Rattle: `Architecture/LSP and Code Navigation.md`; `antt lsp` уже есть для `.antt`, `rattle lsp` — проект.
+- Перегенерировать `index.md`, индексы и манифест; проверить, что числа не
+  разъехались; найти, где лежит утверждение о коде.
+
+Не использовать для: написания кода Rattle (см. `rattle` и skills в снимке),
+изменения исходников, замены общего `wiki-arch`.
+
+## Команды (из корня Wiki_Arch)
+
+```sh
+cd /Volumes/Kingston/Wiki_Arch
+W=Language/rattle/.workflow/rattle-architecture
+
+python3 $W/index_code.py       # снимок → JSON, test-index, snapshot, manifest
+python3 $W/build_index.py      # 40 заметок → index.md + note-stats.json
+python3 $W/validate_kb.py \
+  --check-manifest \
+  --mmdc /opt/homebrew/bin/mmdc \
+  --chrome "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+```
+
+- `index_code.py` принимает один позиционный аргумент `source` (по умолчанию
+  `reference_Language/rattle-main`); он **перезаписывает** все JSON и
+  `source-manifest.sha256`. Запускать только на неизменённом снимке или
+  осознанной новой версии.
+- `validate_kb.py` без `--mmdc` не рендерит (и перезаписывает
+  `validation-report.json` с `"attempted": false`). Перед финалом нужен
+  **полный** прогон с `--check-manifest` и `--mmdc`; он занимает ~35–45 сек.
+- `validate_kb.py` сам создаёт временный Puppeteer-конфиг с Chrome и
+  `--no-sandbox`; отдельный `render_diagrams.py` в этой вики не нужен.
+- Не запускать `index_code.py` без причины: меняется `generated_at_utc`, и
+  скилл/лог могут разойтись с числами.
+
+## Контракт заметки
+
+- **Frontmatter:** `title`, `aliases`, `tags`, `type`, `source`,
+  `version: "research preview (snapshot 2026-12-17)"`, `created`, `summary`.
+  `title` = стему файла (и тексту wikilink). `type` ∈
+  `MOC|overview|architecture|deepdive|concept|index|meta|research`.
+- **Стемы уникальны в вики**; wikilinks только на существующие стемы или
+  `[[Note|алиас]]`/`[[Note#раздел]]`.
+- **Сразу после каждого Mermaid-блока** — blockquote из четырёх частей:
+  **Что происходит** → **Почему так** → **Аналогия** → **Привязка к коду**.
+  Валидатор нормализует переносы и требует ≥400 букв и все четыре подписи.
+- Mermaid: `flowchart` — метки в кавычках, переносы `\n`, рёбра `|"..."|`;
+  в `sequenceDiagram` не использовать `ACTOR`/`LOOP` как ID. Кавычки в
+  метках `sequenceDiagram` и `stateDiagram-v2` — известная ловушка: они
+  печатаются буквально.
+- **Citation:** plain-текст `[source:путь::Символ]`; путь от корня снимка
+  (`rattle/…`, `antt/…`, `x86-model/…`, `README.md`), символ должен
+  буквально присутствовать в файле. **В inline-коде цитата не считается** —
+  валидатор вырезает backticks. Для числа ссылайтесь на
+  `.workflow/.../code-index.json` и заметку, а не на память.
+- **Каждая новая/изменённая заметка** — в `note-plan.md`, ссылка в `Home.md`
+  (по разделу), при необходимости обратные ссылки; в конце — запись в
+  `Log.md` (append-only, `## [YYYY-MM-DD] тип | объект`).
+
+## Рабочие циклы
+
+### Добавить заметку
+
+1. Выбери стем (пробелы, не `_`), добавь его в
+   `.workflow/rattle-architecture/note-plan.md`.
+2. Создай файл с frontmatter и содержанием; проверь claims по исходнику,
+   а числа — по JSON.
+3. Добавь ссылки в `Home.md` и минимум в одну соседнюю заметку.
+4. `python3 $W/build_index.py` → `index.md` и `note-stats.json`.
+5. Полный `validate_kb.py --check-manifest --mmdc …`; **0 ошибок**.
+6. Допиши запись в `Log.md`; после правки счётчиков перепроверь
+   `skills/rattle/SKILL.md`, `skills/rattle-wiki/SKILL.md` и таблицы README.
+7. Если менялся AST-слой: `build_ast_env.sh` → `index_ast.py` (с
+   `PYTHONPATH=.tmp/rattle-ast/pylib`) → заново `build_index.py`.
+
+### Обновить снимок
+
+1. Положи новый снимок рядом; не меняй старый.
+2. Проверь `--source`: `index_code.py` по умолчанию смотрит на
+   `reference_Language/rattle-main`; для нового пути нужен аргумент.
+3. Прогони `index_code.py`; **посмотри** `snapshot.json` и diff чисел.
+4. Обнови `version`/`source` в затронутых заметках; не переписывай историю
+   молча — новый раздел в `Log.md`.
+5. `build_index.py` → полный `validate_kb.py`.
+6. Синхронизируй `skills/rattle` и `skills/rattle-wiki` (счётчики в
+   `description` и теле) и `skills/wiki-arch`.
+
+### Ответить на вопрос
+
+Сначала `Home.md` → нужный раздел → `index.md` → заметка → citation →
+исходник. Для чисел открой JSON или `Code Index.md`. Если ответ рождает
+новую устойчивую заметку — добавь её по циклу выше; не вставляй длинное
+исследование в чат без сохранения.
+
+## Ловушки и известные расхождения
+
+| Ловушка | Как правильно |
+|---|---|
+| `docs/overview.md` AnTT: 2 423 accept / 1 928 reject | регулярный счёт `-- expect:` даёт **2 406 / 1 927**; в `Test Map` зафиксировано измеренное и отдельно docs |
+| `BUILD.bazel` = 2 047 | считает `Path.name == "BUILD.bazel"`; `bazel/antt.BUILD.bazel` — **не** BUILD-файл → **2 046** |
+| `x86-examples` = 0 строк | фактически **889** текстовых строк (в основном скрипты/README) |
+| citation в backticks | не считается; пиши `[source:…::…]` plain-текстом |
+| перенос заголовка Фейнмана | валидатор нормализует whitespace; всё равно пиши «Привязка к коду» одной фразой |
+| `note-stats`: 200 цитат / 346 wikilinks | это только 40 содержательных заметок; `validate_kb` по всем 44 даёт 479 wikilink-вхождений (корневые заметки добавляют вхождения) |
+| `antt lsp` = Rattle LSP | нет: `antt lsp` обслуживает `.antt`/`.core.antt`; для `.rt` сервера нет — только архитектурный проект `rattle lsp` |
+| `code_lines` = LOC ядра | нет: включает mathlib, fixtures, proofs, tests, third_party и `.bazel` |
+| «Rattle verified» | только при корректной TCB; stack/heap exhaustion допускается; time/memory/side channels вне claim |
+| `antt check --no-cache` | кеш — TCB; per-definition verdict cache в снимке **не построен**, реален кеш групп объявлений |
+| нет `.git` | точный коммит неизвестен; датировка по mtime — 2026-12-17 |
+
+## Связи
+
+- `rattle` — архитектурная навигация по коду.
+- `wiki-arch` — общая методология «второго мозга».
+- Исходные skills самого снимка (для написания `.rt`/`.antt`):
+  `reference_Language/rattle-main/skills/rattle/SKILL.md`,
+  `reference_Language/rattle-main/skills/antt/SKILL.md`.
+- Центральные указатели: `Wiki/README.md` (строка Rattle), `README.md`
+  (проект и таблица скиллов).
