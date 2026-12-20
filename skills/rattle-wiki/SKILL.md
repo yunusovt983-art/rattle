@@ -179,6 +179,9 @@ python3 $W/validate_kb.py \
 5. `build_index.py` → полный `validate_kb.py`.
 6. Синхронизируй `skills/rattle` и `skills/rattle-wiki` (счётчики в
    `description` и теле) и `skills/wiki-arch`.
+7. Если менялись заметки или числа — пересобери публичный сайт
+   `Language/rattle_arch_site` (`python3 .../build_site.py`) и проверь
+   инварианты из раздела «Публичный сайт RATTLE ARCH».
 
 ### Ответить на вопрос
 
@@ -207,6 +210,7 @@ python3 $W/validate_kb.py \
 
 - `rattle` — архитектурная навигация по коду.
 - `wiki-arch` — общая методология «второго мозга».
+- `harness3d-seo` — стандарт SEO-слоя; там же эталон RATTLE ARCH.
 - Исходные skills самого снимка (для написания `.rt`/`.antt`):
   `reference_Language/rattle-main/skills/rattle/SKILL.md`,
   `reference_Language/rattle-main/skills/antt/SKILL.md`.
