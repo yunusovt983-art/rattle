@@ -18,7 +18,7 @@ Rattle — research preview Anthropic (2026): Rust-подобный систем
   датировка — по mtime (2026-12-17).
 - Публичный сайт: <https://yunusovt983-art.github.io/rattle_arch/> · repo:
   `yunusovt983-art/rattle_arch` · локальная копия: `Language/rattle_arch_site/`.
-  Карта — `atlas.html`, пять категорий и 40 статических `note-<slug>.html`.
+  Карта — `atlas.html`, пять категорий и 47 статических `note-<slug>.html`.
   Сборка: `python3 Language/rattle_arch_site/build_site.py`; тема — `assets/theme-light.css`.
 
 ## Когда использовать
@@ -84,6 +84,8 @@ Rattle source (.rt, specs/, proofs/)
 | Pipeline | `Architecture/Compilation Pipeline.md`; `rattle/compiler/driver/src/query.rt::Key` | драйвер — квери-граф `Key → Value`; frontend доверен до MIR |
 | Контракты | `Architecture/Contracts and Proof Architecture.md`; `rattle/compiler/proving/statements/README.md` | `requires`/`ensures` — сахар над `Spec`; `partial`/`total`; цели `NAME-needs` |
 | MIR | `Architecture/MIR Semantics and Program Logic.md`; `rattle/logic/semantics` | функция = дерево выборов/операций/вызовов; машина, `History`, `World`, fairness |
+| Владение | `Deep Dives/Rattle Borrow Checking and Lifetimes.md`; `rattle/compiler/borrowck/README.md` | linear по умолчанию; Drop affine, Copy; путь-чувствителен только проваленный заём; lifetimes — flat list + witnesses; без рекурсии; borrowck не доверяется |
+| Эффекты | `Deep Dives/Rattle Effects and Totality.md`; `rattle/docs/THREAT_MODEL.md` | операторы → proof obligations; abort без unwind; Mutex<T, Leveled>; pin/async; SIMD; total — только при fair run и ответах Linux |
 | Backend | `Architecture/Verified Backend and Refinement.md`; `compiler/backend` | `Dev`/`O3`/`Baseline`; quick/optimizing/baseline; `IsBuiltFrom`; object-сборки вне теоремы |
 | Bootstrap | `Architecture/Bootstrap Chain.md`; `rattle/bootstrap.sh` | 0 Cargo → 1 AnTT → 2 полный → 3 dev → 4 O3 → 5 O3; stage 4 = stage 5 байт в байт |
 | TCB | `Architecture/Trusted Base and Threat Model.md`; `rattle/docs/THREAT_MODEL.md` | trust boundary; известные holes; foreign code = аксиома; frontend доверен |
@@ -124,6 +126,7 @@ Rattle source (.rt, specs/, proofs/)
 | code-строк по расширениям | 12 340 213 |
 | AnTT Cargo-пакеты / внутренние рёбра | 26 / 52 |
 | `.antt` / `.rs` / `.rt` / `.lean` файлов | 41 355 / 2 057 / 8 002 / 689 |
+| `.rt` токенов / `fn`-токенов / тел с `{}` | 9 879 742 / 78 915 / 76 895 |
 
 - `code_lines` включает комментарии, tests, proofs, `mathlib`, fixtures и
   `third_party`; это не «LOC ядра».
@@ -134,9 +137,19 @@ Rattle source (.rt, specs/, proofs/)
   и 1 928 reject, а подсчёт `-- expect:` в фикстурах — 2 406 accept и
   1 927 reject. В вики зафиксировано измеренное значение; 4 333 строки
   `-- expect:` — не результат прогона.
-- 935 `#[test]` в 158 `.rt`-файлах и 302 `theorem_test` — объявления, а не
-  успешные тесты. Сборка/тесты не запускались; bootstrap требует 4–6 часов,
-  32 GiB RAM и x86-64 Linux.
+- 934 `#[test]`-атрибута (выбранные счётчики `ast-index.json`) и 302
+  `theorem_test` — объявления, а не успешные тесты. Сборка/тесты не
+  запускались; bootstrap требует 4–6 часов, 32 GiB RAM и x86-64 Linux.
+- **Глубокий `.rt`-слой.** 76 895 тел с `{}` из 78 915 `fn`-токенов:
+  2 019 объявлений без тела, 1 `unmatched`; медиана 3 строки, 62,56 % тел
+  ≤5 строк, 45 ≥100; production 51 339, test 19 358. Топ production по
+  строкам: `render` 236, `layer_theorem` 184, `decode` 177, `encode` 176.
+  `Indexes/Rattle Function Index.md` и `deep-index.json` — источник.
+- `contract_by_group` — **частотность** слов `requires`/`ensures`, не
+  proof obligations; 34 410 из 71 055 лежат внутри распознанных функций.
+  Счётчики `.rt` после исправления escape-aware scanner: **9 879 742**
+  токена и **78 915** `fn` (было 9 863 087 / 78 903); ранние числа —
+  исторический срез, см. `Research/Deeper Pass Review.md`.
 - `x86-model/x86-examples` — 889 строк, почти всё скрипты/README; не считайте
   его пустым или крупным `antt`-модулем.
 - `.DS_Store` исключён; symlink'и не следуются, их 1 277 (manifest хеширует
@@ -150,6 +163,9 @@ Rattle source (.rt, specs/, proofs/)
 
 - Числа и методика: `Language/rattle/Indexes/Code Index.md`,
   `Research/Method and Evidence.md`.
+- Глубокий слой: `Indexes/Rattle Function Index.md` (размеры тел, топы,
+  плотность контрактных слов), `Deep Dives/Rattle Borrow Checking and Lifetimes.md`,
+  `Deep Dives/Rattle Effects and Totality.md`, `Research/Deeper Pass Review.md`.
 - Числа по модулям: `Indexes/Rattle Module Map.md`;
   AnTT-пакеты: `Indexes/AnTT Crate Map.md`;
   логика: `Indexes/Logic Library Map.md`.

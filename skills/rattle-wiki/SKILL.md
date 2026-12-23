@@ -20,7 +20,7 @@ Mermaid и Фейнманом → MOC/лог → повторная провер
   заметкой.
 - **45 Mermaid**, **262 source-цитат**, **571 wikilink-вхождение** по всем 51
   файлу. На 47 содержательных заметок приходятся **411** wikilinks и
-  **29 128** слов (`note-stats.json`).
+  **29 184** слов (`note-stats.json`).
 - **0 ошибок / 0 предупреждений**; **45/45** диаграмм рендерятся `mmdc`;
   **59 147/59 147** SHA-256 совпали с `source-manifest.sha256`.
 - Состав: Architecture — 12, Deep Dives — 14, Concepts — 4, Indexes — 9,
@@ -72,7 +72,8 @@ Language/rattle/
 ├── Research/               # 8 (Method, Karpathy, Limits, Press/Parser, Source Audit, Second Pass, Deeper Pass, TurboTensor)
 └── .workflow/rattle-architecture/
     ├── index_code.py             # снимок → code/module/crate/test JSON + manifest
-    ├── index_ast.py              # .antt/.rs tree-sitter + .rt token scan → ast-index/deep.json
+    ├── index_ast.py              # .antt/.rs tree-sitter + .rt token scan → ast-index.json / ast-deep.json
+    ├── index_deep.py             # .rt function spans → deep-functions.json / deep-index.json
     ├── build_ast_env.sh          # временные AST-парсеры в .tmp/rattle-ast (pip+npm)
     ├── build_index.py            # заметки → index.md + note-stats.json
     ├── validate_kb.py            # frontmatter, links, citations, Feynman, mmdc, manifest
@@ -84,10 +85,37 @@ Language/rattle/
     ├── snapshot.json             # компактная сводка
     ├── ast-index.json            # AST-сводка: .antt 112,5 млн узлов, .rs 15,3 млн, .rt токены
     ├── ast-deep.json             # per-file AST-строки (11 МБ)
+    ├── deep-index.json           # 76 895 тел функций: размеры, топы, contract_by_group
+    ├── deep-functions.json       # 76 895 записей: path, lines, body_tokens, requires/ensures
     ├── source-manifest.sha256    # 59 147 строк (~7,7 МБ)
     ├── note-stats.json           # слова/диаграммы/цитаты/ссылки по 47 заметкам
     └── validation-report.json    # результат последнего validate_kb.py
 ```
+
+## Глубокий `.rt`-слой (2026-12-23)
+
+- `index_deep.py` берёт `.rt`-токены из `index_ast.py`, находит `fn NAME`,
+  первый `{` на нулевой глубине скобок и парную `}`; `;` означает
+  объявление без тела. Выходы: `deep-functions.json` (76 895 записей:
+  path, name, line/end_line, lines, body_tokens, pub, kind, requires,
+  ensures, ghost) и `deep-index.json` (by_kind, by_group, top_functions,
+  contract_by_group).
+- **78 915 `fn`-токенов ≠ 76 895 тел:** 2 019 объявлений без тела; один
+  намеренно незакрытый тест `rattle/tests/errors/syntax.rt::unclosed`
+  лежит в `unmatched`.
+- Медиана 3 строки; 62,56 % тел ≤5 строк; 45 тел ≥100 строк; production
+  51 339, test 19 358, third_party 5 597, example 601. Топ production по
+  строкам: `render` 236, `layer_theorem` 184, `decode` 177, `encode` 176,
+  `outline` 175.
+- `contract_by_group` — частотность слов `requires`/`ensures` по файлам,
+  **не proof obligations**; 34 410 из 71 055 таких слов лежат внутри
+  распознанных функций. Метрика — карта плотности текста, не сила доказательства.
+- После правки `index_ast.py`:
+  `PYTHONPATH=.tmp/rattle-ast/pylib python3 $W/index_ast.py`, затем
+  `PYTHONPATH=.tmp/rattle-ast/pylib python3 $W/index_deep.py`, затем
+  `python3 $W/build_index.py`. `ast-deep.json` (строки AST по файлам) и
+  `deep-index.json` (тела функций) — разные слои; `deep-index` не call graph
+  и не type-aware.
 
 ## Когда использовать
 
@@ -109,6 +137,9 @@ cd /Volumes/Kingston/Wiki_Arch
 W=Language/rattle/.workflow/rattle-architecture
 
 python3 $W/index_code.py       # снимок → JSON, test-index, snapshot, manifest
+# .antt/.rs/.rt AST; для .rt-тел функций из index_ast.py (PYTHONPATH из .tmp/rattle-ast)
+PYTHONPATH=.tmp/rattle-ast/pylib python3 $W/index_ast.py
+PYTHONPATH=.tmp/rattle-ast/pylib python3 $W/index_deep.py
 python3 $W/build_index.py      # 47 заметок → index.md + note-stats.json
 python3 $W/validate_kb.py \
   --check-manifest \
@@ -120,6 +151,10 @@ python3 $W/validate_kb.py \
   `reference_Language/rattle-main`); он **перезаписывает** все JSON и
   `source-manifest.sha256`. Запускать только на неизменённом снимке или
   осознанной новой версии.
+- `index_ast.py` и `index_deep.py` требуют `PYTHONPATH=.tmp/rattle-ast/pylib`
+  (после `build_ast_env.sh`); `index_deep.py` импортирует `rattle_tokens` из
+  `index_ast.py`. После перезапуска `index_ast.py` всегда перезапускай
+  `index_deep.py`, иначе тела функций и токены разойдутся.
 - `validate_kb.py` без `--mmdc` не рендерит (и перезаписывает
   `validation-report.json` с `"attempted": false`). Перед финалом нужен
   **полный** прогон с `--check-manifest` и `--mmdc`; он занимает ~35–45 сек.
@@ -165,8 +200,10 @@ python3 $W/validate_kb.py \
 5. Полный `validate_kb.py --check-manifest --mmdc …`; **0 ошибок**.
 6. Допиши запись в `Log.md`; после правки счётчиков перепроверь
    `skills/rattle/SKILL.md`, `skills/rattle-wiki/SKILL.md` и таблицы README.
-7. Если менялся AST-слой: `build_ast_env.sh` → `index_ast.py` (с
-   `PYTHONPATH=.tmp/rattle-ast/pylib`) → заново `build_index.py`.
+7. Если менялся AST/.rt-слой: `build_ast_env.sh` → `index_ast.py` →
+   `index_deep.py` (оба с `PYTHONPATH=.tmp/rattle-ast/pylib`) → заново
+   `build_index.py`. `deep-index.json`/`deep-functions.json` — часть
+   артефактов, их нельзя оставлять от старого `index_ast.py`.
 
 ### Обновить снимок
 
@@ -200,6 +237,9 @@ python3 $W/validate_kb.py \
 | citation в backticks | не считается; пиши `[source:…::…]` plain-текстом |
 | перенос заголовка Фейнмана | валидатор нормализует whitespace; всё равно пиши «Привязка к коду» одной фразой |
 | `note-stats`: 262 цитат / 411 wikilinks | это только 47 содержательных заметок; `validate_kb` по всем 51 даёт 571 wikilink-вхождение (корневые заметки добавляют вхождения) |
+| `78 915 fn` = 76 895 функций | нет: 2 019 объявлений без тела и один `unmatched`; см. `deep-index.json` и [[Deeper Pass Review]] |
+| `contract_by_group` = proof obligations | нет: частотность слов `requires`/`ensures`; 34 410 из 71 055 лежат в span-функциях; не метрика доказанной силы |
+| старые `.rt` 9 863 087 / 78 903 | устарели: escape-aware scanner даёт **9 879 742** токена и **78 915** `fn`; не возвращать старые числа |
 | `antt lsp` = Rattle LSP | нет: `antt lsp` обслуживает `.antt`/`.core.antt`; для `.rt` сервера нет — только архитектурный проект `rattle lsp` |
 | `code_lines` = LOC ядра | нет: включает mathlib, fixtures, proofs, tests, third_party и `.bazel` |
 | «Rattle verified» | только при корректной TCB; stack/heap exhaustion допускается; time/memory/side channels вне claim |
