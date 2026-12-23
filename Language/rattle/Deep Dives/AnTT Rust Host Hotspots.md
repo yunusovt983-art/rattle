@@ -163,3 +163,4 @@ flowchart TB
 - [[Home]] · [[AST Index]] · [[AST Deep Index]]
 - [[AnTT Architecture]] · [[AnTT Crate Map]] · [[AnTT Kernel and Elaboration]]
 - [[Rattle Compiler AST Anatomy]] · [[AnTT Proof Corpus Anatomy]]
+- [[AST Graph Index]] — call-name census и `impl`-топология; почему это не граф вызовов.

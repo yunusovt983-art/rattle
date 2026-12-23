@@ -8,7 +8,7 @@ preview Anthropic (снимок 2026-12-17). Материал построен �
 `[source:путь::Символ]` указывают путь от корня снимка.
 
 **Сайт:** <https://yunusovt983-art.github.io/rattle_arch/> — визуальный обзор,
-AST/LSP-навигация, границы доказательств и атлас 40 заметок.
+AST/LSP-навигация, границы доказательств и атлас 49 заметок.
 
 ## С чего начать
 
@@ -27,7 +27,7 @@ AST/LSP-навигация, границы доказательств и атл�
 
 | Путь | Содержимое |
 |---|---|
-| `Language/rattle/` | 40 содержательных заметок: Architecture 12, Deep Dives 10, Concepts 4, Indexes 8, Research 6 |
+| `Language/rattle/` | 49 содержательных заметок: Architecture 12, Deep Dives 14, Concepts 4, Indexes 10, Research 9 |
 | `Language/rattle/.workflow/rattle-architecture/` | индексы, скрипты, манифест, `note-stats.json`, `validation-report.json` |
 | `Wiki/Rattle/` | архитектурные Mermaid-схемы с пояснениями |
 | `skills/rattle/` | скилл-навигатор по архитектуре Rattle |
@@ -38,11 +38,11 @@ AST/LSP-навигация, границы доказательств и атл�
 
 ## Числа и проверка
 
-- 44 Markdown-файла: 40 содержательных заметок + `Home`, `AGENTS`, `Log`, `index`.
-- 32 Mermaid-диаграммы, 200 source-цитат, 346 wikilinks внутри заметок,
-  23 994 слова (`note-stats.json`).
+- 53 Markdown-файла: 49 содержательных заметок + `Home`, `AGENTS`, `Log`, `index`.
+- 50 Mermaid-диаграмм, 266 source-цитат, 441 wikilink внутри заметок,
+  30 789 слов (`note-stats.json`).
 - `validate_kb.py --check-manifest --mmdc …`: 0 ошибок, 0 предупреждений,
-  32/32 диаграмм отрендерены, 479 wikilink-вхождений по всем 44 файлам,
+  50/50 диаграмм отрендерены, 609 wikilink-вхождений по всем 53 файлам,
   SHA-256-манифест 59 147 записей совпал (0 missing, 0 extra).
 
 Это **статическое** исследование: исходники Rattle/AnTT не изменялись,

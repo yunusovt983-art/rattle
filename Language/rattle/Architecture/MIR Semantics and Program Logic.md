@@ -116,3 +116,4 @@ Root-файл `logic/README.md` задаёт три принципа, без к�
 - [[Home]] · [[Rattle HLD]] · [[MIR]] · [[Contract and Triple]]
 - [[Contracts and Proof Architecture]] · [[Verified Backend and Refinement]]
 - [[Logic Library Map]] · [[Trusted Base and Threat Model]]
+- [[Rattle Effects and Totality]] — операторы, abort, потоки, async/pin, SIMD и границы total.

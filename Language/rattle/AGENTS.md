@@ -26,10 +26,10 @@ summary: "Контракт Language/rattle для ИИ-агента: как чи
 | Путь | Содержимое |
 |---|---|
 | `Architecture/` | 12 заметок: обзор, pipeline, контракты, backend, MIR, bootstrap, TCB, AnTT, x86, build, LSP |
-| `Deep Dives/` | 10 заметок: frontend, proof generation, кодоген, AnTT kernel, кеш/потоки, x86 runner, x86 examples, три AST-вертикали |
+| `Deep Dives/` | 14 заметок: инкрементальные запросы, exprc, frontend, proof generation, кодоген, AnTT kernel, кеш/потоки, x86 runner, x86 examples, три AST-вертикали, borrow checking и effects/totality |
 | `Concepts/` | 4 заметки: MIR, Contract and Triple, Backend Refinement, Trusted Base |
-| `Indexes/` | 8 машинно-опорных индексов: Code Index, Subsystem Map, module/crate/logic/test maps, AST Index, AST Deep Index |
-| `Research/` | 6 заметок: метод, LLM Wiki, границы, пресса/парсер, аудит источников, второй проход |
+| `Indexes/` | 10 индексов: Code Index, Subsystem Map, module/crate/logic/test maps, AST Index, AST Deep Index, Rattle Function Index, AST Graph Index |
+| `Research/` | 9 заметок: метод, LLM Wiki, границы, пресса/парсер, аудит источников, второй проход, перенос в Noema, deeper pass review, function span correction |
 | `index.md` | генерируется `build_index.py`; не править руками |
 | `.workflow/rattle-architecture/` | скрипты, JSON, manifest, отчёт, план заметок |
 
@@ -89,6 +89,20 @@ python3 Language/rattle/.workflow/rattle-architecture/validate_kb.py \
   Language/rattle/.workflow/rattle-architecture/index_ast.py`.
   Он даёт `ast-index.json` / `ast-deep.json`; `build_index.py` его не
   запускает.
+- **Глубокий слой:** после `index_ast.py` запустить
+  `PYTHONPATH=.tmp/rattle-ast/pylib python3
+  Language/rattle/.workflow/rattle-architecture/index_deep.py`.
+  Он даёт `deep-index.json` и `deep-functions.json` (границы `.rt`-функций,
+  размеры, плотность contract-слов). Важно: после `fn` сначала идут
+  блоки `requires`/`ensures`; скрипт обязан их пропускать, а не считать
+  первым телом. См. [[Rattle Function Index]], [[Function Span Correction]]
+  и [[Deeper Pass Review]].
+- **Графовый AST-слой:** после `index_ast.py` запустить
+  `PYTHONPATH=.tmp/rattle-ast/pylib python3
+  Language/rattle/.workflow/rattle-architecture/index_graph.py`.
+  Он даёт `ast-graph-index.json`: call-name census Rust-хоста AnTT и
+  `impl`-топологию. Это не resolve-граф: совпадение имени не является
+  ребром. См. [[AST Graph Index]].
 
 - **Не редактируйте исходники в `reference_Language/rattle-main`.** Снимок
   неизменяем; для нового снимка меняйте `source`/`version` во всех

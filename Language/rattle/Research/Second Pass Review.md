@@ -99,3 +99,4 @@ manifest 59 147 / 0 ошибок, Mermaid 32 / 0 failed) и `note-stats.json`.
 
 - [[Home]] · [[Method and Evidence]] · [[Open Questions and Limits]]
 - [[Test Map]] · [[Code Index]]
+- [[Deeper Pass Review]] — более поздний проход: исправление сканера и span-индекс функций.

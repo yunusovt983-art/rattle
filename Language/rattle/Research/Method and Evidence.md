@@ -49,6 +49,20 @@ summary: "Как собран этот «второй мозг»: неизмен
    применяется структурный token-сканер, потому что грамматики Rattle в
    снимке нет. Это отдельный слой формы, а не semantic call graph: см.
    [[AST Index]] и [[AST Deep Index]].
+7. **Глубокий span-проход (2026-12-23).** После исправления escape-aware
+   token-сканера `index_ast.py` даёт 9 879 742 `.rt`-токена и 78 915 `fn`.
+   `index_deep.py` пропускает сбалансированные блоки `requires`/`ensures`
+   и берёт первое оставшееся `{ … }` за тело → `deep-functions.json`
+   (**76 426** записей) и `deep-index.json`. Первый вариант ошибочно считал
+   контрактный блок телом; поправка — [[Function Span Correction]].
+   Это syntactic span-слой, не call graph: см. [[Rattle Function Index]] и
+   [[Deeper Pass Review]].
+8. **Графовый AST-проход (2026-12-23).** `index_graph.py` парсит Rust-хост
+   AnTT тем же tree-sitter-rust: считает формы `call_expression`, но
+   **не** объявляет совпадение имён ребром (из 562 350 имён только 10,1 %
+   указывают на единственное локальное определение), а также 3 702
+   `impl`-блока и файловую экспозицию контекст-типов. Выход —
+   `ast-graph-index.json`; разбор — [[AST Graph Index]].
 
 ```mermaid
 flowchart LR
@@ -115,6 +129,10 @@ python3 Language/rattle/.workflow/rattle-architecture/validate_kb.py \
   --chrome "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 PYTHONPATH=.tmp/rattle-ast/pylib python3 \
   Language/rattle/.workflow/rattle-architecture/index_ast.py
+PYTHONPATH=.tmp/rattle-ast/pylib python3 \
+  Language/rattle/.workflow/rattle-architecture/index_deep.py
+PYTHONPATH=.tmp/rattle-ast/pylib python3 \
+  Language/rattle/.workflow/rattle-architecture/index_graph.py
 ```
 
 AST-парсеры собираются один раз командой

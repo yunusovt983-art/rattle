@@ -1,6 +1,6 @@
 ---
 name: rattle
-description: "Используй при чтении, объяснении или ревью кода Rattle в reference_Language/rattle-main (research preview: 59 147 записей, 684,9 МБ): Rust-подобный язык с контрактами на AnTT, формальной семантикой MIR, verified backend до x86-64 Linux, proof assistant AnTT с двумя ядрами и Lean/AnTT моделью x86/Linux. Навигация по вики Language/rattle (47 заметок, 45 Mermaid, 262 цитат): HLD, pipeline, proof architecture, bootstrap, TCB, AnTT-кеш и параллелизм; AST-слой .antt/.rs/.rt; LSP-навигация (antt lsp; проект rattle lsp). Публичный сайт RATTLE ARCH (rattle_arch): категории, статические заметки, JSON-LD/OG, живой граф."
+description: "Используй при чтении, объяснении или ревью кода Rattle в reference_Language/rattle-main (research preview: 59 147 записей, 684,9 МБ): Rust-подобный язык с контрактами на AnTT, формальной семантикой MIR, verified backend до x86-64 Linux, proof assistant AnTT с двумя ядрами и Lean/AnTT моделью x86/Linux. Навигация по вики Language/rattle (49 заметок, 50 Mermaid, 266 цитат): HLD, pipeline, proof architecture, bootstrap, TCB, AnTT-кеш и параллелизм; AST-слой .antt/.rs/.rt и AST Graph Index; LSP-навигация (antt lsp; проект rattle lsp). Публичный сайт RATTLE ARCH (rattle_arch): категории, статические заметки, JSON-LD/OG, живой граф."
 ---
 
 # Rattle — язык с контрактами, MIR, AnTT и моделью x86/Linux
@@ -126,7 +126,7 @@ Rattle source (.rt, specs/, proofs/)
 | code-строк по расширениям | 12 340 213 |
 | AnTT Cargo-пакеты / внутренние рёбра | 26 / 52 |
 | `.antt` / `.rs` / `.rt` / `.lean` файлов | 41 355 / 2 057 / 8 002 / 689 |
-| `.rt` токенов / `fn`-токенов / тел с `{}` | 9 879 742 / 78 915 / 76 895 |
+| `.rt` токенов / `fn`-токенов / тел с `{}` | 9 879 742 / 78 915 / 76 426 |
 
 - `code_lines` включает комментарии, tests, proofs, `mathlib`, fixtures и
   `third_party`; это не «LOC ядра».
@@ -140,16 +140,24 @@ Rattle source (.rt, specs/, proofs/)
 - 934 `#[test]`-атрибута (выбранные счётчики `ast-index.json`) и 302
   `theorem_test` — объявления, а не успешные тесты. Сборка/тесты не
   запускались; bootstrap требует 4–6 часов, 32 GiB RAM и x86-64 Linux.
-- **Глубокий `.rt`-слой.** 76 895 тел с `{}` из 78 915 `fn`-токенов:
-  2 019 объявлений без тела, 1 `unmatched`; медиана 3 строки, 62,56 % тел
-  ≤5 строк, 45 ≥100; production 51 339, test 19 358. Топ production по
-  строкам: `render` 236, `layer_theorem` 184, `decode` 177, `encode` 176.
+- **Глубокий `.rt`-слой.** 76 426 тел с `{}` из 78 915 `fn`-токенов:
+  2 488 объявлений без тела, 1 `unmatched`; медиана 9 строк, 31,85 % тел
+  ≤5 строк, 76 ≥100; production 51 012, test 19 259. Топ production по
+  строкам: `op` 282, `render` 236, `pair` 210, `whole` 208, `go_on` 192,
+  `layer_theorem` 184. **Обязательно** пропустить `requires`/`ensures`-
+  блоки перед телом (см. `Research/Function Span Correction.md`); первый
+  наивный проход считал их телом и давал 76 895 и медиану 3.
   `Indexes/Rattle Function Index.md` и `deep-index.json` — источник.
 - `contract_by_group` — **частотность** слов `requires`/`ensures`, не
-  proof obligations; 34 410 из 71 055 лежат внутри распознанных функций.
+  proof obligations; 69 162 из 71 055 лежат внутри распознанных тел.
   Счётчики `.rt` после исправления escape-aware scanner: **9 879 742**
   токена и **78 915** `fn` (было 9 863 087 / 78 903); ранние числа —
   исторический срез, см. `Research/Deeper Pass Review.md`.
+- **AST Graph Index** (`ast-graph-index.json`): 563 671 call_expression
+  Rust-хоста AnTT; 79,5 % имён есть локально, но только 10,1 % однозначны
+  по имени; 3 702 impl-блока у 1 153 inherent-типов, `El` — 69 файлов,
+  `Machine` — 49. Это census, **не** semantic call graph; см.
+  `Indexes/AST Graph Index.md` и `index_graph.py`.
 - `x86-model/x86-examples` — 889 строк, почти всё скрипты/README; не считайте
   его пустым или крупным `antt`-модулем.
 - `.DS_Store` исключён; symlink'и не следуются, их 1 277 (manifest хеширует
@@ -165,7 +173,8 @@ Rattle source (.rt, specs/, proofs/)
   `Research/Method and Evidence.md`.
 - Глубокий слой: `Indexes/Rattle Function Index.md` (размеры тел, топы,
   плотность контрактных слов), `Deep Dives/Rattle Borrow Checking and Lifetimes.md`,
-  `Deep Dives/Rattle Effects and Totality.md`, `Research/Deeper Pass Review.md`.
+  `Deep Dives/Rattle Effects and Totality.md`, `Research/Deeper Pass Review.md`,
+  `Indexes/AST Graph Index.md` и `Research/Function Span Correction.md`.
 - Числа по модулям: `Indexes/Rattle Module Map.md`;
   AnTT-пакеты: `Indexes/AnTT Crate Map.md`;
   логика: `Indexes/Logic Library Map.md`.

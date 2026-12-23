@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-12-20T00:27:04+00:00",
+  "generated_at_utc": "2026-12-23T20:09:43+00:00",
   "source": "/Volumes/Kingston/Wiki_Arch/reference_Language/rattle-main",
   "policy": "regular files only; symlinks skipped; .core.antt excluded",
   "parsers": {
@@ -1807,7 +1807,7 @@
         1312
       ]
     ],
-    "seconds": 64.7
+    "seconds": 131.7
   },
   "rust": {
     "files": 1604,
@@ -3529,12 +3529,12 @@
         138
       ]
     ],
-    "seconds": 16.4
+    "seconds": 93.8
   },
   "rattle": {
     "files": 7643,
     "bytes": 42582133,
-    "tokens": 9863087,
+    "tokens": 9879742,
     "groups": {
       "bazel": {
         "files": 3,
@@ -3557,7 +3557,7 @@
       "compiler/antt": {
         "files": 19,
         "bytes": 131165,
-        "tokens": 25755,
+        "tokens": 25778,
         "functions": 361,
         "pub_functions": 283,
         "structs": 24,
@@ -3575,7 +3575,7 @@
       "compiler/backend": {
         "files": 2284,
         "bytes": 15188035,
-        "tokens": 3662247,
+        "tokens": 3664420,
         "functions": 23875,
         "pub_functions": 8163,
         "structs": 1705,
@@ -3611,7 +3611,7 @@
       "compiler/body": {
         "files": 29,
         "bytes": 256551,
-        "tokens": 56475,
+        "tokens": 56491,
         "functions": 429,
         "pub_functions": 237,
         "structs": 36,
@@ -3629,7 +3629,7 @@
       "compiler/borrowck": {
         "files": 121,
         "bytes": 1092721,
-        "tokens": 241549,
+        "tokens": 243133,
         "functions": 2083,
         "pub_functions": 741,
         "structs": 180,
@@ -3647,7 +3647,7 @@
       "compiler/cli": {
         "files": 53,
         "bytes": 368917,
-        "tokens": 75351,
+        "tokens": 75458,
         "functions": 572,
         "pub_functions": 241,
         "structs": 35,
@@ -3665,7 +3665,7 @@
       "compiler/driver": {
         "files": 130,
         "bytes": 824090,
-        "tokens": 182296,
+        "tokens": 182377,
         "functions": 1592,
         "pub_functions": 648,
         "structs": 175,
@@ -3683,7 +3683,7 @@
       "compiler/elaborate": {
         "files": 136,
         "bytes": 1308793,
-        "tokens": 291412,
+        "tokens": 291549,
         "functions": 2097,
         "pub_functions": 963,
         "structs": 161,
@@ -3701,7 +3701,7 @@
       "compiler/encoding": {
         "files": 18,
         "bytes": 113032,
-        "tokens": 25934,
+        "tokens": 25961,
         "functions": 260,
         "pub_functions": 128,
         "structs": 23,
@@ -3737,7 +3737,7 @@
       "compiler/interpreter": {
         "files": 53,
         "bytes": 434637,
-        "tokens": 104518,
+        "tokens": 104571,
         "functions": 845,
         "pub_functions": 330,
         "structs": 60,
@@ -3755,7 +3755,7 @@
       "compiler/known": {
         "files": 8,
         "bytes": 81303,
-        "tokens": 17983,
+        "tokens": 18073,
         "functions": 118,
         "pub_functions": 93,
         "structs": 13,
@@ -3809,7 +3809,7 @@
       "compiler/lower": {
         "files": 57,
         "bytes": 517832,
-        "tokens": 120064,
+        "tokens": 120271,
         "functions": 661,
         "pub_functions": 269,
         "structs": 36,
@@ -3827,7 +3827,7 @@
       "compiler/mir": {
         "files": 23,
         "bytes": 130573,
-        "tokens": 30757,
+        "tokens": 30908,
         "functions": 283,
         "pub_functions": 144,
         "structs": 40,
@@ -3845,7 +3845,7 @@
       "compiler/pool": {
         "files": 14,
         "bytes": 72690,
-        "tokens": 16204,
+        "tokens": 16217,
         "functions": 168,
         "pub_functions": 83,
         "structs": 26,
@@ -3863,7 +3863,7 @@
       "compiler/proving": {
         "files": 1126,
         "bytes": 7322612,
-        "tokens": 1641641,
+        "tokens": 1648002,
         "functions": 13953,
         "pub_functions": 7140,
         "structs": 1435,
@@ -3881,7 +3881,7 @@
       "compiler/resolve": {
         "files": 190,
         "bytes": 2004907,
-        "tokens": 435246,
+        "tokens": 435848,
         "functions": 3167,
         "pub_functions": 1402,
         "structs": 181,
@@ -3899,8 +3899,8 @@
       "compiler/syntax": {
         "files": 100,
         "bytes": 761528,
-        "tokens": 167135,
-        "functions": 1493,
+        "tokens": 168159,
+        "functions": 1496,
         "pub_functions": 640,
         "structs": 125,
         "enums": 52,
@@ -3909,7 +3909,7 @@
         "mods": 102,
         "uses": 886,
         "requires": 195,
-        "ensures": 788,
+        "ensures": 789,
         "unsafe": 0,
         "ghost": 474,
         "attributes": 0
@@ -3935,7 +3935,7 @@
       "compiler/traits": {
         "files": 81,
         "bytes": 704440,
-        "tokens": 146951,
+        "tokens": 146999,
         "functions": 981,
         "pub_functions": 398,
         "structs": 58,
@@ -3971,7 +3971,7 @@
       "compiler/types": {
         "files": 136,
         "bytes": 1054758,
-        "tokens": 227275,
+        "tokens": 227356,
         "functions": 2142,
         "pub_functions": 1154,
         "structs": 125,
@@ -3989,7 +3989,7 @@
       "examples": {
         "files": 118,
         "bytes": 385347,
-        "tokens": 89100,
+        "tokens": 89116,
         "functions": 620,
         "pub_functions": 319,
         "structs": 74,
@@ -4025,7 +4025,7 @@
       "library/alloc": {
         "files": 29,
         "bytes": 96923,
-        "tokens": 24353,
+        "tokens": 24368,
         "functions": 266,
         "pub_functions": 103,
         "structs": 11,
@@ -4079,7 +4079,7 @@
       "library/core": {
         "files": 385,
         "bytes": 1524495,
-        "tokens": 346514,
+        "tokens": 346791,
         "functions": 3282,
         "pub_functions": 1596,
         "structs": 162,
@@ -4151,7 +4151,7 @@
       "library/std": {
         "files": 367,
         "bytes": 1669946,
-        "tokens": 410558,
+        "tokens": 411291,
         "functions": 3978,
         "pub_functions": 2117,
         "structs": 268,
@@ -4169,25 +4169,25 @@
       "library/third_party": {
         "files": 217,
         "bytes": 1618834,
-        "tokens": 383780,
-        "functions": 3928,
-        "pub_functions": 1682,
-        "structs": 250,
+        "tokens": 384764,
+        "functions": 3937,
+        "pub_functions": 1685,
+        "structs": 251,
         "enums": 36,
         "traits": 73,
-        "impls": 1553,
+        "impls": 1558,
         "mods": 178,
         "uses": 1272,
-        "requires": 525,
-        "ensures": 2229,
+        "requires": 526,
+        "ensures": 2235,
         "unsafe": 484,
-        "ghost": 1440,
+        "ghost": 1446,
         "attributes": 0
       },
       "reference": {
         "files": 249,
         "bytes": 95187,
-        "tokens": 27612,
+        "tokens": 27643,
         "functions": 615,
         "pub_functions": 10,
         "structs": 83,
@@ -4205,7 +4205,7 @@
       "tests": {
         "files": 1245,
         "bytes": 1819124,
-        "tokens": 433175,
+        "tokens": 434531,
         "functions": 5922,
         "pub_functions": 710,
         "structs": 1227,
@@ -4223,7 +4223,7 @@
       "third_party": {
         "files": 166,
         "bytes": 1349138,
-        "tokens": 321516,
+        "tokens": 321865,
         "functions": 2257,
         "pub_functions": 772,
         "structs": 183,
@@ -4241,7 +4241,7 @@
       "tools": {
         "files": 66,
         "bytes": 300146,
-        "tokens": 69202,
+        "tokens": 69318,
         "functions": 612,
         "pub_functions": 261,
         "structs": 77,
@@ -4286,12 +4286,12 @@
       {
         "path": "rattle/compiler/proving/proof-terms/tests/unsupported/bounds/src/lib.rt",
         "functions": 79,
-        "tokens": 2217
+        "tokens": 2305
       },
       {
         "path": "rattle/compiler/elaborate/src/context/known.rt",
         "functions": 77,
-        "tokens": 5016
+        "tokens": 5023
       },
       {
         "path": "rattle/library/core/src/intrinsics.rt",
@@ -4301,7 +4301,7 @@
       {
         "path": "rattle/library/third_party/rust/std/src/fmt.rt",
         "functions": 75,
-        "tokens": 6179
+        "tokens": 6183
       },
       {
         "path": "rattle/tests/random/sample/base.rt",
@@ -4331,12 +4331,12 @@
       {
         "path": "rattle/compiler/proving/goals/src/plan.rt",
         "functions": 69,
-        "tokens": 4610
+        "tokens": 4614
       },
       {
         "path": "rattle/library/third_party/rust/std/src/os/unix/net.rt",
         "functions": 69,
-        "tokens": 3742
+        "tokens": 3746
       },
       {
         "path": "rattle/library/std/src/string.rt",
@@ -4346,7 +4346,7 @@
       {
         "path": "rattle/compiler/proving/statements/src/summaries.rt",
         "functions": 66,
-        "tokens": 4232
+        "tokens": 4236
       },
       {
         "path": "rattle/compiler/resolve/src/definitions.rt",
@@ -4356,12 +4356,12 @@
       {
         "path": "rattle/compiler/resolve/src/names.rt",
         "functions": 66,
-        "tokens": 4748
+        "tokens": 4756
       },
       {
         "path": "rattle/compiler/syntax/src/view/items.rt",
         "functions": 66,
-        "tokens": 4262
+        "tokens": 4366
       },
       {
         "path": "rattle/compiler/typeck/src/context/nodes.rt",
@@ -4401,12 +4401,12 @@
       {
         "path": "rattle/compiler/backend/codegen/quick/tests/branches/src/tests.rt",
         "functions": 61,
-        "tokens": 7943
+        "tokens": 7950
       },
       {
         "path": "rattle/library/std/src/lang/rust/collections/btree_map.rt",
         "functions": 61,
-        "tokens": 4121
+        "tokens": 4137
       }
     ],
     "selected_attributes": {
@@ -4416,11 +4416,11 @@
       "test": 934,
       "total": 1379
     },
-    "seconds": 6.0
+    "seconds": 6.5
   },
   "seconds": {
-    "antt": 64.7,
-    "rust": 16.4,
-    "rattle": 6.0
+    "antt": 131.7,
+    "rust": 93.8,
+    "rattle": 6.5
   }
 }

@@ -449,13 +449,21 @@ def rattle_tokens(src: str):
                 i += 1
             continue
         if c == "'":
-            # Rust/Rattle has lifetimes 'a and char literals 'a'. A closing
-            # quote within a short span means a literal; otherwise it is a
-            # lifetime and the apostrophe is a punctuation token.
+            # A lifetime ('a) is an apostrophe plus identifier; a char literal
+            # starts with neither an identifier nor an underscore, or closes
+            # on the next character (`'a'`).  Skip escapes inside literals.
+            if (i + 2 < n and (src[i + 1].isalpha() or src[i + 1] == "_")
+                    and src[i + 2] != "'"):
+                i += 1
+                continue
             j = i + 1
-            while j < n and j - i < 10 and src[j] not in "\n'":
-                j += 1
+            while j < n and src[j] not in "\n'":
+                if src[j] == "\\":
+                    j += 2
+                else:
+                    j += 1
             if j < n and src[j] == "'":
+                line += src.count("\n", i, j)
                 i = j + 1
                 continue
             i += 1

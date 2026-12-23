@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate index.md and note-stats.json from the vault's note frontmatter."""
+"""Generate index.md, citation-index.json and note-stats.json from the vault's note frontmatter."""
 from __future__ import annotations
 
 import json
@@ -39,11 +39,16 @@ def frontmatter(text: str):
     return meta, text[end + 5 :]
 
 
-def stat(note: Path):
+def stat(note: Path, citations: dict):
     text = note.read_text(errors="ignore")
     meta, body = frontmatter(text)
     clean = re.sub(r"```.*?```", "", body, flags=re.S)
     clean = re.sub(r"`[^`\n]*`", "", clean)
+    # Keep one entry per mention, including repeated citations in a note.
+    for ref in re.findall(r"\[source:([^\]]+)\]", clean):
+        path, symbol = ref.rsplit("::", 1)
+        symbols = citations.setdefault(path.strip(), {})
+        symbols.setdefault(symbol.strip(), []).append(note.relative_to(VAULT).as_posix())
     words = len(re.findall(r"[A-Za-zА-Яа-яЁё0-9_]+", clean))
     return {
         "stem": note.stem,
@@ -60,9 +65,13 @@ def stat(note: Path):
 
 def main():
     rows = []
+    citations = {}
     for section in SECTIONS:
         for note in sorted((VAULT / section).glob("*.md")):
-            rows.append(stat(note))
+            rows.append(stat(note, citations))
+    (HERE / "citation-index.json").write_text(
+        json.dumps(citations, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+    )
     (HERE / "note-stats.json").write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n")
 
     lines = [

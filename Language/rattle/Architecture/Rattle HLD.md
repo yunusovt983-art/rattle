@@ -117,3 +117,5 @@ LSP остаётся tooling вне trusted base; навигация не под
 
 - [[Home]] — карта контента.
 - [[Method and Evidence]] — метод и ограничения снимка.
+- [[Rattle Borrow Checking and Lifetimes]] — линейность, Drop/Copy, borrow checker и lifetimes.
+- [[Rattle Effects and Totality]] — proof obligations операторов, abort, потоки и границы вердикта.

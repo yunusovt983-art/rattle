@@ -35,9 +35,12 @@ Canonical title = file stem. All filenames use spaces, not underscores.
 - Test Map
 - AST Index
 - AST Deep Index
+- Rattle Function Index
+- AST Graph Index
 
 ## Deep Dives
 
+- Exprc Proof Boundary
 - From Source to MIR
 - Proof Generation and Checking
 - Backend Presets and Code Generation
@@ -48,6 +51,9 @@ Canonical title = file stem. All filenames use spaces, not underscores.
 - Rattle Compiler AST Anatomy
 - AnTT Rust Host Hotspots
 - AnTT Proof Corpus Anatomy
+- Incremental Query Engine
+- Rattle Borrow Checking and Lifetimes
+- Rattle Effects and Totality
 
 ## Concepts
 
@@ -64,3 +70,6 @@ Canonical title = file stem. All filenames use spaces, not underscores.
 - Press Coverage and Parser Bugs
 - Rattle Architecture Source Audit
 - Second Pass Review
+- Rattle to TurboTensor
+- Deeper Pass Review
+- Function Span Correction

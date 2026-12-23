@@ -60,10 +60,10 @@
     "title": "LSP and Code Navigation",
     "type": "architecture",
     "summary": "Навигация по Rattle через LSP: готовый antt lsp для .antt, его FrontEnd-шов, чего не хватает для rattle lsp, и проект на query-движке Session.",
-    "words": 1123,
+    "words": 1135,
     "diagrams": 1,
     "citations": 5,
-    "wikilinks": 11
+    "wikilinks": 12
   },
   {
     "stem": "MIR Semantics and Program Logic",
@@ -71,10 +71,10 @@
     "title": "MIR Semantics and Program Logic",
     "type": "architecture",
     "summary": "MIR как дерево выборов, операций и вызовов; история и world моделируют потоки и гонки; triple и separation logic доказывают контракты.",
-    "words": 512,
+    "words": 525,
     "diagrams": 1,
     "citations": 9,
-    "wikilinks": 9
+    "wikilinks": 10
   },
   {
     "stem": "Rattle HLD",
@@ -82,10 +82,10 @@
     "title": "Rattle HLD",
     "type": "overview",
     "summary": "Двенадцать решений, которые объясняют форму Rattle: контракты в AnTT, доверенный фронтенд, верифицированный бэкенд и bootstrap.",
-    "words": 653,
+    "words": 677,
     "diagrams": 1,
     "citations": 4,
-    "wikilinks": 13
+    "wikilinks": 15
   },
   {
     "stem": "System Overview and Three Artifacts",
@@ -170,10 +170,10 @@
     "title": "AnTT Rust Host Hotspots",
     "type": "deepdive",
     "summary": "AST-карта Rust-хоста AnTT: 15,3 млн узлов, 44 620 функций; antt-elab 46,6 %, тесты 34,3 %, топ-функции — сообщения; Plugin/Tactic — точки расширения.",
-    "words": 749,
+    "words": 762,
     "diagrams": 1,
     "citations": 6,
-    "wikilinks": 8
+    "wikilinks": 9
   },
   {
     "stem": "Backend Presets and Code Generation",
@@ -187,15 +187,37 @@
     "wikilinks": 6
   },
   {
+    "stem": "Exprc Proof Boundary",
+    "path": "Deep Dives/Exprc Proof Boundary.md",
+    "title": "Exprc Proof Boundary",
+    "type": "deepdive",
+    "summary": "Почему контракт compile начинается с дерева Expr, как evaluate и link связывают его с выводом ELF и какие допущения нужны для Prints.",
+    "words": 614,
+    "diagrams": 2,
+    "citations": 17,
+    "wikilinks": 9
+  },
+  {
     "stem": "From Source to MIR",
     "path": "Deep Dives/From Source to MIR.md",
     "title": "From Source to MIR",
     "type": "deepdive",
     "summary": "Как Rattle-фронтенд превращает .rt-функцию в MIR: парсер, имена, типы, elaboration с явными drops, borrow checker и lowering; границы доказанного.",
-    "words": 590,
+    "words": 605,
     "diagrams": 1,
     "citations": 9,
-    "wikilinks": 7
+    "wikilinks": 8
+  },
+  {
+    "stem": "Incremental Query Engine",
+    "path": "Deep Dives/Incremental Query Engine.md",
+    "title": "Incremental Query Engine",
+    "type": "deepdive",
+    "summary": "Как журнал чтений и две ревизии позволяют пропустить запрос или остановить распространение изменений после пересчёта.",
+    "words": 540,
+    "diagrams": 1,
+    "citations": 13,
+    "wikilinks": 6
   },
   {
     "stem": "Proof Generation and Checking",
@@ -209,15 +231,37 @@
     "wikilinks": 6
   },
   {
+    "stem": "Rattle Borrow Checking and Lifetimes",
+    "path": "Deep Dives/Rattle Borrow Checking and Lifetimes.md",
+    "title": "Rattle Borrow Checking and Lifetimes",
+    "type": "deepdive",
+    "summary": "Владение и borrow checker Rattle: linear/Drop/Copy, путь-чувствительный поиск только для проваленного займа, lifetimes как flat list и свидетели вместо trait solving.",
+    "words": 991,
+    "diagrams": 2,
+    "citations": 6,
+    "wikilinks": 7
+  },
+  {
     "stem": "Rattle Compiler AST Anatomy",
     "path": "Deep Dives/Rattle Compiler AST Anatomy.md",
     "title": "Rattle Compiler AST Anatomy",
     "type": "deepdive",
     "summary": "AST-анатомия компилятора: .rt-функции, requires/ensures/ghost, unsafe по фазам и 24 млн .antt-узлов доказательств; backend — 87,7 % proof-массы.",
-    "words": 798,
+    "words": 822,
     "diagrams": 1,
     "citations": 3,
-    "wikilinks": 11
+    "wikilinks": 13
+  },
+  {
+    "stem": "Rattle Effects and Totality",
+    "path": "Deep Dives/Rattle Effects and Totality.md",
+    "title": "Rattle Effects and Totality",
+    "type": "deepdive",
+    "summary": "Что доказывает Rattle про операторы, панику, потоки, async/pin и SIMD; чем ограничены total-гарантии и почему FFI, asm, ресурсы и side channels остаются вне вердикта.",
+    "words": 1057,
+    "diagrams": 3,
+    "citations": 14,
+    "wikilinks": 10
   },
   {
     "stem": "x86 Examples and Evidence",
@@ -291,21 +335,32 @@
     "title": "AST Deep Index",
     "type": "index",
     "summary": "Где на самом деле масса AST: Mathlib 63,4 % .antt, backend 87,7 % компилятора, antt-elab 46,6 % Rust-хоста; тесты 34,3 % Rust-узлов, топ-функции — рендер сообщений.",
-    "words": 982,
+    "words": 992,
     "diagrams": 1,
     "citations": 7,
-    "wikilinks": 11
+    "wikilinks": 12
+  },
+  {
+    "stem": "AST Graph Index",
+    "path": "Indexes/AST Graph Index.md",
+    "title": "AST Graph Index",
+    "type": "index",
+    "summary": "Что AST Rust-хоста AnTT может сказать о связях: 563 671 call_expression, 44 620 функций, только 10,1 % вызовов попадают в единственное имя; 3 702 impl и контексты El/Machine/Reader, размазанные по десяткам файлов.",
+    "words": 762,
+    "diagrams": 3,
+    "citations": 0,
+    "wikilinks": 13
   },
   {
     "stem": "AST Index",
     "path": "Indexes/AST Index.md",
     "title": "AST Index",
     "type": "index",
-    "summary": "Три AST-прохода по снимку: 38 217 .antt и 112,5 млн узлов, 1 604 .rs и 15,3 млн узлов, 7 643 .rt и 9,86 млн токенов; parsers, покрытие и границы.",
-    "words": 731,
+    "summary": "Три AST-прохода по снимку: 38 217 .antt и 112,5 млн узлов, 1 604 .rs и 15,3 млн узлов, 7 643 .rt и 9,88 млн токенов; parsers, покрытие и границы.",
+    "words": 746,
     "diagrams": 1,
     "citations": 3,
-    "wikilinks": 7
+    "wikilinks": 9
   },
   {
     "stem": "AnTT Crate Map",
@@ -341,6 +396,17 @@
     "wikilinks": 8
   },
   {
+    "stem": "Rattle Function Index",
+    "path": "Indexes/Rattle Function Index.md",
+    "title": "Rattle Function Index",
+    "type": "index",
+    "summary": "Исправленный span-слой .rt: 76 426 тел функций, медиана 9 строк, 76 функций ≥100 строк; топ op/render/pair, плотность requires/ensures по группам.",
+    "words": 913,
+    "diagrams": 3,
+    "citations": 4,
+    "wikilinks": 15
+  },
+  {
     "stem": "Rattle Module Map",
     "path": "Indexes/Rattle Module Map.md",
     "title": "Rattle Module Map",
@@ -368,10 +434,32 @@
     "title": "Test Map",
     "type": "index",
     "summary": "Какие проверки есть в снимке: 4 333 ожидания AnTT, 935 #[test] в 158 .rt-файлах, 302 theorem_test и 23 семейства тестов Rattle; прогонов не было.",
-    "words": 343,
+    "words": 355,
     "diagrams": 0,
     "citations": 0,
+    "wikilinks": 6
+  },
+  {
+    "stem": "Deeper Pass Review",
+    "path": "Research/Deeper Pass Review.md",
+    "title": "Deeper Pass Review",
+    "type": "research",
+    "summary": "Глубокий проход после AST: нашёл и исправил ошибку сканера char-литералов, пересчитал числа .rt и добавил span-индекс функций с границами и контрактной плотностью.",
+    "words": 608,
+    "diagrams": 1,
+    "citations": 2,
     "wikilinks": 5
+  },
+  {
+    "stem": "Function Span Correction",
+    "path": "Research/Function Span Correction.md",
+    "title": "Function Span Correction",
+    "type": "research",
+    "summary": "Поправка к span-проходу: первый top-level { после fn часто был блоком requires/ensures, а не телом. Тела: 76 895 → 76 426; медиана 3 → 9 строк; ≥100 строк: 45 → 76.",
+    "words": 701,
+    "diagrams": 2,
+    "citations": 4,
+    "wikilinks": 8
   },
   {
     "stem": "Karpathy LLM Wiki Interpretation",
@@ -390,10 +478,10 @@
     "title": "Method and Evidence",
     "type": "research",
     "summary": "Как собран этот «второй мозг»: неизменный снимок, детерминированный индекс, ручное чтение источников, Mermaid-контракт и SHA-256; что не проверялось.",
-    "words": 560,
+    "words": 671,
     "diagrams": 1,
     "citations": 0,
-    "wikilinks": 9
+    "wikilinks": 13
   },
   {
     "stem": "Open Questions and Limits",
@@ -401,10 +489,10 @@
     "title": "Open Questions and Limits",
     "type": "research",
     "summary": "Что не доказано и не проверено в снимке Rattle: доверие к фронтенду, дыры кеша, модель железа, границы IO/ресурсов и статический характер исследования.",
-    "words": 565,
+    "words": 564,
     "diagrams": 0,
     "citations": 9,
-    "wikilinks": 5
+    "wikilinks": 6
   },
   {
     "stem": "Press Coverage and Parser Bugs",
@@ -429,14 +517,25 @@
     "wikilinks": 15
   },
   {
+    "stem": "Rattle to TurboTensor",
+    "path": "Research/Rattle to TurboTensor.md",
+    "title": "Rattle to TurboTensor",
+    "type": "research",
+    "summary": "Как связать полный допуск, журнал отказов и зависимости поиска KV с механизмами Rattle.",
+    "words": 349,
+    "diagrams": 1,
+    "citations": 6,
+    "wikilinks": 4
+  },
+  {
     "stem": "Second Pass Review",
     "path": "Research/Second Pass Review.md",
     "title": "Second Pass Review",
     "type": "research",
     "summary": "Второй проход: 0 ошибок после исправлений, 32/32 Mermaid, 59 147 записей manifest, 40 содержательных заметок и протокол найденных расхождений.",
-    "words": 515,
+    "words": 527,
     "diagrams": 0,
     "citations": 0,
-    "wikilinks": 10
+    "wikilinks": 11
   }
 ]

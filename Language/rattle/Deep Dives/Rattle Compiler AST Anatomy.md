@@ -40,13 +40,13 @@ summary: "AST-анатомия компилятора: .rt-функции, requi
 | `compiler/elaborate` | 136 | 2 097 | 963 | 1 889 | 1 771 | 462 | 9 |
 | `compiler/borrowck` | 121 | 2 083 | 741 | 1 853 | 1 601 | 555 | 5 |
 | `compiler/typeck` | 95 | 1 646 | 800 | 1 006 | 1 024 | 261 | 2 |
-| `compiler/syntax` | 100 | 1 493 | 640 | 195 | 788 | 474 | 0 |
+| `compiler/syntax` | 100 | 1 496 | 640 | 195 | 789 | 474 | 0 |
 | `compiler/lower` | 57 | 661 | 269 | 408 | 755 | 589 | 2 |
 | `compiler/driver` | 130 | 1 592 | 648 | 73 | 206 | 142 | 52 |
 | `compiler/interpreter` | 53 | 845 | 330 | 174 | 305 | 103 | 0 |
 
-Всего по `rattle/` — 7 643 `.rt`, 78 903 `fn`, 26 757 `requires`, 44 290
-`ensures`, 22 118 `ghost`, 3 453 `unsafe`. В тестовых путях (`/tests/` или
+Всего по `rattle/` — 7 643 `.rt`, 78 915 `fn`, 26 758 `requires`, 44 297
+`ensures`, 22 124 `ghost`, 3 453 `unsafe`. В тестовых путях (`/tests/` или
 `rattle/tests/`) — 20 586 `fn`; ещё 620 — в `examples`. Атрибуты-токены:
 1 379 `total`, 3 693 `never_panics`, 1 445 `unconfined`, 2 143 `partial`.
 
@@ -125,6 +125,10 @@ flowchart LR
 > Числа — `ast-index.json`, `ast-deep.json`; методика — [[AST Index]].
 
 ## Ограничения счёта
+
+Числа даны после исправления escape-aware token-сканера, см.
+[[Deeper Pass Review]]. Границы функций, размеры и плотность контрактных
+слов — отдельный слой [[Rattle Function Index]].
 
 - Сканер `.rt` не знает макросов, generics и вложенности областей; он
   считает item-слова после вычистки комментариев/строк. Поэтому это

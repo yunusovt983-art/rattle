@@ -1,0 +1,862 @@
+{
+  "README.md": {
+    "10x faster debug builds than Rust": [
+      "Research/Press Coverage and Parser Bugs.md"
+    ],
+    "Because the surface language does not currently have defined semantics, the frontend's compilation of Rattle source to MIR is trusted": [
+      "Research/Rattle Architecture Source Audit.md"
+    ],
+    "Effects": [
+      "Research/Open Questions and Limits.md"
+    ],
+    "GCC, Python, Java with its JIT, nginx and Doom": [
+      "Research/Rattle Architecture Source Audit.md"
+    ],
+    "Linux boots on the model": [
+      "Research/Rattle Architecture Source Audit.md"
+    ],
+    "More targets": [
+      "Research/Open Questions and Limits.md"
+    ],
+    "Our proofs end at a model of x86 and Linux": [
+      "Research/Rattle Architecture Source Audit.md"
+    ],
+    "Rust-like, dependently-typed language": [
+      "Research/Rattle Architecture Source Audit.md"
+    ],
+    "aims for 10x faster debug builds than Rust": [
+      "Research/Rattle Architecture Source Audit.md"
+    ],
+    "borrow checker follows Polonius": [
+      "Research/Rattle Architecture Source Audit.md"
+    ],
+    "competitive with LLVM O3": [
+      "Research/Rattle Architecture Source Audit.md"
+    ],
+    "less than 100ms from an edit to a binary in incremental mode": [
+      "Research/Rattle Architecture Source Audit.md"
+    ]
+  },
+  "antt/README.md": {
+    "a translation of nearly all of Mathlib": [
+      "Deep Dives/AnTT Proof Corpus Anatomy.md"
+    ],
+    "cached at the declaration level": [
+      "Deep Dives/AnTT Cache and Parallel Checking.md"
+    ],
+    "controlled unfolding": [
+      "Architecture/AnTT Architecture.md"
+    ],
+    "designed for large-scale verification projects": [
+      "Architecture/AnTT Architecture.md"
+    ],
+    "in about six minutes on 16 cores": [
+      "Architecture/AnTT Architecture.md"
+    ],
+    "overflow-checks = true": [
+      "Architecture/AnTT Architecture.md"
+    ]
+  },
+  "antt/crates/antt-appendvec/src/lib.rs": {
+    "AppendVec": [
+      "Deep Dives/AnTT Cache and Parallel Checking.md",
+      "Deep Dives/AnTT Cache and Parallel Checking.md"
+    ]
+  },
+  "antt/crates/antt-core/src/lib.rs": {
+    "A checker with no elaborator": [
+      "Indexes/AnTT Crate Map.md"
+    ]
+  },
+  "antt/crates/antt-elab/src/elab/shows/mod.rs": {
+    "What the core has found, shown in words": [
+      "Deep Dives/AnTT Rust Host Hotspots.md",
+      "Indexes/AST Deep Index.md"
+    ]
+  },
+  "antt/crates/antt-elab/src/lib.rs": {
+    "antt's surface language": [
+      "Deep Dives/AnTT Cache and Parallel Checking.md",
+      "Deep Dives/AnTT Cache and Parallel Checking.md",
+      "Deep Dives/AnTT Kernel and Elaboration.md",
+      "Indexes/AnTT Crate Map.md"
+    ]
+  },
+  "antt/crates/antt-elab/src/matter.rs": {
+    "pub trait Worded": [
+      "Deep Dives/AnTT Rust Host Hotspots.md"
+    ]
+  },
+  "antt/crates/antt-elab/src/plugin.rs": {
+    "pub trait Plugin": [
+      "Deep Dives/AnTT Rust Host Hotspots.md",
+      "Deep Dives/AnTT Rust Host Hotspots.md",
+      "Indexes/AST Deep Index.md",
+      "Indexes/AST Deep Index.md"
+    ]
+  },
+  "antt/crates/antt-elab/src/tactic.rs": {
+    "A tactic: Rust code that stands behind an item of a module": [
+      "Deep Dives/AnTT Rust Host Hotspots.md",
+      "Indexes/AST Deep Index.md"
+    ],
+    "pub trait Tactic": [
+      "Deep Dives/AnTT Rust Host Hotspots.md",
+      "Indexes/AST Deep Index.md"
+    ]
+  },
+  "antt/crates/antt-ide/src/lib.rs": {
+    "pub trait FrontEnd": [
+      "Architecture/LSP and Code Navigation.md"
+    ]
+  },
+  "antt/crates/antt-lsp/src/lib.rs": {
+    "What it serves": [
+      "Architecture/LSP and Code Navigation.md"
+    ]
+  },
+  "antt/crates/antt-matches/src/sem.rs": {
+    "pub trait Sem": [
+      "Indexes/AST Deep Index.md"
+    ]
+  },
+  "antt/crates/antt-refiner/src/lib.rs": {
+    "The core of the elaborator": [
+      "Deep Dives/AnTT Kernel and Elaboration.md"
+    ]
+  },
+  "antt/crates/antt-tree/src/looks.rs": {
+    "pub trait Looks": [
+      "Indexes/AST Deep Index.md"
+    ]
+  },
+  "antt/crates/antt-values/src/lib.rs": {
+    "The values of the elaborator": [
+      "Deep Dives/AnTT Kernel and Elaboration.md"
+    ]
+  },
+  "antt/crates/antt/tests/what_the_cache_brings_goes_in_whole_or_not_at_all.rs": {
+    "CheckOptions": [
+      "Research/Rattle to TurboTensor.md"
+    ]
+  },
+  "antt/docs/elaborator/README.md": {
+    "Forced solutions only": [
+      "Deep Dives/AnTT Kernel and Elaboration.md"
+    ],
+    "The AnTT elaborator": [
+      "Architecture/AnTT Architecture.md"
+    ]
+  },
+  "antt/docs/kernel/judge.md": {
+    "antt-judge": [
+      "Architecture/AnTT Architecture.md"
+    ]
+  },
+  "antt/docs/overview.md": {
+    "What AnTT has": [
+      "Deep Dives/AnTT Kernel and Elaboration.md"
+    ],
+    "What a verdict rests on": [
+      "Architecture/AnTT Architecture.md",
+      "Research/Open Questions and Limits.md"
+    ]
+  },
+  "antt/docs/parallelism.md": {
+    "Libraries in one session (as built)": [
+      "Deep Dives/AnTT Cache and Parallel Checking.md"
+    ],
+    "Modules side by side": [
+      "Deep Dives/AnTT Cache and Parallel Checking.md"
+    ],
+    "the cache is trusted": [
+      "Deep Dives/AnTT Cache and Parallel Checking.md",
+      "Research/Open Questions and Limits.md"
+    ],
+    "verifying trace": [
+      "Deep Dives/AnTT Cache and Parallel Checking.md"
+    ]
+  },
+  "antt/editors/tree-sitter/README.md": {
+    "It does not read the kernel's own format": [
+      "Indexes/AST Index.md",
+      "Indexes/AST Index.md"
+    ]
+  },
+  "antt/kernels/judge/src/lib.rs": {
+    "A kernel for finished terms": [
+      "Architecture/AnTT Architecture.md",
+      "Architecture/AnTT Architecture.md",
+      "Deep Dives/AnTT Kernel and Elaboration.md",
+      "Indexes/AnTT Crate Map.md"
+    ]
+  },
+  "rattle/MODULE.bazel": {
+    "module(name = \"rattle\")": [
+      "Architecture/Build System and Bazel Architecture.md"
+    ],
+    "x86_model": [
+      "Architecture/System Overview and Three Artifacts.md"
+    ]
+  },
+  "rattle/README.md": {
+    "The compiler is written in Rattle": [
+      "Research/Press Coverage and Parser Bugs.md",
+      "Research/Rattle Architecture Source Audit.md"
+    ],
+    "The front end": [
+      "Research/Open Questions and Limits.md"
+    ],
+    "This currently trusts the production implementation of AnTT in Rust": [
+      "Research/Rattle Architecture Source Audit.md"
+    ],
+    "proven memory safe apart from its calls into AnTT": [
+      "Research/Press Coverage and Parser Bugs.md",
+      "Research/Rattle Architecture Source Audit.md"
+    ]
+  },
+  "rattle/bazel/rules.bzl": {
+    "CrateInfo": [
+      "Architecture/Build System and Bazel Architecture.md",
+      "Architecture/Build System and Bazel Architecture.md"
+    ],
+    "def rattle_library": [
+      "Architecture/Build System and Bazel Architecture.md"
+    ]
+  },
+  "rattle/bootstrap.sh": {
+    "Stages 4 and 5 are equal": [
+      "Architecture/Bootstrap Chain.md"
+    ],
+    "compile_with_antt": [
+      "Architecture/Bootstrap Chain.md"
+    ],
+    "compile_with_prover": [
+      "Architecture/Bootstrap Chain.md"
+    ],
+    "diff --recursive --brief": [
+      "Architecture/Bootstrap Chain.md"
+    ]
+  },
+  "rattle/bootstrap/BACKEND.md": {
+    "IsCompiledFrom": [
+      "Architecture/Bootstrap Chain.md"
+    ]
+  },
+  "rattle/bootstrap/README.md": {
+    "Stage 1": [
+      "Architecture/Bootstrap Chain.md"
+    ]
+  },
+  "rattle/compiler/backend/README.md": {
+    "The backend takes MIR to an executable": [
+      "Deep Dives/AnTT Proof Corpus Anatomy.md",
+      "Deep Dives/Rattle Compiler AST Anatomy.md"
+    ]
+  },
+  "rattle/compiler/backend/build/README.md": {
+    "Building an executable": [
+      "Deep Dives/Backend Presets and Code Generation.md"
+    ]
+  },
+  "rattle/compiler/backend/build/src/lib.rt": {
+    "build": [
+      "Architecture/Verified Backend and Refinement.md",
+      "Architecture/Verified Backend and Refinement.md",
+      "Deep Dives/Backend Presets and Code Generation.md",
+      "Deep Dives/Backend Presets and Code Generation.md",
+      "Deep Dives/Rattle Compiler AST Anatomy.md"
+    ]
+  },
+  "rattle/compiler/backend/codegen/specs/Program.antt": {
+    "IsBuiltFrom": [
+      "Architecture/Rattle HLD.md",
+      "Architecture/Verified Backend and Refinement.md",
+      "Deep Dives/Backend Presets and Code Generation.md",
+      "Concepts/Backend Refinement.md",
+      "Concepts/Backend Refinement.md"
+    ]
+  },
+  "rattle/compiler/backend/fallback/src/lib.rt": {
+    "pub struct Cause": [
+      "Research/Rattle to TurboTensor.md"
+    ]
+  },
+  "rattle/compiler/backend/refinement/README.md": {
+    "IsCompiledFrom": [
+      "Research/Rattle to TurboTensor.md"
+    ]
+  },
+  "rattle/compiler/backend/refinement/linux/specs/Executable.antt": {
+    "IsCompiledFrom": [
+      "Architecture/Rattle HLD.md",
+      "Architecture/Trusted Base and Threat Model.md",
+      "Architecture/Verified Backend and Refinement.md",
+      "Concepts/Backend Refinement.md",
+      "Concepts/Backend Refinement.md"
+    ]
+  },
+  "rattle/compiler/body/README.md": {
+    "Every temporary, reborrow and coercion is a statement": [
+      "Deep Dives/From Source to MIR.md"
+    ]
+  },
+  "rattle/compiler/borrowck/README.md": {
+    "A borrow may be returned on one path": [
+      "Deep Dives/From Source to MIR.md"
+    ],
+    "A borrow may be returned on one path and end on another.": [
+      "Deep Dives/Rattle Borrow Checking and Lifetimes.md"
+    ],
+    "It checks one typed body's moves, mutability, loans and lifetimes, and changes nothing.": [
+      "Deep Dives/Rattle Borrow Checking and Lifetimes.md"
+    ],
+    "One walk checks moves, and another turns the body into steps, flows and loans.": [
+      "Deep Dives/Rattle Borrow Checking and Lifetimes.md"
+    ]
+  },
+  "rattle/compiler/cli/rattle/src/sources.rt": {
+    "fn render": [
+      "Indexes/Rattle Function Index.md"
+    ],
+    "pub fn render(&self, errors: &[Error": [
+      "Research/Function Span Correction.md"
+    ]
+  },
+  "rattle/compiler/cli/src/arguments.rt": {
+    "enum Level": [
+      "Architecture/Verified Backend and Refinement.md",
+      "Deep Dives/Backend Presets and Code Generation.md"
+    ]
+  },
+  "rattle/compiler/driver/src/error.rt": {
+    "pub struct Diagnostic": [
+      "Architecture/LSP and Code Navigation.md"
+    ]
+  },
+  "rattle/compiler/driver/src/inspect.rt": {
+    "pub fn items_in": [
+      "Architecture/LSP and Code Navigation.md"
+    ]
+  },
+  "rattle/compiler/driver/src/passes/borrows.rt": {
+    "check_borrows": [
+      "Architecture/Compilation Pipeline.md"
+    ]
+  },
+  "rattle/compiler/driver/src/query.rt": {
+    "Key": [
+      "Architecture/Compilation Pipeline.md",
+      "Architecture/Rattle HLD.md",
+      "Deep Dives/Rattle Compiler AST Anatomy.md"
+    ],
+    "is_unchanged": [
+      "Deep Dives/Incremental Query Engine.md"
+    ],
+    "outside_mentions": [
+      "Deep Dives/Incremental Query Engine.md"
+    ],
+    "pub enum Key": [
+      "Architecture/LSP and Code Navigation.md"
+    ]
+  },
+  "rattle/compiler/driver/src/session.rt": {
+    "Engine<Passes>": [
+      "Deep Dives/Incremental Query Engine.md"
+    ]
+  },
+  "rattle/compiler/elaborate/src/lib.rt": {
+    "Elaborated": [
+      "Deep Dives/From Source to MIR.md"
+    ]
+  },
+  "rattle/compiler/engine/specs/Purity.antt": {
+    "IsPure": [
+      "Research/Rattle to TurboTensor.md"
+    ]
+  },
+  "rattle/compiler/engine/src/memo.rt": {
+    "ReadLog": [
+      "Deep Dives/Incremental Query Engine.md"
+    ]
+  },
+  "rattle/compiler/engine/src/store/fill.rt": {
+    "keep_value": [
+      "Deep Dives/Incremental Query Engine.md",
+      "Research/Rattle to TurboTensor.md"
+    ],
+    "reuse": [
+      "Deep Dives/Incremental Query Engine.md"
+    ],
+    "store_value": [
+      "Deep Dives/Incremental Query Engine.md"
+    ]
+  },
+  "rattle/compiler/engine/src/update.rt": {
+    "Unchanged": [
+      "Research/Rattle to TurboTensor.md"
+    ],
+    "attempt": [
+      "Deep Dives/Incremental Query Engine.md"
+    ],
+    "check_reads": [
+      "Deep Dives/Incremental Query Engine.md"
+    ],
+    "log.prefetched": [
+      "Deep Dives/Incremental Query Engine.md"
+    ],
+    "reader.into_wanted": [
+      "Deep Dives/Incremental Query Engine.md"
+    ]
+  },
+  "rattle/compiler/engine/src/wave.rt": {
+    "executed.push": [
+      "Deep Dives/Incremental Query Engine.md"
+    ],
+    "schedule.wait": [
+      "Deep Dives/Incremental Query Engine.md"
+    ]
+  },
+  "rattle/compiler/lower/src/lib.rt": {
+    "Lowered": [
+      "Deep Dives/From Source to MIR.md"
+    ]
+  },
+  "rattle/compiler/mir/src/lib.rt": {
+    "Body": [
+      "Architecture/Compilation Pipeline.md",
+      "Deep Dives/From Source to MIR.md",
+      "Concepts/MIR.md"
+    ]
+  },
+  "rattle/compiler/proving/derivation/src/lib.rt": {
+    "Chooses the typing rules": [
+      "Deep Dives/Proof Generation and Checking.md"
+    ]
+  },
+  "rattle/compiler/proving/proof-terms/README.md": {
+    "NAME-needs": [
+      "Architecture/Contracts and Proof Architecture.md",
+      "Deep Dives/Proof Generation and Checking.md"
+    ]
+  },
+  "rattle/compiler/proving/proof-terms/src/lib.rt": {
+    "Builds a function's goals": [
+      "Deep Dives/Proof Generation and Checking.md"
+    ]
+  },
+  "rattle/compiler/proving/prover/src/lib.rt": {
+    "Has antt check a program": [
+      "Deep Dives/Proof Generation and Checking.md"
+    ]
+  },
+  "rattle/compiler/proving/prover/src/link.rt": {
+    "fn layer_theorem": [
+      "Indexes/Rattle Function Index.md"
+    ]
+  },
+  "rattle/compiler/proving/statements/README.md": {
+    "The other clauses are sugar for one": [
+      "Concepts/Contract and Triple.md"
+    ],
+    "partial allows pre run post": [
+      "Architecture/Contracts and Proof Architecture.md",
+      "Concepts/Contract and Triple.md"
+    ]
+  },
+  "rattle/compiler/resolve/src/lib.rt": {
+    "Definitions": [
+      "Deep Dives/From Source to MIR.md"
+    ],
+    "resolve_crate": [
+      "Architecture/Compilation Pipeline.md"
+    ]
+  },
+  "rattle/compiler/syntax/README.md": {
+    "The grammar is a function from its input to abstract syntax": [
+      "Deep Dives/From Source to MIR.md"
+    ],
+    "is proved to agree with the grammar": [
+      "Indexes/AST Index.md",
+      "Research/Press Coverage and Parser Bugs.md"
+    ]
+  },
+  "rattle/compiler/syntax/specs/Hints.antt": {
+    "after_bracket": [
+      "Research/Press Coverage and Parser Bugs.md"
+    ],
+    "at_stray": [
+      "Research/Press Coverage and Parser Bugs.md"
+    ]
+  },
+  "rattle/compiler/syntax/src/escapes.rt": {
+    "escape": [
+      "Research/Deeper Pass Review.md"
+    ]
+  },
+  "rattle/compiler/syntax/src/lib.rt": {
+    "ParsedFile": [
+      "Architecture/Compilation Pipeline.md",
+      "Deep Dives/From Source to MIR.md"
+    ]
+  },
+  "rattle/compiler/typeck/src/checker/annotations.rt": {
+    "pub(super) fn annotate_variables(&mut self, pattern: Pattern, written: Ty)": [
+      "Research/Function Span Correction.md"
+    ],
+    "requires { HasPattern self.old.cx pattern": [
+      "Research/Function Span Correction.md",
+      "Research/Function Span Correction.md"
+    ]
+  },
+  "rattle/compiler/types/src/inference.rt": {
+    "Inference": [
+      "Architecture/Compilation Pipeline.md",
+      "Deep Dives/From Source to MIR.md"
+    ]
+  },
+  "rattle/compiler/types/src/lang.rt": {
+    "fn decode": [
+      "Indexes/Rattle Function Index.md"
+    ],
+    "fn encode": [
+      "Indexes/Rattle Function Index.md"
+    ]
+  },
+  "rattle/docs/GUIDE.md": {
+    "A value must be consumed exactly once": [
+      "Deep Dives/Rattle Borrow Checking and Lifetimes.md"
+    ],
+    "Operators need proofs": [
+      "Deep Dives/Rattle Effects and Totality.md"
+    ],
+    "Panics abort": [
+      "Deep Dives/Rattle Effects and Totality.md"
+    ],
+    "The compiler drops each field after the destructor runs": [
+      "Deep Dives/Rattle Borrow Checking and Lifetimes.md"
+    ],
+    "There is no unwinding": [
+      "Deep Dives/Rattle Effects and Totality.md"
+    ],
+    "Types are linear unless they implement": [
+      "Deep Dives/Rattle Borrow Checking and Lifetimes.md"
+    ],
+    "doesn't check for overflows or out of bounds indices at run time": [
+      "Deep Dives/Rattle Effects and Totality.md"
+    ],
+    "verified against its contract": [
+      "Deep Dives/Rattle Effects and Totality.md"
+    ]
+  },
+  "rattle/docs/THREAT_MODEL.md": {
+    "A verified program can still abort by running out of a resource, such as stack, heap or threads": [
+      "Deep Dives/Rattle Effects and Totality.md"
+    ],
+    "Each foreign function's contract becomes an axiom": [
+      "Deep Dives/Rattle Effects and Totality.md",
+      "Deep Dives/Rattle Effects and Totality.md"
+    ],
+    "Known bugs in the front end": [
+      "Architecture/Trusted Base and Threat Model.md",
+      "Research/Open Questions and Limits.md"
+    ],
+    "The front end": [
+      "Concepts/MIR.md",
+      "Research/Press Coverage and Parser Bugs.md"
+    ],
+    "The machine model": [
+      "Architecture/x86 Model Architecture.md"
+    ],
+    "We make no claims about time, memory usage or side channels": [
+      "Deep Dives/Rattle Effects and Totality.md"
+    ],
+    "What a verified build guarantees": [
+      "Architecture/Trusted Base and Threat Model.md",
+      "Research/Open Questions and Limits.md"
+    ],
+    "What is trusted": [
+      "Architecture/Trusted Base and Threat Model.md",
+      "Concepts/Trusted Base.md"
+    ],
+    "With foreign code": [
+      "Research/Open Questions and Limits.md"
+    ],
+    "no thread is starved, and Linux answers the runtime's calls": [
+      "Deep Dives/Rattle Effects and Totality.md"
+    ],
+    "silently miscompiles some programs": [
+      "Research/Rattle Architecture Source Audit.md"
+    ]
+  },
+  "rattle/examples/exprc/cli/src/main.rt": {
+    "BAD_SYNTAX": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ],
+    "write_all": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ]
+  },
+  "rattle/examples/exprc/cli/src/parse.rt": {
+    "read_word": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ]
+  },
+  "rattle/examples/exprc/proofs/Compile.antt": {
+    "compile-returns": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ],
+    "interpret-returns": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ]
+  },
+  "rattle/examples/exprc/specs/Evaluate.antt": {
+    "Does code": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ]
+  },
+  "rattle/examples/exprc/specs/Process.antt": {
+    "Prints": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ],
+    "Wrote": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ],
+    "bytes_written": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ],
+    "output_open": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ],
+    "writes_succeed": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ]
+  },
+  "rattle/examples/exprc/specs/Twins.antt": {
+    "interpret": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ]
+  },
+  "rattle/examples/exprc/src/evaluate.rt": {
+    "Computes": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ],
+    "fn binary": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ],
+    "fn visit": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ]
+  },
+  "rattle/examples/exprc/src/lib.rt": {
+    "interpret": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ]
+  },
+  "rattle/examples/exprc/src/link.rt": {
+    "pub fn link": [
+      "Deep Dives/Exprc Proof Boundary.md"
+    ]
+  },
+  "rattle/examples/zlib/benchmark/README.md": {
+    "1.51, 1.56": [
+      "Research/Rattle Architecture Source Audit.md"
+    ],
+    "On fresh 4 KiB pieces, every codec but lean-zip is faster than all of ours": [
+      "Research/Rattle Architecture Source Audit.md"
+    ]
+  },
+  "rattle/library/third_party/rust/core/src/char/escape.rt": {
+    "escape": [
+      "Research/Deeper Pass Review.md"
+    ]
+  },
+  "rattle/logic/README.md": {
+    "Every contract allows running out of stack": [
+      "Deep Dives/Rattle Effects and Totality.md"
+    ],
+    "Nothing rules out a leak": [
+      "Deep Dives/Rattle Effects and Totality.md"
+    ],
+    "table_overflow": [
+      "Deep Dives/Rattle Effects and Totality.md"
+    ],
+    "type_overflow": [
+      "Deep Dives/Rattle Effects and Totality.md"
+    ]
+  },
+  "rattle/logic/generated/src/Linking.antt": {
+    "GoalOf": [
+      "Architecture/Contracts and Proof Architecture.md"
+    ]
+  },
+  "rattle/logic/guarantees/src/Guarantee.antt": {
+    "Claim": [
+      "Concepts/Contract and Triple.md"
+    ]
+  },
+  "rattle/logic/guarantees/src/Verified.antt": {
+    "IsVerified": [
+      "Architecture/Contracts and Proof Architecture.md",
+      "Architecture/MIR Semantics and Program Logic.md",
+      "Architecture/Rattle HLD.md",
+      "Architecture/System Overview and Three Artifacts.md",
+      "Architecture/Trusted Base and Threat Model.md",
+      "Deep Dives/AnTT Proof Corpus Anatomy.md",
+      "Deep Dives/Proof Generation and Checking.md",
+      "Concepts/Backend Refinement.md",
+      "Concepts/Contract and Triple.md",
+      "Concepts/Contract and Triple.md",
+      "Concepts/MIR.md",
+      "Indexes/Logic Library Map.md"
+    ]
+  },
+  "rattle/logic/semantics/language/src/Syntax.antt": {
+    "Term": [
+      "Architecture/MIR Semantics and Program Logic.md",
+      "Concepts/MIR.md"
+    ]
+  },
+  "rattle/logic/semantics/machine/src/Fairness.antt": {
+    "Run": [
+      "Architecture/MIR Semantics and Program Logic.md"
+    ]
+  },
+  "rattle/logic/semantics/machine/src/History.antt": {
+    "History": [
+      "Architecture/MIR Semantics and Program Logic.md"
+    ]
+  },
+  "rattle/logic/semantics/machine/src/Machine.antt": {
+    "State": [
+      "Architecture/MIR Semantics and Program Logic.md",
+      "Concepts/MIR.md"
+    ]
+  },
+  "rattle/logic/semantics/machine/src/World.antt": {
+    "World": [
+      "Architecture/MIR Semantics and Program Logic.md"
+    ]
+  },
+  "rattle/logic/semantics/trees/src/Tree.antt": {
+    "Tree": [
+      "Architecture/MIR Semantics and Program Logic.md",
+      "Architecture/MIR Semantics and Program Logic.md"
+    ]
+  },
+  "rattle/logic/specs/src/Forms/Picking.antt": {
+    "Contract": [
+      "Architecture/Contracts and Proof Architecture.md",
+      "Architecture/MIR Semantics and Program Logic.md",
+      "Concepts/Contract and Triple.md"
+    ]
+  },
+  "rattle/tests/defs.bzl": {
+    "def theorem_test": [
+      "Architecture/Build System and Bazel Architecture.md"
+    ]
+  },
+  "x86-model/README.md": {
+    "Both print -21": [
+      "Architecture/x86 Model Architecture.md"
+    ],
+    "The runner is not a security sandbox": [
+      "Architecture/x86 Model Architecture.md"
+    ],
+    "formal model of x86 processors developed in both Lean and AnTT": [
+      "Architecture/x86 Model Architecture.md"
+    ],
+    "heavy red-teaming by Claude": [
+      "Architecture/x86 Model Architecture.md"
+    ],
+    "needs x86-64 Linux and a C compiler": [
+      "Architecture/x86 Model Architecture.md"
+    ],
+    "real systems behave as the model says is tested, not proved": [
+      "Research/Rattle Architecture Source Audit.md"
+    ],
+    "runner and the compiler are only provided as Lean implementations": [
+      "Architecture/x86 Model Architecture.md"
+    ],
+    "to build all Lean and AnTT components": [
+      "Architecture/x86 Model Architecture.md"
+    ]
+  },
+  "x86-model/lakefile.lean": {
+    "package «x86-model»": [
+      "Architecture/Build System and Bazel Architecture.md"
+    ]
+  },
+  "x86-model/x86-demo/README.md": {
+    "A verified compiler": [
+      "Research/Press Coverage and Parser Bugs.md"
+    ]
+  },
+  "x86-model/x86-demo/X86Demo/Compiler.lean": {
+    "CompilerCorrect": [
+      "Architecture/x86 Model Architecture.md",
+      "Deep Dives/x86 User Machine and Runner.md"
+    ]
+  },
+  "x86-model/x86-examples/README.md": {
+    "390 MB for all": [
+      "Deep Dives/x86 Examples and Evidence.md"
+    ],
+    "A run shows that the model can run the program": [
+      "Deep Dives/x86 Examples and Evidence.md"
+    ],
+    "Every state is proved reachable in the model": [
+      "Deep Dives/x86 Examples and Evidence.md"
+    ],
+    "Lean asks for": [
+      "Deep Dives/x86 Examples and Evidence.md"
+    ],
+    "Linux 7.0 boots from reset on four processors": [
+      "Deep Dives/x86 Examples and Evidence.md",
+      "Research/Rattle Architecture Source Audit.md"
+    ],
+    "No example exercises memory order": [
+      "Deep Dives/x86 Examples and Evidence.md"
+    ],
+    "None noticed when arithmetic never set the parity flag": [
+      "Deep Dives/x86 Examples and Evidence.md"
+    ],
+    "The examples are weak tests of the model's rules": [
+      "Deep Dives/x86 Examples and Evidence.md"
+    ],
+    "The programs that run as processes never fork or call": [
+      "Deep Dives/x86 Examples and Evidence.md"
+    ],
+    "never fetches early": [
+      "Deep Dives/x86 Examples and Evidence.md"
+    ]
+  },
+  "x86-model/x86-run/X86Run/Run/Engine/Turn.lean": {
+    "Reached": [
+      "Architecture/x86 Model Architecture.md",
+      "Deep Dives/x86 User Machine and Runner.md"
+    ]
+  },
+  "x86-model/x86-user/README.md": {
+    "A small-step semantics for a process under Linux 6.18": [
+      "Deep Dives/x86 User Machine and Runner.md"
+    ]
+  },
+  "x86-model/x86-user/lean/X86User/Machine/UserMachine.lean": {
+    "UserMachine": [
+      "Architecture/x86 Model Architecture.md",
+      "Deep Dives/x86 User Machine and Runner.md"
+    ]
+  },
+  "x86-model/x86/docs/CLAIM.md": {
+    "Tested, not proved": [
+      "Research/Open Questions and Limits.md"
+    ]
+  },
+  "x86-model/x86/lean/X86/Theory/Theorems.lean": {
+    "RunsAreEx86": [
+      "Architecture/System Overview and Three Artifacts.md",
+      "Architecture/x86 Model Architecture.md"
+    ]
+  }
+}

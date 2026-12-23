@@ -112,3 +112,4 @@ flowchart LR
 
 - [[Home]] · [[Compilation Pipeline]] · [[MIR]]
 - [[Proof Generation and Checking]] · [[Trusted Base and Threat Model]]
+- [[Rattle Borrow Checking and Lifetimes]] — moves, займы, lifetimes и почему borrow checker не в TCB.

@@ -1,0 +1,1370 @@
+{
+  "schema": 1,
+  "generated_at_utc": "2026-12-23T20:44:24+00:00",
+  "source": "/Volumes/Kingston/Wiki_Arch/reference_Language/rattle-main",
+  "method": {
+    "what": "tree-sitter-rust syntax tree of antt/**/*.rs",
+    "call_name": "terminal identifier of call_expression.function; structural callee-name census",
+    "resolution": "name equality against all function_item names in the same Rust corpus; NOT type/namespace/trait resolved",
+    "impl_owner": "inherent impl_item type text before generic '<'; trait_impl names are counted as blocks but not as type owners",
+    "limits": "a unique name is not a unique symbol; Option::is_none and a local is_none collide. No LSP/rust-analyzer and no compiler CFG."
+  },
+  "rust_host": {
+    "files": 1604,
+    "definitions": 44620,
+    "calls_total": 563671,
+    "calls_inside_function": 562350,
+    "calls_outside_function": 1045,
+    "calls_without_simple_name": 276,
+    "call_forms": {
+      "field_expression": 389757,
+      "identifier": 105608,
+      "scoped_identifier": 66538,
+      "generic_function": 1492,
+      "parenthesized_expression": 212,
+      "break_expression": 33,
+      "call_expression": 22,
+      "try_expression": 6,
+      "closure_expression": 1,
+      "index_expression": 1,
+      "self": 1
+    },
+    "call_forms_inside_function": {
+      "field_expression": 389511,
+      "identifier": 105144,
+      "scoped_identifier": 66237,
+      "generic_function": 1458
+    },
+    "by_name": {
+      "definitions": 44620,
+      "distinct_names": 26231,
+      "names_with_one_definition": 22481,
+      "names_with_multiple_definitions": 3750,
+      "max_definitions": [
+        {
+          "name": "new",
+          "definitions": 337
+        },
+        {
+          "name": "of",
+          "definitions": 209
+        },
+        {
+          "name": "word",
+          "definitions": 165
+        },
+        {
+          "name": "name",
+          "definitions": 137
+        },
+        {
+          "name": "drop",
+          "definitions": 133
+        },
+        {
+          "name": "read",
+          "definitions": 121
+        },
+        {
+          "name": "module",
+          "definitions": 110
+        },
+        {
+          "name": "put",
+          "definitions": 104
+        },
+        {
+          "name": "root",
+          "definitions": 102
+        },
+        {
+          "name": "take",
+          "definitions": 101
+        },
+        {
+          "name": "run",
+          "definitions": 99
+        },
+        {
+          "name": "check",
+          "definitions": 94
+        },
+        {
+          "name": "fmt",
+          "definitions": 93
+        },
+        {
+          "name": "from",
+          "definitions": 91
+        },
+        {
+          "name": "summary",
+          "definitions": 90
+        },
+        {
+          "name": "at",
+          "definitions": 87
+        },
+        {
+          "name": "go",
+          "definitions": 83
+        },
+        {
+          "name": "text",
+          "definitions": 80
+        },
+        {
+          "name": "build",
+          "definitions": 79
+        },
+        {
+          "name": "children",
+          "definitions": 75
+        },
+        {
+          "name": "get",
+          "definitions": 75
+        },
+        {
+          "name": "describe",
+          "definitions": 73
+        },
+        {
+          "name": "answer",
+          "definitions": 72
+        },
+        {
+          "name": "named",
+          "definitions": 71
+        },
+        {
+          "name": "term",
+          "definitions": 71
+        }
+      ],
+      "calls_matching_some_definition": 447132,
+      "calls_with_unique_name_definition": 56815,
+      "calls_with_no_definition_by_name": 115218,
+      "unique_name_definition_share_pct": 10.1,
+      "some_definition_share_pct": 79.5
+    },
+    "top_callee_names": [
+      {
+        "name": "iter",
+        "call_sites": 21866,
+        "same_name_definitions": 12
+      },
+      {
+        "name": "map",
+        "call_sites": 18636,
+        "same_name_definitions": 9
+      },
+      {
+        "name": "new",
+        "call_sites": 16537,
+        "same_name_definitions": 337
+      },
+      {
+        "name": "Some",
+        "call_sites": 14747,
+        "same_name_definitions": 0
+      },
+      {
+        "name": "len",
+        "call_sites": 13932,
+        "same_name_definitions": 61
+      },
+      {
+        "name": "expect",
+        "call_sites": 11279,
+        "same_name_definitions": 4
+      },
+      {
+        "name": "push",
+        "call_sites": 10114,
+        "same_name_definitions": 45
+      },
+      {
+        "name": "clone",
+        "call_sites": 9645,
+        "same_name_definitions": 36
+      },
+      {
+        "name": "collect",
+        "call_sites": 9564,
+        "same_name_definitions": 2
+      },
+      {
+        "name": "get",
+        "call_sites": 7467,
+        "same_name_definitions": 75
+      },
+      {
+        "name": "filter",
+        "call_sites": 6833,
+        "same_name_definitions": 0
+      },
+      {
+        "name": "Ok",
+        "call_sites": 5725,
+        "same_name_definitions": 0
+      },
+      {
+        "name": "to_string",
+        "call_sites": 5437,
+        "same_name_definitions": 0
+      },
+      {
+        "name": "words",
+        "call_sites": 5330,
+        "same_name_definitions": 55
+      },
+      {
+        "name": "default",
+        "call_sites": 4850,
+        "same_name_definitions": 49
+      },
+      {
+        "name": "into",
+        "call_sites": 4737,
+        "same_name_definitions": 0
+      },
+      {
+        "name": "is_empty",
+        "call_sites": 4682,
+        "same_name_definitions": 47
+      },
+      {
+        "name": "find",
+        "call_sites": 4132,
+        "same_name_definitions": 27
+      },
+      {
+        "name": "into_iter",
+        "call_sites": 4070,
+        "same_name_definitions": 4
+      },
+      {
+        "name": "extend",
+        "call_sites": 3937,
+        "same_name_definitions": 17
+      },
+      {
+        "name": "join",
+        "call_sites": 3905,
+        "same_name_definitions": 17
+      },
+      {
+        "name": "contains",
+        "call_sites": 3880,
+        "same_name_definitions": 11
+      },
+      {
+        "name": "any",
+        "call_sites": 3395,
+        "same_name_definitions": 11
+      },
+      {
+        "name": "is_some",
+        "call_sites": 3360,
+        "same_name_definitions": 0
+      },
+      {
+        "name": "insert",
+        "call_sites": 3186,
+        "same_name_definitions": 20
+      },
+      {
+        "name": "Err",
+        "call_sites": 3137,
+        "same_name_definitions": 0
+      },
+      {
+        "name": "unwrap",
+        "call_sites": 2661,
+        "same_name_definitions": 2
+      },
+      {
+        "name": "from",
+        "call_sites": 2556,
+        "same_name_definitions": 91
+      },
+      {
+        "name": "from_iter",
+        "call_sites": 2491,
+        "same_name_definitions": 12
+      },
+      {
+        "name": "as_ref",
+        "call_sites": 2419,
+        "same_name_definitions": 0
+      },
+      {
+        "name": "name",
+        "call_sites": 2395,
+        "same_name_definitions": 137
+      },
+      {
+        "name": "is_none",
+        "call_sites": 2382,
+        "same_name_definitions": 1
+      },
+      {
+        "name": "is_some_and",
+        "call_sites": 2318,
+        "same_name_definitions": 0
+      },
+      {
+        "name": "at",
+        "call_sites": 2261,
+        "same_name_definitions": 87
+      },
+      {
+        "name": "of",
+        "call_sites": 2216,
+        "same_name_definitions": 209
+      },
+      {
+        "name": "text",
+        "call_sites": 2186,
+        "same_name_definitions": 80
+      },
+      {
+        "name": "chain",
+        "call_sites": 2170,
+        "same_name_definitions": 21
+      },
+      {
+        "name": "take",
+        "call_sites": 2107,
+        "same_name_definitions": 101
+      },
+      {
+        "name": "n",
+        "call_sites": 2086,
+        "same_name_definitions": 9
+      },
+      {
+        "name": "add",
+        "call_sites": 2040,
+        "same_name_definitions": 45
+      }
+    ],
+    "top_caller_definitions": [
+      {
+        "path": "antt/mathlib/tools/port/src/run.rs",
+        "group": "mathlib/tools",
+        "name": "main",
+        "line": 72,
+        "end_line": 609,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 1281
+      },
+      {
+        "path": "antt/crates/antt-text/src/show.rs",
+        "group": "antt-text",
+        "name": "lay_out_once",
+        "line": 4130,
+        "end_line": 5273,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 1066
+      },
+      {
+        "path": "antt/crates/antt-elab/src/matter/scope.rs",
+        "group": "antt-elab",
+        "name": "word",
+        "line": 2819,
+        "end_line": 4949,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 1064
+      },
+      {
+        "path": "antt/crates/antt-elab/src/elab/shows/mod.rs",
+        "group": "antt-elab",
+        "name": "tell_at_the_horizon",
+        "line": 7003,
+        "end_line": 8325,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 1014
+      },
+      {
+        "path": "antt/crates/antt-elab/src/elab/shows/mod.rs",
+        "group": "antt-elab",
+        "name": "render",
+        "line": 10703,
+        "end_line": 11968,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 904
+      },
+      {
+        "path": "antt/crates/antt-elab/src/session/words/shown.rs",
+        "group": "antt-elab",
+        "name": "normal_forms",
+        "line": 697,
+        "end_line": 1972,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 870
+      },
+      {
+        "path": "antt/crates/antt-elab/src/tests/the_builder_against_a_text.rs",
+        "group": "antt-elab",
+        "name": "test",
+        "line": 4282,
+        "end_line": 5288,
+        "in_impl": true,
+        "test": true,
+        "call_sites": 857
+      },
+      {
+        "path": "antt/crates/antt-text/src/copy.rs",
+        "group": "antt-text",
+        "name": "go",
+        "line": 7904,
+        "end_line": 8890,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 774
+      },
+      {
+        "path": "antt/crates/antt-elab/src/ide.rs",
+        "group": "antt-elab",
+        "name": "analyze_in",
+        "line": 927,
+        "end_line": 1859,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 709
+      },
+      {
+        "path": "antt/crates/antt-elab/src/session/standing.rs",
+        "group": "antt-elab",
+        "name": "close",
+        "line": 1288,
+        "end_line": 2058,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 704
+      },
+      {
+        "path": "antt/crates/antt-elab/src/matter/type_mismatch.rs",
+        "group": "antt-elab",
+        "name": "word",
+        "line": 802,
+        "end_line": 2045,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 699
+      },
+      {
+        "path": "antt/crates/antt/tests/incremental_oracle.rs",
+        "group": "antt",
+        "name": "candidates",
+        "line": 2066,
+        "end_line": 3349,
+        "in_impl": false,
+        "test": true,
+        "call_sites": 675
+      },
+      {
+        "path": "antt/mathlib/tools/translate/src/run.rs",
+        "group": "mathlib/tools",
+        "name": "main",
+        "line": 51,
+        "end_line": 402,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 661
+      },
+      {
+        "path": "antt/crates/antt-elab/src/session/words/shown.rs",
+        "group": "antt-elab",
+        "name": "say_what_the_sides_compute_to_unwatched",
+        "line": 2369,
+        "end_line": 3127,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 518
+      },
+      {
+        "path": "antt/mathlib/tools/port/src/dec_arith.rs",
+        "group": "mathlib/tools",
+        "name": "grounded",
+        "line": 1464,
+        "end_line": 1715,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 501
+      },
+      {
+        "path": "antt/mathlib/tools/port/src/ind.rs",
+        "group": "mathlib/tools",
+        "name": "type_slots",
+        "line": 729,
+        "end_line": 962,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 490
+      },
+      {
+        "path": "antt/crates/antt-elab/src/matter/not_structural.rs",
+        "group": "antt-elab",
+        "name": "word",
+        "line": 195,
+        "end_line": 902,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 457
+      },
+      {
+        "path": "antt/crates/antt-elab/src/session/checks.rs",
+        "group": "antt-elab",
+        "name": "write_parts",
+        "line": 1131,
+        "end_line": 1534,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 452
+      },
+      {
+        "path": "antt/crates/antt-elab/src/carried.rs",
+        "group": "antt-elab",
+        "name": "parts",
+        "line": 1239,
+        "end_line": 1626,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 433
+      },
+      {
+        "path": "antt/crates/antt-elab/src/tests/plugin.rs",
+        "group": "antt-elab",
+        "name": "fill",
+        "line": 5694,
+        "end_line": 6144,
+        "in_impl": false,
+        "test": true,
+        "call_sites": 420
+      },
+      {
+        "path": "antt/crates/antt-elab/src/tests/filled.rs",
+        "group": "antt-elab",
+        "name": "a_share_of_the_edits",
+        "line": 1186,
+        "end_line": 1644,
+        "in_impl": false,
+        "test": true,
+        "call_sites": 407
+      },
+      {
+        "path": "antt/crates/antt-refiner/src/task/hand.rs",
+        "group": "antt-refiner",
+        "name": "hand",
+        "line": 1170,
+        "end_line": 1535,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 396
+      },
+      {
+        "path": "antt/mathlib/tools/port/src/print.rs",
+        "group": "mathlib/tools",
+        "name": "bare",
+        "line": 702,
+        "end_line": 892,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 392
+      },
+      {
+        "path": "antt/tools/agda2antt/src/emit/mod.rs",
+        "group": "tools/agda2antt",
+        "name": "emit_module",
+        "line": 1994,
+        "end_line": 2539,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 388
+      },
+      {
+        "path": "antt/crates/antt-cli/src/lib.rs",
+        "group": "antt-cli",
+        "name": "command",
+        "line": 5892,
+        "end_line": 6675,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 365
+      },
+      {
+        "path": "antt/crates/antt-terms/src/data.rs",
+        "group": "antt-terms",
+        "name": "derive_within",
+        "line": 581,
+        "end_line": 1394,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 364
+      },
+      {
+        "path": "antt/crates/antt-text/src/print.rs",
+        "group": "antt-text",
+        "name": "go",
+        "line": 1336,
+        "end_line": 1921,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 363
+      },
+      {
+        "path": "antt/crates/antt-elab/src/matter/parse.rs",
+        "group": "antt-elab",
+        "name": "word",
+        "line": 716,
+        "end_line": 1405,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 355
+      },
+      {
+        "path": "antt/crates/antt-elab/src/session/words/telling.rs",
+        "group": "antt-elab",
+        "name": "told_by_the_core",
+        "line": 609,
+        "end_line": 1022,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 348
+      },
+      {
+        "path": "antt/tools/agda2antt/src/emit/term.rs",
+        "group": "tools/agda2antt",
+        "name": "builtin",
+        "line": 2329,
+        "end_line": 2641,
+        "in_impl": false,
+        "test": false,
+        "call_sites": 342
+      }
+    ],
+    "top_unique_name_hubs_not_a_call_graph": [
+      {
+        "name": "is_none",
+        "call_sites": 2382,
+        "single_definition": {
+          "path": "antt/kernels/proved/kernel/src/machine.rs",
+          "group": "kernel/proved",
+          "name": "is_none",
+          "line": 16,
+          "end_line": 18,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "zip",
+        "call_sites": 1988,
+        "single_definition": {
+          "path": "antt/mathlib/tools/port/src/big.rs",
+          "group": "mathlib/tools",
+          "name": "zip",
+          "line": 192,
+          "end_line": 197,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "to_vec",
+        "call_sites": 877,
+        "single_definition": {
+          "path": "antt/crates/antt-values/src/value.rs",
+          "group": "antt-values",
+          "name": "to_vec",
+          "line": 484,
+          "end_line": 486,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "strip_prefix",
+        "call_sites": 536,
+        "single_definition": {
+          "path": "antt/crates/antt-elab/src/message.rs",
+          "group": "antt-elab",
+          "name": "strip_prefix",
+          "line": 1402,
+          "end_line": 1418,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "borrow_mut",
+        "call_sites": 498,
+        "single_definition": {
+          "path": "antt/crates/antt-elab/src/tests/cells.rs",
+          "group": "antt-elab",
+          "name": "borrow_mut",
+          "line": 18,
+          "end_line": 20,
+          "in_impl": false,
+          "test": true
+        }
+      },
+      {
+        "name": "split_once",
+        "call_sites": 345,
+        "single_definition": {
+          "path": "antt/tools/agda2antt/src/uncurry.rs",
+          "group": "tools/agda2antt",
+          "name": "split_once",
+          "line": 2202,
+          "end_line": 2537,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "borrow",
+        "call_sites": 334,
+        "single_definition": {
+          "path": "antt/crates/antt-elab/src/tests/cells.rs",
+          "group": "antt-elab",
+          "name": "borrow",
+          "line": 14,
+          "end_line": 16,
+          "in_impl": false,
+          "test": true
+        }
+      },
+      {
+        "name": "or_insert",
+        "call_sites": 258,
+        "single_definition": {
+          "path": "antt/crates/antt-elab/src/elab/spans.rs",
+          "group": "antt-elab",
+          "name": "or_insert",
+          "line": 34,
+          "end_line": 36,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "check_file_with",
+        "call_sites": 250,
+        "single_definition": {
+          "path": "antt/crates/antt-elab/src/session/checks.rs",
+          "group": "antt-elab",
+          "name": "check_file_with",
+          "line": 2106,
+          "end_line": 2108,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "check_modules",
+        "call_sites": 249,
+        "single_definition": {
+          "path": "antt/crates/antt-elab/src/session/checks.rs",
+          "group": "antt-elab",
+          "name": "check_modules",
+          "line": 944,
+          "end_line": 950,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "p",
+        "call_sites": 242,
+        "single_definition": {
+          "path": "antt/crates/antt-elab/src/tests/attack_priv.rs",
+          "group": "antt-elab",
+          "name": "p",
+          "line": 661,
+          "end_line": 685,
+          "in_impl": false,
+          "test": true
+        }
+      },
+      {
+        "name": "constructor_ref",
+        "call_sites": 239,
+        "single_definition": {
+          "path": "antt/crates/antt-elab/src/build.rs",
+          "group": "antt-elab",
+          "name": "constructor_ref",
+          "line": 1953,
+          "end_line": 1961,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "as_slice",
+        "call_sites": 212,
+        "single_definition": {
+          "path": "antt/crates/antt-elab/src/message.rs",
+          "group": "antt-elab",
+          "name": "as_slice",
+          "line": 1336,
+          "end_line": 1338,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "antt_program",
+        "call_sites": 202,
+        "single_definition": {
+          "path": "antt/crates/antt/tests/common/mod.rs",
+          "group": "antt",
+          "name": "antt_program",
+          "line": 26,
+          "end_line": 29,
+          "in_impl": false,
+          "test": true
+        }
+      },
+      {
+        "name": "eval_in",
+        "call_sites": 195,
+        "single_definition": {
+          "path": "antt/crates/antt-values/src/scope.rs",
+          "group": "antt-values",
+          "name": "eval_in",
+          "line": 361,
+          "end_line": 363,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "remove_file",
+        "call_sites": 171,
+        "single_definition": {
+          "path": "antt/crates/antt/tests/common/tree.rs",
+          "group": "antt",
+          "name": "remove_file",
+          "line": 22,
+          "end_line": 26,
+          "in_impl": false,
+          "test": true
+        }
+      },
+      {
+        "name": "add_definition",
+        "call_sites": 170,
+        "single_definition": {
+          "path": "antt/crates/antt-terms/src/globals.rs",
+          "group": "antt-terms",
+          "name": "add_definition",
+          "line": 2421,
+          "end_line": 2429,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "o",
+        "call_sites": 167,
+        "single_definition": {
+          "path": "antt/mathlib/tools/port/src/note.rs",
+          "group": "mathlib/tools",
+          "name": "o",
+          "line": 523,
+          "end_line": 523,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "with_max_steps",
+        "call_sites": 159,
+        "single_definition": {
+          "path": "antt/crates/antt-terms/src/store/limits.rs",
+          "group": "antt-terms",
+          "name": "with_max_steps",
+          "line": 81,
+          "end_line": 84,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "mk0",
+        "call_sites": 155,
+        "single_definition": {
+          "path": "antt/kernels/proved/kernel/src/machine.rs",
+          "group": "kernel/proved",
+          "name": "mk0",
+          "line": 26,
+          "end_line": 29,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "extend_from_slice",
+        "call_sites": 151,
+        "single_definition": {
+          "path": "antt/crates/antt-appendvec/src/lib.rs",
+          "group": "antt-appendvec",
+          "name": "extend_from_slice",
+          "line": 206,
+          "end_line": 227,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "step_as",
+        "call_sites": 142,
+        "single_definition": {
+          "path": "antt/crates/antt-elab/src/tests/carried.rs",
+          "group": "antt-elab",
+          "name": "step_as",
+          "line": 476,
+          "end_line": 485,
+          "in_impl": false,
+          "test": true
+        }
+      },
+      {
+        "name": "bump",
+        "call_sites": 139,
+        "single_definition": {
+          "path": "antt/crates/antt-elab/src/parse.rs",
+          "group": "antt-elab",
+          "name": "bump",
+          "line": 369,
+          "end_line": 374,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "name_str",
+        "call_sites": 137,
+        "single_definition": {
+          "path": "antt/crates/antt-terms/src/syntax.rs",
+          "group": "antt-terms",
+          "name": "name_str",
+          "line": 2266,
+          "end_line": 2275,
+          "in_impl": false,
+          "test": false
+        }
+      },
+      {
+        "name": "put_uint",
+        "call_sites": 137,
+        "single_definition": {
+          "path": "antt/crates/antt-bytes/src/bytes.rs",
+          "group": "antt-bytes",
+          "name": "put_uint",
+          "line": 7,
+          "end_line": 17,
+          "in_impl": false,
+          "test": false
+        }
+      }
+    ],
+    "impls": {
+      "blocks": 3702,
+      "trait_blocks": 1179,
+      "inherent_blocks": 2523,
+      "inherent_owner_names": 1153,
+      "top_inherent_owners_by_files": [
+        {
+          "owner": "El",
+          "files": 69,
+          "impl_blocks": 73,
+          "groups": {
+            "antt-refiner": 73
+          }
+        },
+        {
+          "owner": "Machine",
+          "files": 49,
+          "impl_blocks": 52,
+          "groups": {
+            "antt-values": 32,
+            "kernel/judge": 20
+          }
+        },
+        {
+          "owner": "Search",
+          "files": 48,
+          "impl_blocks": 48,
+          "groups": {
+            "antt-tactics": 45,
+            "antt-matches": 2,
+            "antt": 1
+          }
+        },
+        {
+          "owner": "Reader",
+          "files": 40,
+          "impl_blocks": 42,
+          "groups": {
+            "antt-elab": 23,
+            "kernel/judge": 4,
+            "antt-tactics": 3,
+            "antt-values": 3,
+            "mathlib/tools": 3
+          }
+        },
+        {
+          "owner": "Call",
+          "files": 31,
+          "impl_blocks": 32,
+          "groups": {
+            "antt-tactics": 30,
+            "antt-elab": 1,
+            "antt-refiner": 1
+          }
+        },
+        {
+          "owner": "State",
+          "files": 30,
+          "impl_blocks": 32,
+          "groups": {
+            "antt-refiner": 12,
+            "kernel/proved": 8,
+            "antt-matches": 3,
+            "antt-tactics": 2,
+            "mathlib/tools": 2
+          }
+        },
+        {
+          "owner": "Walk",
+          "files": 29,
+          "impl_blocks": 30,
+          "groups": {
+            "antt-tactics": 8,
+            "antt-elab": 7,
+            "antt": 3,
+            "antt-refiner": 3,
+            "mathlib/tools": 3
+          }
+        },
+        {
+          "owner": "Tr",
+          "files": 26,
+          "impl_blocks": 27,
+          "groups": {
+            "mathlib/tools": 27
+          }
+        },
+        {
+          "owner": "Scoper",
+          "files": 25,
+          "impl_blocks": 25,
+          "groups": {
+            "antt-elab": 24,
+            "third_party": 1
+          }
+        },
+        {
+          "owner": "Finding",
+          "files": 23,
+          "impl_blocks": 23,
+          "groups": {
+            "antt-elab": 22,
+            "antt-tree": 1
+          }
+        },
+        {
+          "owner": "Cx",
+          "files": 20,
+          "impl_blocks": 35,
+          "groups": {
+            "mathlib/tools": 25,
+            "antt-elab": 5,
+            "antt-refiner": 2,
+            "antt-values": 2,
+            "tools/agda2antt": 1
+          }
+        },
+        {
+          "owner": "Judge",
+          "files": 19,
+          "impl_blocks": 20,
+          "groups": {
+            "antt-refiner": 17,
+            "antt-elab": 3
+          }
+        },
+        {
+          "owner": "Tc",
+          "files": 19,
+          "impl_blocks": 19,
+          "groups": {
+            "antt-tactics": 19
+          }
+        },
+        {
+          "owner": "Elab",
+          "files": 16,
+          "impl_blocks": 27,
+          "groups": {
+            "antt-elab": 26,
+            "third_party": 1
+          }
+        },
+        {
+          "owner": "Place",
+          "files": 15,
+          "impl_blocks": 15,
+          "groups": {
+            "antt-elab": 4,
+            "antt-tactics": 3,
+            "antt-values": 2,
+            "antt": 1,
+            "antt-lsp": 1
+          }
+        },
+        {
+          "owner": "Elaborating",
+          "files": 12,
+          "impl_blocks": 19,
+          "groups": {
+            "antt-elab": 19
+          }
+        },
+        {
+          "owner": "Project",
+          "files": 12,
+          "impl_blocks": 12,
+          "groups": {
+            "antt": 11,
+            "antt-elab": 1
+          }
+        },
+        {
+          "owner": "Cc",
+          "files": 11,
+          "impl_blocks": 12,
+          "groups": {
+            "antt-tactics": 12
+          }
+        },
+        {
+          "owner": "Fit",
+          "files": 11,
+          "impl_blocks": 11,
+          "groups": {
+            "antt-tactics": 11
+          }
+        },
+        {
+          "owner": "Table",
+          "files": 11,
+          "impl_blocks": 11,
+          "groups": {
+            "antt-elab": 6,
+            "antt-tactics": 1,
+            "antt-terms": 1,
+            "antt-values": 1,
+            "kernel/judge": 1
+          }
+        },
+        {
+          "owner": "Writer",
+          "files": 11,
+          "impl_blocks": 11,
+          "groups": {
+            "antt-tactics": 5,
+            "antt-elab": 2,
+            "antt-appendvec": 1,
+            "antt-text": 1,
+            "antt-values": 1
+          }
+        },
+        {
+          "owner": "Names",
+          "files": 10,
+          "impl_blocks": 10,
+          "groups": {
+            "antt-elab": 2,
+            "antt-tactics": 2,
+            "mathlib/tools": 2,
+            "antt": 1,
+            "antt-refiner": 1
+          }
+        },
+        {
+          "owner": "Reading",
+          "files": 10,
+          "impl_blocks": 10,
+          "groups": {
+            "antt-elab": 3,
+            "antt-refiner": 3,
+            "antt": 1,
+            "antt-matches": 1,
+            "antt-tactics": 1
+          }
+        },
+        {
+          "owner": "Seeker",
+          "files": 10,
+          "impl_blocks": 10,
+          "groups": {
+            "antt-tactics": 10
+          }
+        },
+        {
+          "owner": "Rng",
+          "files": 9,
+          "impl_blocks": 9,
+          "groups": {
+            "antt": 3,
+            "antt-elab": 3,
+            "antt-text": 2,
+            "antt-terms": 1
+          }
+        }
+      ],
+      "top_inherent_owners_by_blocks": [
+        {
+          "owner": "El",
+          "impl_blocks": 73,
+          "files": 69
+        },
+        {
+          "owner": "Machine",
+          "impl_blocks": 52,
+          "files": 49
+        },
+        {
+          "owner": "Search",
+          "impl_blocks": 48,
+          "files": 48
+        },
+        {
+          "owner": "Reader",
+          "impl_blocks": 42,
+          "files": 40
+        },
+        {
+          "owner": "Cx",
+          "impl_blocks": 35,
+          "files": 20
+        },
+        {
+          "owner": "Call",
+          "impl_blocks": 32,
+          "files": 31
+        },
+        {
+          "owner": "State",
+          "impl_blocks": 32,
+          "files": 30
+        },
+        {
+          "owner": "Walk",
+          "impl_blocks": 30,
+          "files": 29
+        },
+        {
+          "owner": "Elab",
+          "impl_blocks": 27,
+          "files": 16
+        },
+        {
+          "owner": "Tr",
+          "impl_blocks": 27,
+          "files": 26
+        },
+        {
+          "owner": "Scoper",
+          "impl_blocks": 25,
+          "files": 25
+        },
+        {
+          "owner": "Finding",
+          "impl_blocks": 23,
+          "files": 23
+        },
+        {
+          "owner": "Judge",
+          "impl_blocks": 20,
+          "files": 19
+        },
+        {
+          "owner": "Elaborating",
+          "impl_blocks": 19,
+          "files": 12
+        },
+        {
+          "owner": "Tc",
+          "impl_blocks": 19,
+          "files": 19
+        },
+        {
+          "owner": "Place",
+          "impl_blocks": 15,
+          "files": 15
+        },
+        {
+          "owner": "Cc",
+          "impl_blocks": 12,
+          "files": 11
+        },
+        {
+          "owner": "Project",
+          "impl_blocks": 12,
+          "files": 12
+        },
+        {
+          "owner": "Emitter",
+          "impl_blocks": 11,
+          "files": 7
+        },
+        {
+          "owner": "Fit",
+          "impl_blocks": 11,
+          "files": 11
+        },
+        {
+          "owner": "Table",
+          "impl_blocks": 11,
+          "files": 11
+        },
+        {
+          "owner": "Terms",
+          "impl_blocks": 11,
+          "files": 9
+        },
+        {
+          "owner": "Writer",
+          "impl_blocks": 11,
+          "files": 11
+        },
+        {
+          "owner": "Model",
+          "impl_blocks": 10,
+          "files": 5
+        },
+        {
+          "owner": "Names",
+          "impl_blocks": 10,
+          "files": 10
+        }
+      ]
+    },
+    "test_call_sites": 159968,
+    "production_call_sites": 402382,
+    "seconds": 6.8
+  }
+}

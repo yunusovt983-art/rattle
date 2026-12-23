@@ -1,6 +1,6 @@
 ---
 name: rattle-wiki
-description: "Используй при поддержке и расширении вики Rattle в /Volumes/Kingston/Wiki_Arch/Language/rattle — 47 содержательных заметок, 45 Mermaid, 262 цитат, 59 147-записный манифест: добавление заметок, ingest нового снимка, query по вики, lint (frontmatter, wikilinks, source-цитаты, Фейнман-контракт, mmdc), перегенерация index.md / code-index.json / module-index.json / crate-index.json / test-index.json и проверка SHA-256. Публичный сайт RATTLE ARCH (rattle_arch): категории, статические заметки, SEO-слой."
+description: "Используй при поддержке и расширении вики Rattle в /Volumes/Kingston/Wiki_Arch/Language/rattle — 49 содержательных заметок, 50 Mermaid, 266 цитат, 59 147-записный манифест: добавление заметок, ingest нового снимка, query по вики, lint (frontmatter, wikilinks, source-цитаты, Фейнман-контракт, mmdc), перегенерация index.md / code-index.json / module-index.json / crate-index.json / test-index.json и проверка SHA-256. Публичный сайт RATTLE ARCH (rattle_arch): категории, статические заметки, SEO-слой."
 ---
 
 # rattle-wiki — обслуживание «второго мозга» Rattle
@@ -15,16 +15,16 @@ Mermaid и Фейнманом → MOC/лог → повторная провер
 
 ## Сейчас в базе
 
-- **51 Markdown-файл** вики: 47 содержательных заметок + `Home`, `AGENTS`,
+- **53 Markdown-файла** вики: 49 содержательных заметок + `Home`, `AGENTS`,
   `Log`, `index`. Ещё `note-plan.md` лежит в `.workflow/` и не считается
   заметкой.
-- **45 Mermaid**, **262 source-цитат**, **571 wikilink-вхождение** по всем 51
-  файлу. На 47 содержательных заметок приходятся **411** wikilinks и
-  **29 184** слов (`note-stats.json`).
-- **0 ошибок / 0 предупреждений**; **45/45** диаграмм рендерятся `mmdc`;
+- **50 Mermaid**, **266 source-цитат**, **609 wikilink-вхождений** по всем 53
+  файлам. На 49 содержательных заметок приходятся **441** wikilink и
+  **30 789** слов (`note-stats.json`).
+- **0 ошибок / 0 предупреждений**; **50/50** диаграмм рендерятся `mmdc`;
   **59 147/59 147** SHA-256 совпали с `source-manifest.sha256`.
-- Состав: Architecture — 12, Deep Dives — 14, Concepts — 4, Indexes — 9,
-  Research — 8.
+- Состав: Architecture — 12, Deep Dives — 14, Concepts — 4, Indexes — 10,
+  Research — 9.
 - Снимок: 59 147 записей (57 870 файлов + 1 277 symlink), 684,9 МБ,
   13 218 788 текстовых строк; `.git` нет.
 
@@ -36,9 +36,9 @@ Mermaid и Фейнманом → MOC/лог → повторная провер
 - Live: <https://yunusovt983-art.github.io/rattle_arch/> · repo:
   `yunusovt983-art/rattle_arch` · локальная рабочая копия:
   `Language/rattle_arch_site/` (отдельный git-репозиторий; перед правкой — `git fetch`).
-- 59 HTML-файлов: 57 канонических (5 основных, 5 категорий, 47 заметок) в
-  `sitemap.xml`, плюс `note.html` и `404.html` с `noindex`. У 58 страниц
-  один JSON-LD `@graph`; у 47 заметок — статические `note-<slug>.html`.
+- 61 HTML-файл: 59 канонических (5 основных, 5 категорий, 49 заметок) в
+  `sitemap.xml`, плюс `note.html` и `404.html` с `noindex`. У 60 страниц
+  один JSON-LD `@graph`; у 49 заметок — статические `note-<slug>.html`.
 - Категории: `categories/architecture/`, `deep-dives/`, `concepts/`,
   `indexes/`, `research/`; хаб — `atlas.html#categories`.
 - Сборка: `python3 Language/rattle_arch_site/build_site.py` (источник —
@@ -61,19 +61,20 @@ Mermaid и Фейнманом → MOC/лог → повторная провер
 
 ```
 Language/rattle/
-├── Home.md                 # MOC; 47 содержательных заметок, маршруты чтения
+├── Home.md                 # MOC; 49 содержательных заметок, маршруты чтения
 ├── AGENTS.md               # контракт для следующего агента
 ├── index.md                # генерируется build_index.py
 ├── Log.md                  # append-only хронология
 ├── Architecture/           # 12
 ├── Deep Dives/             # 14
 ├── Concepts/               # 4
-├── Indexes/                # 9 (Code Index, Subsystem Map, …, Rattle Function Index)
-├── Research/               # 8 (Method, Karpathy, Limits, Press/Parser, Source Audit, Second Pass, Deeper Pass, TurboTensor)
+├── Indexes/                # 10 (Code Index, Subsystem Map, …, Rattle Function Index, AST Graph Index)
+├── Research/               # 9 (Method, Karpathy, Limits, Press/Parser, Source Audit, Second Pass, Deeper Pass, TurboTensor, Function Span Correction)
 └── .workflow/rattle-architecture/
     ├── index_code.py             # снимок → code/module/crate/test JSON + manifest
     ├── index_ast.py              # .antt/.rs tree-sitter + .rt token scan → ast-index.json / ast-deep.json
     ├── index_deep.py             # .rt function spans → deep-functions.json / deep-index.json
+    ├── index_graph.py            # AnTT Rust call-name census + impl topology → ast-graph-index.json
     ├── build_ast_env.sh          # временные AST-парсеры в .tmp/rattle-ast (pip+npm)
     ├── build_index.py            # заметки → index.md + note-stats.json
     ├── validate_kb.py            # frontmatter, links, citations, Feynman, mmdc, manifest
@@ -85,37 +86,56 @@ Language/rattle/
     ├── snapshot.json             # компактная сводка
     ├── ast-index.json            # AST-сводка: .antt 112,5 млн узлов, .rs 15,3 млн, .rt токены
     ├── ast-deep.json             # per-file AST-строки (11 МБ)
-    ├── deep-index.json           # 76 895 тел функций: размеры, топы, contract_by_group
-    ├── deep-functions.json       # 76 895 записей: path, lines, body_tokens, requires/ensures
+    ├── deep-index.json           # 76 426 тел функций: размеры, топы, contract_by_group
+    ├── deep-functions.json       # 76 426 записей: path, lines, body_tokens, requires/ensures
+    ├── ast-graph-index.json      # 563 671 call_expression, name matches, impl owner spread
     ├── source-manifest.sha256    # 59 147 строк (~7,7 МБ)
-    ├── note-stats.json           # слова/диаграммы/цитаты/ссылки по 47 заметкам
+    ├── note-stats.json           # слова/диаграммы/цитаты/ссылки по 49 заметкам
     └── validation-report.json    # результат последнего validate_kb.py
 ```
 
 ## Глубокий `.rt`-слой (2026-12-23)
 
-- `index_deep.py` берёт `.rt`-токены из `index_ast.py`, находит `fn NAME`,
-  первый `{` на нулевой глубине скобок и парную `}`; `;` означает
-  объявление без тела. Выходы: `deep-functions.json` (76 895 записей:
+- `index_deep.py` берёт `.rt`-токены из `index_ast.py`, пропускает
+  сбалансированные блоки после `requires` / `ensures` и берёт первое
+  оставшееся `{` на нулевой глубине за начало тела; `;` означает
+  объявление без тела. Выходы: `deep-functions.json` (76 426 записей:
   path, name, line/end_line, lines, body_tokens, pub, kind, requires,
-  ensures, ghost) и `deep-index.json` (by_kind, by_group, top_functions,
-  contract_by_group).
-- **78 915 `fn`-токенов ≠ 76 895 тел:** 2 019 объявлений без тела; один
+  ensures, ghost) и `deep-index.json`. **Не** останавливаться на первом
+  `{`: это может быть контрактный блок (см. [[Function Span Correction]];
+  первый наивный проход давал 76 895 и медиану 3).
+- **78 915 `fn`-токенов ≠ 76 426 тел:** 2 488 объявлений без тела; один
   намеренно незакрытый тест `rattle/tests/errors/syntax.rt::unclosed`
   лежит в `unmatched`.
-- Медиана 3 строки; 62,56 % тел ≤5 строк; 45 тел ≥100 строк; production
-  51 339, test 19 358, third_party 5 597, example 601. Топ production по
-  строкам: `render` 236, `layer_theorem` 184, `decode` 177, `encode` 176,
-  `outline` 175.
+- Медиана 9 строк; 31,85 % тел ≤5 строк; 76 тел ≥100 строк; production
+  51 012, test 19 259, third_party 5 554, example 601. Топ production по
+  строкам: `op` 282, `render` 236, `pair` 210, `whole` 208, `go_on` 192,
+  `layer_theorem` 184.
 - `contract_by_group` — частотность слов `requires`/`ensures` по файлам,
-  **не proof obligations**; 34 410 из 71 055 таких слов лежат внутри
-  распознанных функций. Метрика — карта плотности текста, не сила доказательства.
+  **не proof obligations**; 69 162 из 71 055 таких слов лежат внутри
+  распознанных тел. Метрика — карта плотности текста, не сила доказательства.
 - После правки `index_ast.py`:
   `PYTHONPATH=.tmp/rattle-ast/pylib python3 $W/index_ast.py`, затем
-  `PYTHONPATH=.tmp/rattle-ast/pylib python3 $W/index_deep.py`, затем
-  `python3 $W/build_index.py`. `ast-deep.json` (строки AST по файлам) и
-  `deep-index.json` (тела функций) — разные слои; `deep-index` не call graph
-  и не type-aware.
+  `index_deep.py`, затем `index_graph.py`, затем `build_index.py`.
+  `ast-deep.json` (строки AST по файлам) и `deep-index.json` (тела функций) —
+  разные слои; `deep-index` не call graph и не type-aware.
+
+## Графовый AST-слой (2026-12-23)
+
+- `index_graph.py` парсит Rust-хост AnTT (1 604 `.rs`) и пишет
+  `ast-graph-index.json`: 44 620 `function_item`, 563 671 `call_expression`,
+  формы вызова, совпадения по имени, 3 702 `impl_item` и файловая
+  экспозиция inherent-контекстов.
+- Ключевой факт: 79,5 % call-сайтов имеют имя, встречающееся среди
+  локальных функций, но только **10,1 %** — единственное определение;
+  3 750 имён имеют несколько определений (`new` — 337). 10,1 % — не граф:
+  `is_none` (2 382 сайта) «уникален» по имени, но это в основном
+  `Option::is_none`, а не kernel-функция.
+- **Никогда не называть это call graph.** Это census имён и форм;
+  type/namespace/trait-resolution не выполняется. См. [[AST Graph Index]].
+- `index_graph.py` использует `ia.RUST_PARSER` и тот же `PYTHONPATH`.
+  После перезапуска `index_ast.py` перезапускай и `index_deep.py`, и
+  `index_graph.py`, затем `build_index.py`.
 
 ## Когда использовать
 
@@ -140,7 +160,8 @@ python3 $W/index_code.py       # снимок → JSON, test-index, snapshot, ma
 # .antt/.rs/.rt AST; для .rt-тел функций из index_ast.py (PYTHONPATH из .tmp/rattle-ast)
 PYTHONPATH=.tmp/rattle-ast/pylib python3 $W/index_ast.py
 PYTHONPATH=.tmp/rattle-ast/pylib python3 $W/index_deep.py
-python3 $W/build_index.py      # 47 заметок → index.md + note-stats.json
+PYTHONPATH=.tmp/rattle-ast/pylib python3 $W/index_graph.py
+python3 $W/build_index.py      # 49 заметок → index.md + note-stats.json
 python3 $W/validate_kb.py \
   --check-manifest \
   --mmdc /opt/homebrew/bin/mmdc \
@@ -155,6 +176,9 @@ python3 $W/validate_kb.py \
   (после `build_ast_env.sh`); `index_deep.py` импортирует `rattle_tokens` из
   `index_ast.py`. После перезапуска `index_ast.py` всегда перезапускай
   `index_deep.py`, иначе тела функций и токены разойдутся.
+- `index_graph.py` требует только `.tmp/rattle-ast/pylib` (tree-sitter-rust) и
+  пишет `ast-graph-index.json`; он не читает Rattle-грамматику. Его имя и
+  `impl`-числа не являются semantic call graph.
 - `validate_kb.py` без `--mmdc` не рендерит (и перезаписывает
   `validation-report.json` с `"attempted": false`). Перед финалом нужен
   **полный** прогон с `--check-manifest` и `--mmdc`; он занимает ~35–45 сек.
@@ -201,9 +225,10 @@ python3 $W/validate_kb.py \
 6. Допиши запись в `Log.md`; после правки счётчиков перепроверь
    `skills/rattle/SKILL.md`, `skills/rattle-wiki/SKILL.md` и таблицы README.
 7. Если менялся AST/.rt-слой: `build_ast_env.sh` → `index_ast.py` →
-   `index_deep.py` (оба с `PYTHONPATH=.tmp/rattle-ast/pylib`) → заново
-   `build_index.py`. `deep-index.json`/`deep-functions.json` — часть
-   артефактов, их нельзя оставлять от старого `index_ast.py`.
+   `index_deep.py` и `index_graph.py` (все с `PYTHONPATH=.tmp/rattle-ast/pylib`)
+   → заново `build_index.py`. `deep-index.json`/`deep-functions.json` и
+   `ast-graph-index.json` — часть артефактов, их нельзя оставлять от старого
+   `index_ast.py`; `index_deep.py` обязан пропускать `requires`/`ensures`-блоки.
 
 ### Обновить снимок
 
@@ -236,9 +261,10 @@ python3 $W/validate_kb.py \
 | `x86-examples` = 0 строк | фактически **889** текстовых строк (в основном скрипты/README) |
 | citation в backticks | не считается; пиши `[source:…::…]` plain-текстом |
 | перенос заголовка Фейнмана | валидатор нормализует whitespace; всё равно пиши «Привязка к коду» одной фразой |
-| `note-stats`: 262 цитат / 411 wikilinks | это только 47 содержательных заметок; `validate_kb` по всем 51 даёт 571 wikilink-вхождение (корневые заметки добавляют вхождения) |
-| `78 915 fn` = 76 895 функций | нет: 2 019 объявлений без тела и один `unmatched`; см. `deep-index.json` и [[Deeper Pass Review]] |
-| `contract_by_group` = proof obligations | нет: частотность слов `requires`/`ensures`; 34 410 из 71 055 лежат в span-функциях; не метрика доказанной силы |
+| `note-stats`: 266 цитат / 441 wikilink | это только 49 содержательных заметок; `validate_kb` по всем 53 даёт 609 wikilink-вхождений (корневые заметки добавляют вхождения) |
+| `78 915 fn` = 76 426 функций | нет: 2 488 объявлений без тела и один `unmatched`; см. `deep-index.json` и [[Function Span Correction]] |
+| `contract_by_group` = proof obligations | нет: частотность слов `requires`/`ensures`; 69 162 из 71 055 лежат в span-функциях; не метрика доказанной силы |
+| `call_expression` = граф вызовов | нет: 563 671 узлов; только 10,1 % имён однозначны, `is_none`/`zip` — контрпримеры; см. [[AST Graph Index]] |
 | старые `.rt` 9 863 087 / 78 903 | устарели: escape-aware scanner даёт **9 879 742** токена и **78 915** `fn`; не возвращать старые числа |
 | `antt lsp` = Rattle LSP | нет: `antt lsp` обслуживает `.antt`/`.core.antt`; для `.rt` сервера нет — только архитектурный проект `rattle lsp` |
 | `code_lines` = LOC ядра | нет: включает mathlib, fixtures, proofs, tests, third_party и `.bazel` |

@@ -222,6 +222,8 @@ defined/referenced/resharper-подобные операции лучше не �
 
 ## Связи
 
+- [[Incremental Query Engine]] — когда живая сессия может использовать прежний ответ после правки.
+
 - [[Rattle HLD]] · [[Compilation Pipeline]] · [[AnTT Architecture]]
 - [[AST Index]] · [[AST Deep Index]] · [[AnTT Cache and Parallel Checking]]
 - [[Rattle Module Map]] · [[Code Index]] · [[Method and Evidence]]

@@ -11,7 +11,7 @@ type: index
 source: "reference_Language/rattle-main"
 version: "research preview (snapshot 2026-12-17)"
 created: 2026-12-19
-summary: "Три AST-прохода по снимку: 38 217 .antt и 112,5 млн узлов, 1 604 .rs и 15,3 млн узлов, 7 643 .rt и 9,86 млн токенов; parsers, покрытие и границы."
+summary: "Три AST-прохода по снимку: 38 217 .antt и 112,5 млн узлов, 1 604 .rs и 15,3 млн узлов, 7 643 .rt и 9,88 млн токенов; parsers, покрытие и границы."
 ---
 
 # AST Index
@@ -19,8 +19,8 @@ summary: "Три AST-прохода по снимку: 38 217 .antt и 112,5 м�
 > **TL;DR.** Это структурный индекс, а не ещё один подсчёт строк. Через
 > tree-sitter-AnTT разобрано 38 217 `.antt` (112 538 519 узлов), через
 > tree-sitter-rust — 1 604 `.rs` (15 306 976 узлов), а для `.rt` применён
-> токен- и скобко-осознанный структурный сканер (7 643 файла, 9,86 млн
-> токенов, 78 903 `fn`-токена с именем). Настоящего tree-sitter грамматики
+> токен- и скобко-осознанный структурный сканер (7 643 файла, 9,88 млн
+> токенов, 78 915 `fn`-токена с именем). Настоящего tree-sitter грамматики
 > Rattle в снимке нет — этот слой нельзя называть парсером компилятора.
 
 ## Что именно разобрано
@@ -29,7 +29,7 @@ summary: "Три AST-прохода по снимку: 38 217 .antt и 112,5 м�
 |---|---:|---:|---:|---|---:|
 | AnTT `.antt` | 38 217 | 512 379 282 | 112 538 519 | `tree-sitter-antt` из `antt/editors/tree-sitter` | 51 файлов |
 | AnTT Rust `.rs` | 1 604 | 53 148 371 | 15 306 976 | tree_sitter_rust 0.24.2 / tree-sitter 0.26.1 | 4 файла |
-| Rattle `.rt` | 7 643 | 42 582 133 | 9 863 087 токенов | token/bracket-aware scanner `index_ast.py` | n/a |
+| Rattle `.rt` | 7 643 | 42 582 133 | 9 879 742 токенов | token/bracket-aware scanner `index_ast.py` | n/a |
 
 Считаются только обычные файлы: symlinks пропущены (они уже учтены в
 [[Code Index]]). Для `.antt` исключены **2 316 `.core.antt`**: грамматика
@@ -85,10 +85,10 @@ top-level `clause`**, 196 332 `mod_declaration` и 686 216
 ## Rattle `.rt` — структурный, не грамматический слой
 
 Сканер снимает комментарии, строки/байтовые строки и считает item-слова в
-позициях после них. Он даёт **78 903** `fn` с идентификатором (31 836 из
-них имеют `pub` в пяти токенах перед `fn`), 6 950 `struct`, 1 667 `enum`,
-2 256 `trait`, 12 074 `impl`, 5 452 `mod`, 51 638 `use`. Токенов
-`requires` — 26 757, `ensures` — 44 290, `ghost` — 22 118, `unsafe` — 3 453.
+позициях после них. Он даёт **78 915** `fn` с идентификатором (31 839 из
+них имеют `pub` в пяти токенах перед `fn`), 6 951 `struct`, 1 667 `enum`,
+2 256 `trait`, 12 079 `impl`, 5 452 `mod`, 51 638 `use`. Токенов
+`requires` — 26 758, `ensures` — 44 297, `ghost` — 22 124, `unsafe` — 3 453.
 
 И это **не** показатели proof obligations: это частотности слов после
 удаления комментариев/строк. `#[total]` найден 1 379 раз, `#[never_panics]`
@@ -104,7 +104,7 @@ flowchart LR
   SRC -->|".rt"| RT["token scanner\n7 643 files"]
   AT --> AN["112 538 519 nodes\n195 784 signature · 283 091 clause"]
   RS --> RUST["15 306 976 nodes\n44 620 functions · 24 586 methods"]
-  RT --> RAT["9 863 087 tokens\n78 903 fn tokens"]
+  RT --> RAT["9 879 742 tokens\n78 915 fn tokens"]
   AN --> IDX["ast-index.json\nast-deep.json"]
   RUST --> IDX
   RAT --> IDX
@@ -148,5 +148,7 @@ flowchart LR
 
 Машинные артефакты: `ast-index.json` (сводка), `ast-deep.json` (строки по
 файлам), `index_ast.py` (проход), `build_ast_env.sh` (сборка временных
-парсеров), `ast-requirements.txt`. См. [[Code Index]], [[AST Deep Index]],
+парсеров), `ast-requirements.txt`. Глубокий слой по границам функций —
+[[Rattle Function Index]] и `deep-index.json`; протокол исправления
+сканера — [[Deeper Pass Review]]. См. [[Code Index]], [[AST Deep Index]],
 [[Method and Evidence]].

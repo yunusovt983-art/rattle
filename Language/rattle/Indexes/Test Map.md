@@ -81,3 +81,5 @@ summary: "Какие проверки есть в снимке: 4 333 ожида
 
 - [[Home]] · [[Code Index]] · [[Method and Evidence]]
 - [[Open Questions and Limits]] · [[Build System and Bazel Architecture]]
+
+Для разбора границ проверки CLI и исполняемого файла см. [[Exprc Proof Boundary]].

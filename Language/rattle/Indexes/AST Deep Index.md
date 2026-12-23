@@ -163,6 +163,7 @@ proxy: длинная `word` может быть таблицей ветвей �
 Этот индекс — обзор; вертикали — [[Rattle Compiler AST Anatomy]],
 [[AnTT Rust Host Hotspots]], [[AnTT Proof Corpus Anatomy]].
 Метод и ограничения — [[AST Index]].
+Графовый слой (call-name census и `impl`-топология) — [[AST Graph Index]].
 
 ```mermaid
 flowchart TB
