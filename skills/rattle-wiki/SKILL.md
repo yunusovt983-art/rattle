@@ -1,6 +1,6 @@
 ---
 name: rattle-wiki
-description: "Используй при поддержке и расширении вики Rattle в /Volumes/Kingston/Wiki_Arch/Language/rattle — 40 содержательных заметок, 32 Mermaid, 200 цитат, 59 147-записный манифест: добавление заметок, ingest нового снимка, query по вики, lint (frontmatter, wikilinks, source-цитаты, Фейнман-контракт, mmdc), перегенерация index.md / code-index.json / module-index.json / crate-index.json / test-index.json и проверка SHA-256. Публичный сайт RATTLE ARCH (rattle_arch): категории, статические заметки, SEO-слой."
+description: "Используй при поддержке и расширении вики Rattle в /Volumes/Kingston/Wiki_Arch/Language/rattle — 47 содержательных заметок, 45 Mermaid, 262 цитат, 59 147-записный манифест: добавление заметок, ingest нового снимка, query по вики, lint (frontmatter, wikilinks, source-цитаты, Фейнман-контракт, mmdc), перегенерация index.md / code-index.json / module-index.json / crate-index.json / test-index.json и проверка SHA-256. Публичный сайт RATTLE ARCH (rattle_arch): категории, статические заметки, SEO-слой."
 ---
 
 # rattle-wiki — обслуживание «второго мозга» Rattle
@@ -15,16 +15,16 @@ Mermaid и Фейнманом → MOC/лог → повторная провер
 
 ## Сейчас в базе
 
-- **44 Markdown-файла** вики: 40 содержательных заметок + `Home`, `AGENTS`,
+- **51 Markdown-файл** вики: 47 содержательных заметок + `Home`, `AGENTS`,
   `Log`, `index`. Ещё `note-plan.md` лежит в `.workflow/` и не считается
   заметкой.
-- **32 Mermaid**, **200 source-цитат**, **479 wikilink-вхождений** по всем 44
-  файлам. На 40 содержательных заметок приходятся **346** wikilinks и
-  **23 994** слова (`note-stats.json`).
-- **0 ошибок / 0 предупреждений**; **32/32** диаграмм рендерятся `mmdc`;
+- **45 Mermaid**, **262 source-цитат**, **571 wikilink-вхождение** по всем 51
+  файлу. На 47 содержательных заметок приходятся **411** wikilinks и
+  **29 128** слов (`note-stats.json`).
+- **0 ошибок / 0 предупреждений**; **45/45** диаграмм рендерятся `mmdc`;
   **59 147/59 147** SHA-256 совпали с `source-manifest.sha256`.
-- Состав: Architecture — 12, Deep Dives — 10, Concepts — 4, Indexes — 8,
-  Research — 6.
+- Состав: Architecture — 12, Deep Dives — 14, Concepts — 4, Indexes — 9,
+  Research — 8.
 - Снимок: 59 147 записей (57 870 файлов + 1 277 symlink), 684,9 МБ,
   13 218 788 текстовых строк; `.git` нет.
 
@@ -36,9 +36,9 @@ Mermaid и Фейнманом → MOC/лог → повторная провер
 - Live: <https://yunusovt983-art.github.io/rattle_arch/> · repo:
   `yunusovt983-art/rattle_arch` · локальная рабочая копия:
   `Language/rattle_arch_site/` (отдельный git-репозиторий; перед правкой — `git fetch`).
-- 52 HTML-файла: 50 канонических (5 основных, 5 категорий, 40 заметок) в
-  `sitemap.xml`, плюс `note.html` и `404.html` с `noindex`. У 51 страницы
-  один JSON-LD `@graph`; у 40 заметок — статические `note-<slug>.html`.
+- 59 HTML-файлов: 57 канонических (5 основных, 5 категорий, 47 заметок) в
+  `sitemap.xml`, плюс `note.html` и `404.html` с `noindex`. У 58 страниц
+  один JSON-LD `@graph`; у 47 заметок — статические `note-<slug>.html`.
 - Категории: `categories/architecture/`, `deep-dives/`, `concepts/`,
   `indexes/`, `research/`; хаб — `atlas.html#categories`.
 - Сборка: `python3 Language/rattle_arch_site/build_site.py` (источник —
@@ -61,15 +61,15 @@ Mermaid и Фейнманом → MOC/лог → повторная провер
 
 ```
 Language/rattle/
-├── Home.md                 # MOC; 40 содержательных заметок, маршруты чтения
+├── Home.md                 # MOC; 47 содержательных заметок, маршруты чтения
 ├── AGENTS.md               # контракт для следующего агента
 ├── index.md                # генерируется build_index.py
 ├── Log.md                  # append-only хронология
 ├── Architecture/           # 12
-├── Deep Dives/             # 10
+├── Deep Dives/             # 14
 ├── Concepts/               # 4
-├── Indexes/                # 8 (Code Index, Subsystem Map, …)
-├── Research/               # 6 (Method, Karpathy, Limits, Press/Parser, Source Audit, Second Pass)
+├── Indexes/                # 9 (Code Index, Subsystem Map, …, Rattle Function Index)
+├── Research/               # 8 (Method, Karpathy, Limits, Press/Parser, Source Audit, Second Pass, Deeper Pass, TurboTensor)
 └── .workflow/rattle-architecture/
     ├── index_code.py             # снимок → code/module/crate/test JSON + manifest
     ├── index_ast.py              # .antt/.rs tree-sitter + .rt token scan → ast-index/deep.json
@@ -85,7 +85,7 @@ Language/rattle/
     ├── ast-index.json            # AST-сводка: .antt 112,5 млн узлов, .rs 15,3 млн, .rt токены
     ├── ast-deep.json             # per-file AST-строки (11 МБ)
     ├── source-manifest.sha256    # 59 147 строк (~7,7 МБ)
-    ├── note-stats.json           # слова/диаграммы/цитаты/ссылки по 40 заметкам
+    ├── note-stats.json           # слова/диаграммы/цитаты/ссылки по 47 заметкам
     └── validation-report.json    # результат последнего validate_kb.py
 ```
 
@@ -109,7 +109,7 @@ cd /Volumes/Kingston/Wiki_Arch
 W=Language/rattle/.workflow/rattle-architecture
 
 python3 $W/index_code.py       # снимок → JSON, test-index, snapshot, manifest
-python3 $W/build_index.py      # 40 заметок → index.md + note-stats.json
+python3 $W/build_index.py      # 47 заметок → index.md + note-stats.json
 python3 $W/validate_kb.py \
   --check-manifest \
   --mmdc /opt/homebrew/bin/mmdc \
@@ -199,7 +199,7 @@ python3 $W/validate_kb.py \
 | `x86-examples` = 0 строк | фактически **889** текстовых строк (в основном скрипты/README) |
 | citation в backticks | не считается; пиши `[source:…::…]` plain-текстом |
 | перенос заголовка Фейнмана | валидатор нормализует whitespace; всё равно пиши «Привязка к коду» одной фразой |
-| `note-stats`: 200 цитат / 346 wikilinks | это только 40 содержательных заметок; `validate_kb` по всем 44 даёт 479 wikilink-вхождений (корневые заметки добавляют вхождения) |
+| `note-stats`: 262 цитат / 411 wikilinks | это только 47 содержательных заметок; `validate_kb` по всем 51 даёт 571 wikilink-вхождение (корневые заметки добавляют вхождения) |
 | `antt lsp` = Rattle LSP | нет: `antt lsp` обслуживает `.antt`/`.core.antt`; для `.rt` сервера нет — только архитектурный проект `rattle lsp` |
 | `code_lines` = LOC ядра | нет: включает mathlib, fixtures, proofs, tests, third_party и `.bazel` |
 | «Rattle verified» | только при корректной TCB; stack/heap exhaustion допускается; time/memory/side channels вне claim |

@@ -1,6 +1,6 @@
 ---
 name: rattle
-description: "Используй при чтении, объяснении или ревью кода Rattle в reference_Language/rattle-main (research preview: 59 147 записей, 684,9 МБ): Rust-подобный язык с контрактами на AnTT, формальной семантикой MIR, verified backend до x86-64 Linux, proof assistant AnTT с двумя ядрами и Lean/AnTT моделью x86/Linux. Навигация по вики Language/rattle (40 заметок, 32 Mermaid, 200 цитат): HLD, pipeline, proof architecture, bootstrap, TCB, AnTT-кеш и параллелизм; AST-слой .antt/.rs/.rt; LSP-навигация (antt lsp; проект rattle lsp). Публичный сайт RATTLE ARCH (rattle_arch): категории, статические заметки, JSON-LD/OG, живой граф."
+description: "Используй при чтении, объяснении или ревью кода Rattle в reference_Language/rattle-main (research preview: 59 147 записей, 684,9 МБ): Rust-подобный язык с контрактами на AnTT, формальной семантикой MIR, verified backend до x86-64 Linux, proof assistant AnTT с двумя ядрами и Lean/AnTT моделью x86/Linux. Навигация по вики Language/rattle (47 заметок, 45 Mermaid, 262 цитат): HLD, pipeline, proof architecture, bootstrap, TCB, AnTT-кеш и параллелизм; AST-слой .antt/.rs/.rt; LSP-навигация (antt lsp; проект rattle lsp). Публичный сайт RATTLE ARCH (rattle_arch): категории, статические заметки, JSON-LD/OG, живой граф."
 ---
 
 # Rattle — язык с контрактами, MIR, AnTT и моделью x86/Linux
@@ -35,8 +35,8 @@ Rattle — research preview Anthropic (2026): Rust-подобный систем
 - Проверить число, граф модулей/крейтов, утверждение README или границу
   гарантии по `[source:...]`.
 - Посмотреть форму кода по AST: `.antt` 112,5 млн узлов, `.rs` 15,3 млн
-  узлов, `.rt` 9,86 млн токенов; см. `Indexes/AST Index.md` и
-  `Indexes/AST Deep Index.md`.
+  узлов, `.rt` 9,88 млн токенов; см. `Indexes/AST Index.md` и
+  `Indexes/AST Deep Index.md` и `Indexes/Rattle Function Index.md`.
 - Понять LSP-навигацию: `antt lsp` уже работает для `.antt`; для `.rt`
   сервера нет — проект поверх `Session` и `Key → Value` описан в
   `Architecture/LSP and Code Navigation.md`.
